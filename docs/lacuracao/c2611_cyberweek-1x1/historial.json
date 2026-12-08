@@ -1,5 +1,24 @@
 [
  {
+  "cuando": "2026-12-08T06:25:15.263Z",
+  "productos": 17024,
+  "nuevas": 0,
+  "reusadas": 17009,
+  "retiradas": 214,
+  "borradas": 0,
+  "paso": "Unir",
+  "leidos": 17132,
+  "fuera": {
+   "sin foto": 75,
+   "sin precio": 33,
+   "sin link": 0,
+   "repetidos": 0,
+   "pendientes": 0
+  },
+  "atrasadas": 3,
+  "originales": 15
+ },
+ {
   "cuando": "2026-12-08T06:13:29.732Z",
   "productos": 17024,
   "nuevas": 1,
@@ -1111,16 +1130,5 @@
   },
   "atrasadas": 2,
   "originales": 0
- },
- {
-  "cuando": "2026-11-23T17:47:03.135Z",
-  "productos": 17409,
-  "nuevas": 0,
-  "reusadas": 17081,
-  "originales": 328,
-  "retiradas": 0,
-  "paso": "Respaldo",
-  "respaldo": true,
-  "motivo": "la corrida no terminó"
  }
 ]
