@@ -1,13 +1,13 @@
 [
  {
-  "cuando": "2026-12-20T22:04:05.093Z",
-  "productos": 16460,
-  "nuevas": 0,
+  "cuando": "2026-12-20T22:08:12.514Z",
+  "productos": 16461,
+  "nuevas": 1,
   "reusadas": 16460,
   "retiradas": 683,
-  "borradas": 0,
+  "borradas": 509,
   "paso": "Unir",
-  "leidos": 16570,
+  "leidos": 16571,
   "fuera": {
    "sin foto": 78,
    "sin precio": 32,
