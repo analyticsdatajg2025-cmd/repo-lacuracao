@@ -1,13 +1,13 @@
 [
  {
-  "cuando": "2026-12-22T17:04:33.305Z",
-  "productos": 15854,
-  "nuevas": 31,
-  "reusadas": 15823,
-  "retiradas": 880,
-  "borradas": 26,
+  "cuando": "2026-12-22T17:08:39.999Z",
+  "productos": 15838,
+  "nuevas": 46,
+  "reusadas": 15791,
+  "retiradas": 912,
+  "borradas": 27,
   "paso": "Unir",
-  "leidos": 15930,
+  "leidos": 15914,
   "fuera": {
    "sin foto": 76,
    "sin precio": 0,
@@ -16,7 +16,7 @@
    "pendientes": 0
   },
   "atrasadas": 0,
-  "originales": 0
+  "originales": 1
  },
  {
   "cuando": "2026-12-22T06:04:12.996Z",

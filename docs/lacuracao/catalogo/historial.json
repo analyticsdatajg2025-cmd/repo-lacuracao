@@ -1,11 +1,11 @@
 [
  {
-  "cuando": "2026-12-22T17:04:34.132Z",
+  "cuando": "2026-12-22T17:08:40.882Z",
   "productos": 16407,
   "nuevas": 29,
   "reusadas": 16378,
   "retiradas": 443,
-  "borradas": 38,
+  "borradas": 41,
   "paso": "Unir",
   "leidos": 16483,
   "fuera": {
