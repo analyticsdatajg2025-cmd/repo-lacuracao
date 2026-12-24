@@ -73,6 +73,7 @@ jobs:
             auto/recetas/*/*
             motor/*
             docs/*/*/historial.json
+            docs/*/*/guardian.json
           sparse-checkout-cone-mode: false
       - id: l
         env:

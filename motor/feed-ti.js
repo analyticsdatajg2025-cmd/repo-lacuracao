@@ -63,6 +63,10 @@ function anterior(slugs) {
     if (lista[0]) n = Math.max(n, Number(lista[0].leidos) || 0);
     const conFecha = lista.find(e => e.ti_modificado);
     if (conFecha) lm = Math.max(lm, Date.parse(conFecha.ti_modificado) || 0);
+    // El guardián de precios (motor/guardian.js) también anota la copia que usó.
+    const g = leerJson(path.join(RAIZ, 'docs', slug, 'guardian.json'), []);
+    const gu = Array.isArray(g) ? g.find(e => e && e.ti_modificado) : null;
+    if (gu) lm = Math.max(lm, Date.parse(gu.ti_modificado) || 0);
   }
   return { lm, n };
 }
@@ -133,4 +137,4 @@ async function main() {
 }
 
 if (require.main === module) main().catch(e => { console.error('ERROR: ' + e.message); process.exitCode = 1; });
-module.exports = { claveFeed };
+module.exports = { claveFeed, leerUna, anterior, fecha };

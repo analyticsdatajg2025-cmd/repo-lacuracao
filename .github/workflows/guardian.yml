@@ -1,0 +1,86 @@
+# Guardián de precios (I-18, 2026-12-24). En el repo va como .github/workflows/guardian.yml (lo copia
+# motor/armar-repo.js).
+#
+# Cada 30 min compara el feed publicado con el feed actual de la tienda (motor/guardian.js). Si un precio o
+# el stock cambió, reescribe feed.csv en el momento con los datos de hoy (foto original para lo que cambió
+# de precio, pieza con marco para el resto) y pide una corrida de «Feeds a Pages» que vuelve a poner el
+# marco a lo que cambió. Así el feed que lee Meta nunca queda más de ~30 min detrás de la tienda.
+#
+# Lo dispara el reloj de GitHub (que se salta disparos) y también el reloj de la nube cada 30 min.
+# Minutos 20 y 50: según TI, el feed de efe se genera a las horas en punto y tarda ~15 min (listo a
+# los :15) y el de lacuracao a las y media y tarda ~10 min (listo a los :40). Así cada vuelta lee justo
+# después de una generación de cada tienda.
+name: Guardián de precios
+
+on:
+  schedule:
+    - cron: '20,50 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+# Un guardián a la vez. Grupo propio: compartir el de «Feeds a Pages» podría cancelar una corrida en cola.
+concurrency:
+  group: guardian-precios
+  cancel-in-progress: false
+
+jobs:
+  revisar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: ¿Hay una corrida de feeds en camino?
+        id: otra
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # Si «Feeds a Pages» está en curso o en cola, ella lee la tienda y publica en minutos: no se pisa.
+          n=$(gh api "repos/${GITHUB_REPOSITORY}/actions/workflows/publica.yml/runs?per_page=20" --jq '[.workflow_runs[] | select(.status == "queued" or .status == "in_progress" or .status == "pending" or .status == "waiting")] | length' 2>/dev/null || echo 0)
+          echo "corridas=${n:-0}" >> "$GITHUB_OUTPUT"
+          [ "${n:-0}" -gt 0 ] && echo "Hay $n corrida(s) de feeds en camino: el guardián espera a la próxima vuelta" || true
+      - uses: actions/checkout@v4
+        if: steps.otra.outputs.corridas == '0'
+        with:
+          sparse-checkout: |
+            auto/*
+            auto/recetas/*
+            auto/recetas/*/*
+            motor/*
+            app/js/*
+            docs/*/*/feed.csv
+            docs/*/*/estado.json
+            docs/*/*/historial.json
+            docs/*/*/guardian.json
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-node@v4
+        if: steps.otra.outputs.corridas == '0'
+        with:
+          node-version: 22
+      - name: Comparar con la tienda y corregir
+        id: g
+        if: steps.otra.outputs.corridas == '0'
+        env:
+          PROXY_NUBE: https://mkt-sistemas.analytics-data-jg-2025.workers.dev/proxy
+        run: node motor/guardian.js
+      - name: Publicar y pedir el marco para lo que cambió
+        if: steps.otra.outputs.corridas == '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CAMBIADOS: ${{ steps.g.outputs.cambiados }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email 'github-actions[bot]@users.noreply.github.com'
+          git add docs
+          git diff --cached --quiet && { echo "Nada que publicar"; exit 0; }
+          git commit -q -m "Guardián de precios: $(TZ=America/Lima date '+%Y-%m-%d %H:%M') (Lima)"
+          for intento in 1 2 3 4 5; do
+            git push origin "HEAD:${GITHUB_REF_NAME}" && break
+            [ "$intento" = 5 ] && { echo "::error::No se pudo publicar la corrección"; exit 1; }
+            sleep $((intento * 10)); git pull -q --rebase -X theirs origin "${GITHUB_REF_NAME}" || exit 1
+          done
+          for slug in $CAMBIADOS; do
+            gh workflow run publica.yml --ref "${GITHUB_REF_NAME}" -f slug="$slug" -f partes=4 \
+              && echo "Corrida pedida para $slug (pone el marco a lo que cambió)" >> "$GITHUB_STEP_SUMMARY"
+          done
