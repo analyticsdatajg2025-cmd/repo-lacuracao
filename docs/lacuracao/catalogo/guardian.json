@@ -1,5 +1,37 @@
 [
  {
+  "cuando": "2026-12-24T23:35:31.365Z",
+  "ti_modificado": "2026-12-24T23:29:31.000Z",
+  "ti_via": "directo",
+  "productos": 15950,
+  "cambios": 107,
+  "entraron": 49,
+  "salieron": 35,
+  "con_marco": 15835,
+  "muestra": [
+   "ri-769",
+   "blstkagrrd053",
+   "ckstsm2885r053",
+   "re166fs-h",
+   "4896 pg ne bord",
+   "gcstbs5004053",
+   "gt33wpp",
+   "gt31wpp",
+   "erd090g2hwb",
+   "mtp03be/a",
+   "mtp43be/a",
+   "g24 steel grey",
+   "g34 black beaut",
+   "p9_blanco",
+   "th-100n02",
+   "rt53dg6750b1pe",
+   "gs66sdp",
+   "boextr400w-j",
+   "boliq1.5/450-j",
+   "ch10plus"
+  ]
+ },
+ {
   "cuando": "2026-12-24T23:22:27.846Z",
   "ti_modificado": "2026-12-24T07:17:09.000Z",
   "ti_via": "nube",
