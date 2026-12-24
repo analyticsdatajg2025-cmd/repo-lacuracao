@@ -1,5 +1,27 @@
 [
  {
+  "cuando": "2026-12-24T20:05:30.199Z",
+  "ti_modificado": "2026-12-24T19:57:14.000Z",
+  "ti_via": "directo",
+  "productos": 15950,
+  "cambios": 10,
+  "entraron": 0,
+  "salieron": 1,
+  "con_marco": 15950,
+  "muestra": [
+   "BLSTKAGRRD053",
+   "GCSTBS5004053",
+   "GT33WPP",
+   "RT53DG6750B1PE",
+   "BOLIQ1.5/450-J",
+   "CKSTAF40WDDF",
+   "CX-LIC2/1500M",
+   "RE180LFS-H",
+   "GT29WPY",
+   "JBLPB130WHT"
+  ]
+ },
+ {
   "cuando": "2026-12-24T19:50:29.220Z",
   "ti_modificado": "2026-12-24T18:59:27.000Z",
   "ti_via": "directo",
