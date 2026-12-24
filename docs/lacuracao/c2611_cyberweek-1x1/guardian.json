@@ -1,5 +1,37 @@
 [
  {
+  "cuando": "2026-12-24T21:05:26.615Z",
+  "ti_modificado": "2026-12-24T20:50:48.000Z",
+  "ti_via": "directo",
+  "productos": 15951,
+  "cambios": 60,
+  "entraron": 2,
+  "salieron": 1,
+  "con_marco": 15889,
+  "muestra": [
+   "G24 STEEL GREY",
+   "G34 BLACK BEAUT",
+   "MYWY3BE/A",
+   "14PRO+BLACK",
+   "SM-R530NZWALTA",
+   "SM-R630NZWALTA",
+   "SM-A165MZKFLTP",
+   "SM-A366ELVALTP",
+   "SM-A366ELVFLTP",
+   "SM-A366EZKALTP",
+   "SM-A366EZKFLTP",
+   "SM-A566ELIBLTP",
+   "SM-A566EZKBLTP",
+   "SM-A566EZKFLTP",
+   "50IBLACK",
+   "50IGREY",
+   "HOT50BLACK",
+   "HOT50GREY",
+   "EDGE50FUSIONCEL",
+   "G05ROJO"
+  ]
+ },
+ {
   "cuando": "2026-12-24T20:50:28.062Z",
   "ti_modificado": "2026-12-24T19:57:14.000Z",
   "ti_via": "directo",
