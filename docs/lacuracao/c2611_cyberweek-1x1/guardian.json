@@ -1,0 +1,32 @@
+[
+ {
+  "cuando": "2026-12-24T15:56:30.851Z",
+  "ti_modificado": "2026-12-24T14:30:08.000Z",
+  "ti_via": "directo",
+  "productos": 15936,
+  "cambios": 18,
+  "entraron": 12,
+  "salieron": 7,
+  "con_marco": 15916,
+  "muestra": [
+   "CORDOVA PLUS",
+   "L-1A101",
+   "ERD090G2HWB",
+   "CANTABRIA",
+   "REINV263NFSD-M",
+   "SBS436NFI-H",
+   "GTX-WF2160",
+   "MG6K4BE/A",
+   "CX-LIC2/1600D",
+   "CH50PLUS",
+   "SETX16VAJINAT",
+   "GALA10",
+   "ERS53F2P5CB",
+   "WT17OBVTB",
+   "EFH30S2P5AW",
+   "CH45PLUS",
+   "CFI-2115A",
+   "CI-220IBL"
+  ]
+ }
+]
