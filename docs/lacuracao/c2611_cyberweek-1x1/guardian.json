@@ -1,5 +1,22 @@
 [
  {
+  "cuando": "2026-12-24T19:05:53.015Z",
+  "ti_modificado": "2026-12-24T18:59:27.000Z",
+  "ti_via": "nube",
+  "productos": 15951,
+  "cambios": 5,
+  "entraron": 4,
+  "salieron": 3,
+  "con_marco": 15947,
+  "muestra": [
+   "CKSTSM2885R053",
+   "GS66SDP",
+   "BOCAFE12TZS-J",
+   "ZAEG0050PE",
+   "UN55U8000HGXPE"
+  ]
+ },
+ {
   "cuando": "2026-12-24T18:50:30.927Z",
   "ti_modificado": "2026-12-24T18:07:36.000Z",
   "ti_via": "directo",
