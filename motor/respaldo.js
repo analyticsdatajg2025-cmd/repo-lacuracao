@@ -32,7 +32,8 @@ function raizPages(slug) {
 
 async function bajar(url) {
   const nube = /^https:\/\/[\w.-]+\/proxy$/.test(process.env.PROXY_NUBE || '') ? process.env.PROXY_NUBE : '';
-  for (const u of [url, nube && nube + '?url=' + encodeURIComponent(url)].filter(Boolean)) {
+  // Por la nube con ?_=: ninguna caché en el camino puede devolver una copia guardada (I-18).
+  for (const u of [url, nube && nube + '?url=' + encodeURIComponent(url + (url.includes('?') ? '&' : '?') + '_=' + Date.now())].filter(Boolean)) {
     try {
       const r = await fetch(u, { headers: CABECERAS, signal: AbortSignal.timeout(600e3) });
       if (r.ok) return await r.text();

@@ -58,8 +58,10 @@ jobs:
   recetas:
     runs-on: ubuntu-latest
     outputs:
-      matriz: ${{ steps.l.outputs.matriz }}
-      feeds: ${{ steps.l.outputs.feeds }}
+      # Sin los feeds cuya copia de la tienda no pasó la revisión (paso «f»). Si ese paso se cayera por un
+      # error del propio script, queda la lista de «l» y las partes bajan el feed como antes.
+      matriz: ${{ steps.f.outputs.matriz || steps.l.outputs.matriz }}
+      feeds: ${{ steps.f.outputs.feeds || steps.l.outputs.feeds }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -69,6 +71,7 @@ jobs:
             auto/*
             auto/recetas/*
             auto/recetas/*/*
+            motor/*
             docs/*/*/historial.json
           sparse-checkout-cone-mode: false
       - id: l
@@ -146,6 +149,24 @@ jobs:
             fs.appendFileSync(salida, "feeds=" + JSON.stringify(feeds) + "\n");
             console.log(feeds.length ? feeds.map(f => f.slug + " en " + f.de + " partes").join("\n") : "Ninguna receta tiene una hora vencida sin publicar");
           '
+      # Una sola lectura del feed de la tienda por corrida (I-18): se baja aquí, se revisa (que sea un feed,
+      # sin cachés en el camino, no más viejo que el de la corrida pasada) y todas las partes usan esta
+      # misma copia. Un feed cuya copia no pasa la revisión no se publica en esta corrida: queda el anterior.
+      - id: f
+        if: steps.l.outputs.matriz != '[]'
+        continue-on-error: true
+        env:
+          FEEDS: ${{ steps.l.outputs.feeds }}
+          MATRIZ: ${{ steps.l.outputs.matriz }}
+          PROXY_NUBE: https://mkt-sistemas.analytics-data-jg-2025.workers.dev/proxy
+        run: node motor/feed-ti.js "$RUNNER_TEMP/feeds-ti"
+      - name: Guardar la copia del feed para las partes
+        if: steps.f.outcome == 'success'
+        uses: actions/upload-artifact@v4
+        with:
+          name: feeds-ti
+          path: ${{ runner.temp }}/feeds-ti
+          retention-days: 1
 
   dibujar:
     needs: recetas
@@ -195,9 +216,16 @@ jobs:
             fotos-${{ matrix.tarea.slug }}-${{ matrix.tarea.de }}-${{ matrix.tarea.parte }}-
       - name: Contar la caché
         run: echo "ANTES=$(ls '${{ runner.temp }}/fotos' 2>/dev/null | wc -l)" >> "$GITHUB_ENV"
+      - name: Copia única del feed (I-18)
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: feeds-ti
+          path: ${{ runner.temp }}/feeds-ti
       - name: Dibujar
         env:
           LIMITE: ${{ github.event.inputs.limite }}
+          FEEDS_LOCAL: ${{ runner.temp }}/feeds-ti
           # Si la tienda corta las fotos a esta máquina, se piden por la nube del sistema (motor/servidor.js).
           PROXY_NUBE: https://mkt-sistemas.analytics-data-jg-2025.workers.dev/proxy
           FOTOS_CACHE: ${{ runner.temp }}/fotos
@@ -256,9 +284,16 @@ jobs:
           pattern: parte-*
           path: .
           merge-multiple: true
+      - name: Copia única del feed (para anotar de cuándo es en el historial)
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: feeds-ti
+          path: ${{ runner.temp }}/feeds-ti
       - name: Unir las partes y escribir el CSV
         env:
           FEEDS: ${{ needs.recetas.outputs.feeds }}
+          FEEDS_LOCAL: ${{ runner.temp }}/feeds-ti
         run: |
           echo "$FEEDS" | node -e '
             let t = ""; process.stdin.on("data", d => t += d).on("end", () => {

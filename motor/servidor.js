@@ -69,7 +69,21 @@ const esFoto = u => /\.(jpe?g|png|webp|gif)(\?|$)/i.test(u);
 // en vez del CSV (su WAF cortó esa máquina) y la corrida entera cayó. Si el feed no llega bien directo
 // (error, o una página HTML donde va un CSV/TXT), se pide una vez por la nube.
 const esPaginaHtml = buf => /^\s*(<!doctype html|<html|<head|<body|<HTML>)/i.test(buf.subarray(0, 300).toString('utf8'));
+// Copia única del feed (I-18, 2026-12-24): el job «recetas» baja el feed una sola vez y lo revisa
+// (motor/feed-ti.js); todas las partes leen esa misma copia. Así ninguna parte puede quedar con una
+// versión distinta (vieja) que las demás. Si la copia no está, se baja como antes.
+const FEEDS_LOCAL = process.env.FEEDS_LOCAL || '';
+function feedLocal(destino) {
+  if (!FEEDS_LOCAL) return null;
+  try {
+    const buf = fs.readFileSync(path.join(FEEDS_LOCAL, require('crypto').createHash('sha1').update(destino).digest('hex')));
+    console.log(`  Feed: copia única de esta corrida (${buf.length} bytes)`);
+    return { status: 200, ok: true, tipo: 'text/csv; charset=utf-8', buf };
+  } catch { console.log('  Feed: no hay copia única para esta URL, se baja directo'); return null; }
+}
 async function traerFeed(destino) {
+  const local = feedLocal(destino);
+  if (local) return local;
   let motivo = '';
   try {
     const r = await traer(destino);
@@ -78,7 +92,9 @@ async function traerFeed(destino) {
   } catch (e) { motivo = e.message; }
   if (!NUBE) throw new Error(motivo);
   console.log(`  Feed directo falló (${motivo}): se pide por la nube`);
-  return traer(NUBE + '?url=' + encodeURIComponent(destino));
+  // Con ?_= nadie en el camino (la caché de la tienda ni la de Cloudflare) puede devolver una copia guardada.
+  const fresco = destino + (destino.includes('?') ? '&' : '?') + '_=' + Date.now();
+  return traer(NUBE + '?url=' + encodeURIComponent(fresco));
 }
 // Caché de fotos originales en disco (I-13, 2026-11-16): en un cambio de marco se redibuja todo el
 // catálogo, y bajar 17 mil fotos de golpe hizo que la tienda cortara las descargas. Con FOTOS_CACHE
@@ -131,7 +147,7 @@ function nubeDisponible() {
   return !motivo;
 }
 async function traerFoto(destino) {
-  if (!esFoto(destino)) return NUBE ? traerFeed(destino) : traer(destino);
+  if (!esFoto(destino)) return traerFeed(destino);
   const c = leerCache(destino);
   if (c) { stats.cache++; return c; }
   let r = null;

@@ -193,7 +193,7 @@ async function main() {
           leidos: r.leidos, fuera: r.fuera, // leídos del feed y cuántos se quitaron por motivo
           // Pendientes de redibujar: con pieza vieja (marco o precio anterior) o con su foto original.
           // reintenta.yml los mira y lanza un repaso sin esperar a la próxima hora.
-          atrasadas: r.atrasadas || 0, originales: r.originales || 0 });
+          atrasadas: r.atrasadas || 0, originales: r.originales || 0, ...copiaTi(slug) });
       decir(slug, `Log de cambios al día (${paginas} corridas guardadas)`);
     } catch (e) { decir(slug, 'No se pudo escribir el log de cambios: ' + e.message); }
   }
@@ -202,6 +202,16 @@ async function main() {
   console.log('\n' + resumen);
   if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, '## Feed a Pages\n\n' + resumen + '\n');
   decir(slug, 'Listo ' + JSON.stringify(r));
+}
+
+// De cuándo es la copia del feed de la tienda que usó esta corrida (motor/feed-ti.js la deja en FEEDS_LOCAL).
+// La próxima corrida no acepta una copia más vieja que esta (I-18).
+function copiaTi(slug) {
+  try {
+    const url = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'auto', 'recetas', slug + '.json'), 'utf8')).feed_url;
+    const t = JSON.parse(fs.readFileSync(path.join(process.env.FEEDS_LOCAL || '', 'ti.json'), 'utf8'))[url];
+    return t ? { ti_modificado: t.modificado || '', ti_via: t.via } : {};
+  } catch { return {}; }
 }
 
 main().catch(e => { console.error('ERROR: ' + e.message); process.exitCode = 1; });
