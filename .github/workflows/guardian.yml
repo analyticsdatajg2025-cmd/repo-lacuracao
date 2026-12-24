@@ -1,20 +1,20 @@
 # Guardián de precios (I-18, 2026-12-24). En el repo va como .github/workflows/guardian.yml (lo copia
 # motor/armar-repo.js).
 #
-# Cada 30 min compara el feed publicado con el feed actual de la tienda (motor/guardian.js). Si un precio o
+# Cada 15 min compara el feed publicado con el feed actual de la tienda (motor/guardian.js). Si un precio o
 # el stock cambió, reescribe feed.csv en el momento con los datos de hoy (foto original para lo que cambió
 # de precio, pieza con marco para el resto) y pide una corrida de «Feeds a Pages» que vuelve a poner el
-# marco a lo que cambió. Así el feed que lee Meta nunca queda más de ~30 min detrás de la tienda.
+# marco a lo que cambió. Así el feed que lee Meta queda a lo más ~15 min detrás de la tienda.
 #
-# Lo dispara el reloj de GitHub (que se salta disparos) y también el reloj de la nube cada 30 min.
-# Minutos 20 y 50: según TI, el feed de efe se genera a las horas en punto y tarda ~15 min (listo a
-# los :15) y el de lacuracao a las y media y tarda ~10 min (listo a los :40). Así cada vuelta lee justo
-# después de una generación de cada tienda.
+# Lo dispara el reloj de la nube cada 15 min (minutos 5, 20, 35 y 50) y, de respaldo, el de GitHub, que
+# casi nunca llega. TI genera sus feeds cada hora (efe a la hora en punto, lacuracao a la y media) pero
+# cada generación tarda de 10 a 40 min (medido el 2026-12-24), así que no hay un minuto fijo que caiga
+# siempre justo después: cada 15 min el feed queda a lo más ~15 min detrás de TI.
 name: Guardián de precios
 
 on:
   schedule:
-    - cron: '20,50 * * * *'
+    - cron: '5,20,35,50 * * * *'
   workflow_dispatch:
 
 permissions:

@@ -1,11 +1,11 @@
-// Guardián de precios (I-18, 2026-12-24): cada 30 min compara el feed publicado con el feed actual de la
+// Guardián de precios (I-18, 2026-12-24): cada 15 min compara el feed publicado con el feed actual de la
 // tienda. Si un producto cambió de precio, de precio anterior o de disponibilidad, o salió o entró al
 // feed de la tienda, reescribe feed.csv en el momento con los datos de hoy:
 //   - el producto que mantiene su precio conserva su pieza con marco;
 //   - el que cambió de precio sale con la foto original de la tienda (su pieza vieja muestra otro precio);
 //   - el agotado sale «out of stock», como lo manda la tienda, y el que ya no está en la tienda se quita.
 // Después pide una corrida de «Feeds a Pages» para ese feed, que dibuja con marco solo lo que cambió.
-// Así el feed nunca queda más de ~30 min detrás de la tienda, aunque la próxima hora programada sea en 8 h.
+// Así el feed nunca queda más de ~15 min detrás de la tienda, aunque la próxima hora programada sea en 8 h.
 //
 // No escribe historial.json: ahí cada corrida marca la hora que publicó, y una entrada del guardián haría
 // creer a publica.yml que la hora programada ya salió. Lleva su propio log en docs/<slug>/guardian.json.
