@@ -32,7 +32,7 @@ on:
   workflow_dispatch:
     inputs:
       slug:
-        description: 'tienda/nombre (vacío = las que tocan esta hora)'
+        description: 'tienda/nombre, o varios separados por espacio (vacío = las que tocan esta hora)'
         required: false
       partes:
         description: 'en cuántas partes repartir (vacío = lo que diga la receta)'
@@ -86,7 +86,7 @@ jobs:
           echo "Hora de Lima: $HORA"
           node -e '
             const fs = require("fs"), path = require("path");
-            const hora = process.env.HORA, manual = (process.env.SLUG_MANUAL || "").trim();
+            const hora = process.env.HORA, manual = (process.env.SLUG_MANUAL || "").trim().split(/[\s,]+/).filter(Boolean);
             const pManual = Number(process.env.PARTES_MANUAL) || 0;
             // «Actualizar ahora»: auto/ahora.json trae los feeds pedidos desde el panel. Se atiende solo
             // si el pedido es de hace menos de 6 h, para que un revert viejo no relance nada.
@@ -127,7 +127,7 @@ jobs:
                 if (!f.endsWith(".json")) continue;
                 const slug = t.name + "/" + f.slice(0, -5);
                 let r; try { r = JSON.parse(fs.readFileSync(path.join(raiz, t.name, f), "utf8")); } catch { continue; }
-                if (manual) { if (slug !== manual) continue; }
+                if (manual.length) { if (!manual.includes(slug)) continue; }
                 else if (process.env.EVENTO === "push") {
                   if (!ahora || !ahora.has(slug)) continue;
                   if (ahora.auto && !vencida(slug, Array.isArray(r.horas) && r.horas.length ? r.horas : ["07:00", "15:00"])) continue;
@@ -402,10 +402,11 @@ jobs:
           espera=$(( (n + 1) * 4 )); [ "$espera" -gt 15 ] && espera=15
           echo "Pendientes:"; cat pendientes.txt
           echo "Repaso $((n + 1)) en $espera min (espera para no castigar a la tienda)"; sleep $((espera * 60))
-          while read -r slug pend; do
-            gh workflow run publica.yml --ref "${{ github.event.repository.default_branch }}" -f slug="$slug" -f partes=4 -f repaso=$((n + 1)) \
-              && echo "Repaso $((n + 1)) lanzado para $slug ($pend pendientes)" >> "$GITHUB_STEP_SUMMARY"
-          done < pendientes.txt
+          # Un solo pedido con todos los feeds: dos pedidos seguidos hacen que GitHub cancele el que espera
+          # (la concurrencia guarda una sola corrida en cola), y uno de los feeds se quedaba sin repaso.
+          slugs=$(cut -d' ' -f1 pendientes.txt | tr '\n' ' ')
+          gh workflow run publica.yml --ref "${{ github.event.repository.default_branch }}" -f slug="$slugs" -f partes=4 -f repaso=$((n + 1)) \
+            && echo "Repaso $((n + 1)) lanzado para: $slugs" >> "$GITHUB_STEP_SUMMARY"
 
   # Respaldo sin marco: si «dibujar» o «unir» fallan, la URL del feed no se queda vieja. Para cada feed
   # de esta corrida que no publicó, se escribe el feed de la tienda tal cual (fotos originales, precios

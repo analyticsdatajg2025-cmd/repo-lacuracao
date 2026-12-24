@@ -80,7 +80,7 @@ jobs:
             [ "$intento" = 5 ] && { echo "::error::No se pudo publicar la corrección"; exit 1; }
             sleep $((intento * 10)); git pull -q --rebase -X theirs origin "${GITHUB_REF_NAME}" || exit 1
           done
-          for slug in $CAMBIADOS; do
-            gh workflow run publica.yml --ref "${GITHUB_REF_NAME}" -f slug="$slug" -f partes=4 \
-              && echo "Corrida pedida para $slug (pone el marco a lo que cambió)" >> "$GITHUB_STEP_SUMMARY"
-          done
+          # Un solo pedido con todos los feeds cambiados: dos pedidos seguidos hacen que GitHub cancele el
+          # que espera en cola.
+          [ -n "$CAMBIADOS" ] && gh workflow run publica.yml --ref "${GITHUB_REF_NAME}" -f slug="$CAMBIADOS" -f partes=4 \
+            && echo "Corrida pedida para: $CAMBIADOS (pone el marco a lo que cambió)" >> "$GITHUB_STEP_SUMMARY" || true
