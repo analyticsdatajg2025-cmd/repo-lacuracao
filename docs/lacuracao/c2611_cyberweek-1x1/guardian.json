@@ -1,5 +1,35 @@
 [
  {
+  "cuando": "2026-12-24T16:31:08.333Z",
+  "ti_modificado": "2026-12-24T16:11:17.000Z",
+  "ti_via": "nube",
+  "productos": 15934,
+  "cambios": 18,
+  "entraron": 5,
+  "salieron": 7,
+  "con_marco": 15926,
+  "muestra": [
+   "VJ-182",
+   "VCGH-811",
+   "4896 PG NE BORD",
+   "VWEC-1",
+   "LG-750TCG",
+   "VL1380-V25",
+   "CO99BINV-M",
+   "MG6J4BE/A",
+   "MG6K4BE/A",
+   "MG6M4BE/A",
+   "MI120SINV-M",
+   "PE9358310A",
+   "UN43M70HAGXPE",
+   "POGKCW20040",
+   "PS11701069",
+   "CFI-2115A",
+   "TH-AF40DNV",
+   "CI-220IBL"
+  ]
+ },
+ {
   "cuando": "2026-12-24T15:56:30.851Z",
   "ti_modificado": "2026-12-24T14:30:08.000Z",
   "ti_via": "directo",
