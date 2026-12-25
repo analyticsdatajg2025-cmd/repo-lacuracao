@@ -1,5 +1,19 @@
 [
  {
+  "cuando": "2026-12-25T21:05:37.703Z",
+  "ti_modificado": "2026-12-25T21:01:03.000Z",
+  "ti_via": "nube",
+  "productos": 15944,
+  "cambios": 2,
+  "entraron": 1,
+  "salieron": 2,
+  "con_marco": 15943,
+  "muestra": [
+   "NEO3GT-256-12AMA",
+   "58NU850BPSD"
+  ]
+ },
+ {
   "cuando": "2026-12-25T20:50:26.605Z",
   "ti_modificado": "2026-12-25T19:56:52.000Z",
   "ti_via": "directo",
