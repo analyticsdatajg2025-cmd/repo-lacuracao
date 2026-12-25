@@ -1,5 +1,19 @@
 [
  {
+  "cuando": "2026-12-25T03:20:28.335Z",
+  "ti_modificado": "2026-12-25T03:09:36.000Z",
+  "ti_via": "directo",
+  "productos": 15943,
+  "cambios": 2,
+  "entraron": 0,
+  "salieron": 4,
+  "con_marco": 15943,
+  "muestra": [
+   "RI-439DI",
+   "ERS53F2P5CB"
+  ]
+ },
+ {
   "cuando": "2026-12-25T03:05:34.038Z",
   "ti_modificado": "2026-12-25T01:44:22.000Z",
   "ti_via": "directo",
