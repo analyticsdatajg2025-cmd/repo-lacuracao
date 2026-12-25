@@ -1,5 +1,18 @@
 [
  {
+  "cuando": "2026-12-25T20:05:28.898Z",
+  "ti_modificado": "2026-12-25T19:56:52.000Z",
+  "ti_via": "directo",
+  "productos": 15945,
+  "cambios": 1,
+  "entraron": 0,
+  "salieron": 2,
+  "con_marco": 15945,
+  "muestra": [
+   "BGCAM4MARILL"
+  ]
+ },
+ {
   "cuando": "2026-12-25T19:50:29.610Z",
   "ti_modificado": "2026-12-25T18:50:20.000Z",
   "ti_via": "directo",
