@@ -1,5 +1,18 @@
 [
  {
+  "cuando": "2026-12-25T15:05:29.057Z",
+  "ti_modificado": "2026-12-25T15:03:26.000Z",
+  "ti_via": "directo",
+  "productos": 15950,
+  "cambios": 1,
+  "entraron": 0,
+  "salieron": 0,
+  "con_marco": 15950,
+  "muestra": [
+   "UN65M80HAGXPE"
+  ]
+ },
+ {
   "cuando": "2026-12-25T14:50:32.474Z",
   "ti_modificado": "2026-12-25T14:18:38.000Z",
   "ti_via": "directo",
