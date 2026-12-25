@@ -1,5 +1,18 @@
 [
  {
+  "cuando": "2026-12-25T18:50:27.135Z",
+  "ti_modificado": "2026-12-25T18:50:20.000Z",
+  "ti_via": "directo",
+  "productos": 15947,
+  "cambios": 1,
+  "entraron": 0,
+  "salieron": 0,
+  "con_marco": 15947,
+  "muestra": [
+   "15-FD2350LA"
+  ]
+ },
+ {
   "cuando": "2026-12-25T18:35:31.021Z",
   "ti_modificado": "2026-12-25T18:01:52.000Z",
   "ti_via": "directo",
