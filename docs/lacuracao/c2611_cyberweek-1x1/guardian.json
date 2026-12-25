@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-25T15:20:30.397Z",
+  "ti_modificado": "2026-12-25T15:03:26.000Z",
+  "ti_via": "directo",
+  "productos": 15950,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-25T15:05:29.057Z",
   "ti_modificado": "2026-12-25T15:03:26.000Z",
   "ti_via": "directo",
