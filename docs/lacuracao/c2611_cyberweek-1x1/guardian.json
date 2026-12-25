@@ -1,5 +1,19 @@
 [
  {
+  "cuando": "2026-12-25T18:05:31.876Z",
+  "ti_modificado": "2026-12-25T18:01:52.000Z",
+  "ti_via": "directo",
+  "productos": 15947,
+  "cambios": 2,
+  "entraron": 0,
+  "salieron": 2,
+  "con_marco": 15947,
+  "muestra": [
+   "EFH20S2P5AW",
+   "UN65M80HAGXPE"
+  ]
+ },
+ {
   "cuando": "2026-12-25T17:50:29.132Z",
   "ti_modificado": "2026-12-25T16:44:30.000Z",
   "ti_via": "directo",
