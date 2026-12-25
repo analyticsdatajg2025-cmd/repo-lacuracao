@@ -1,5 +1,19 @@
 [
  {
+  "cuando": "2026-12-25T03:50:36.573Z",
+  "ti_modificado": "2026-12-25T03:43:46.000Z",
+  "ti_via": "directo",
+  "productos": 15943,
+  "cambios": 2,
+  "entraron": 0,
+  "salieron": 0,
+  "con_marco": 15943,
+  "muestra": [
+   "GS51MPD",
+   "WT19OBVTB"
+  ]
+ },
+ {
   "cuando": "2026-12-25T03:35:31.209Z",
   "ti_modificado": "2026-12-25T03:09:36.000Z",
   "ti_via": "directo",
