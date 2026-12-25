@@ -1,5 +1,37 @@
 [
  {
+  "cuando": "2026-12-25T14:20:30.332Z",
+  "ti_modificado": "2026-12-25T14:18:38.000Z",
+  "ti_via": "directo",
+  "productos": 15950,
+  "cambios": 33,
+  "entraron": 7,
+  "salieron": 0,
+  "con_marco": 15924,
+  "muestra": [
+   "CO360B-M",
+   "WT25PBVS6",
+   "CHDHX-121-RW",
+   "GS51MPD",
+   "GS66SDP",
+   "WD11PVC3S6",
+   "JBLWAVEBEAMBK",
+   "REINV263NFSD-M",
+   "HYLED5529QG",
+   "HYLED3259QG",
+   "HYLED4326QG",
+   "HYLED6513QG",
+   "HYLED7007QG",
+   "HYRF1252F",
+   "HYLED5030QG",
+   "WT19OBVTB",
+   "ERS45F2P5EB",
+   "GALA10",
+   "CDCULINARIA9",
+   "EFH20S2P5AW"
+  ]
+ },
+ {
   "cuando": "2026-12-25T14:05:49.208Z",
   "ti_modificado": "2026-12-25T03:43:46.000Z",
   "ti_via": "directo",
