@@ -1,5 +1,28 @@
 [
  {
+  "cuando": "2026-12-25T23:35:30.154Z",
+  "ti_modificado": "2026-12-25T23:29:39.000Z",
+  "ti_via": "directo",
+  "productos": 15942,
+  "cambios": 11,
+  "entraron": 6,
+  "salieron": 10,
+  "con_marco": 15936,
+  "muestra": [
+   "v2000 bord",
+   "wt25pbvs6",
+   "rt35dg5720s9pe",
+   "gs66sdp",
+   "rs3p558nm11",
+   "ers45f2p5eb",
+   "ers53f2p5cb",
+   "15-fd2350la",
+   "efh20s2p5aw",
+   "un65m80hagxpe",
+   "cx-fana2070"
+  ]
+ },
+ {
   "cuando": "2026-12-25T23:20:35.355Z",
   "ti_modificado": "2026-12-25T07:50:18.000Z",
   "ti_via": "directo",
