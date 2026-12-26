@@ -1,5 +1,18 @@
 [
  {
+  "cuando": "2026-12-26T14:05:27.793Z",
+  "ti_modificado": "2026-12-26T13:58:03.000Z",
+  "ti_via": "directo",
+  "productos": 15937,
+  "cambios": 1,
+  "entraron": 0,
+  "salieron": 0,
+  "con_marco": 15937,
+  "muestra": [
+   "UN75U8000HGXPE"
+  ]
+ },
+ {
   "cuando": "2026-12-26T13:50:28.671Z",
   "ti_modificado": "2026-12-26T12:43:44.000Z",
   "ti_via": "directo",
