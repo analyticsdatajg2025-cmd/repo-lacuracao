@@ -1,5 +1,23 @@
 [
  {
+  "cuando": "2026-12-26T16:05:28.272Z",
+  "ti_modificado": "2026-12-26T15:57:41.000Z",
+  "ti_via": "directo",
+  "productos": 15936,
+  "cambios": 6,
+  "entraron": 0,
+  "salieron": 0,
+  "con_marco": 15936,
+  "muestra": [
+   "GS51MPD",
+   "WA17CG6441BVPE",
+   "GS66SXN",
+   "WD11PVC3S6",
+   "RI-389DI",
+   "PE9359170A"
+  ]
+ },
+ {
   "cuando": "2026-12-26T15:50:28.658Z",
   "ti_modificado": "2026-12-26T14:56:23.000Z",
   "ti_via": "directo",
