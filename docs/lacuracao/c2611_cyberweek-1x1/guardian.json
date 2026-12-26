@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-26T19:20:34.484Z",
+  "ti_modificado": "2026-12-26T18:45:12.000Z",
+  "ti_via": "directo",
+  "productos": 15933,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-26T19:05:31.351Z",
   "ti_modificado": "2026-12-26T18:45:12.000Z",
   "ti_via": "directo",
@@ -1667,12 +1674,5 @@
    "EFH30S2P5AW",
    "UN50M60HAGXPE"
   ]
- },
- {
-  "cuando": "2026-12-24T18:05:28.121Z",
-  "ti_modificado": "2026-12-24T16:49:20.000Z",
-  "ti_via": "directo",
-  "productos": 15951,
-  "cambios": 0
  }
 ]
