@@ -1,5 +1,27 @@
 [
  {
+  "cuando": "2026-12-26T17:20:28.674Z",
+  "ti_modificado": "2026-12-26T17:14:24.000Z",
+  "ti_via": "directo",
+  "productos": 15933,
+  "cambios": 10,
+  "entraron": 0,
+  "salieron": 3,
+  "con_marco": 15933,
+  "muestra": [
+   "S1663 NE BORD",
+   "JBLWAVEBEAMBK",
+   "65U65",
+   "CMP6030FX1",
+   "CKSTRCB10DFSKE",
+   "UN55M70HAGXPE",
+   "17TPROBLACK+BDL",
+   "COMBO IMACO4LA",
+   "EFH42S2P5AW",
+   "SMX100022526"
+  ]
+ },
+ {
   "cuando": "2026-12-26T17:05:41.826Z",
   "ti_modificado": "2026-12-26T15:57:41.000Z",
   "ti_via": "nube",
