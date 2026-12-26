@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-26T19:35:29.864Z",
+  "ti_modificado": "2026-12-26T18:45:12.000Z",
+  "ti_via": "directo",
+  "productos": 15933,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-26T19:20:34.484Z",
   "ti_modificado": "2026-12-26T18:45:12.000Z",
   "ti_via": "directo",
@@ -1653,26 +1660,5 @@
   "ti_via": "directo",
   "productos": 15950,
   "cambios": 0
- },
- {
-  "cuando": "2026-12-24T18:20:30.518Z",
-  "ti_modificado": "2026-12-24T18:07:36.000Z",
-  "ti_via": "directo",
-  "productos": 15950,
-  "cambios": 9,
-  "entraron": 5,
-  "salieron": 6,
-  "con_marco": 15944,
-  "muestra": [
-   "GT31WPP",
-   "TH-100N02",
-   "BOEXTR400W-J",
-   "WT3I2023UT",
-   "RX511PLUS",
-   "CH50PLUS",
-   "CO142BINV-M",
-   "EFH30S2P5AW",
-   "UN50M60HAGXPE"
-  ]
  }
 ]
