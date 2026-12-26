@@ -1,5 +1,22 @@
 [
  {
+  "cuando": "2026-12-26T19:50:28.876Z",
+  "ti_modificado": "2026-12-26T19:44:00.000Z",
+  "ti_via": "directo",
+  "productos": 15927,
+  "cambios": 5,
+  "entraron": 0,
+  "salieron": 6,
+  "con_marco": 15927,
+  "muestra": [
+   "CO250B-M",
+   "28299/011",
+   "VT38SPYC",
+   "UN55M70HAGXPE",
+   "N17PRO5GBLK+BUN"
+  ]
+ },
+ {
   "cuando": "2026-12-26T19:39:54.086Z",
   "ti_modificado": "2026-12-26T18:45:12.000Z",
   "ti_via": "directo",
@@ -1653,12 +1670,5 @@
    "ZAEG0050PE",
    "UN55U8000HGXPE"
   ]
- },
- {
-  "cuando": "2026-12-24T18:50:30.927Z",
-  "ti_modificado": "2026-12-24T18:07:36.000Z",
-  "ti_via": "directo",
-  "productos": 15950,
-  "cambios": 0
  }
 ]
