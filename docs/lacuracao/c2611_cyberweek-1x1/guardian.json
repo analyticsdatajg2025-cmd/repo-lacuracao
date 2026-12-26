@@ -1,5 +1,18 @@
 [
  {
+  "cuando": "2026-12-26T15:05:30.798Z",
+  "ti_modificado": "2026-12-26T14:56:23.000Z",
+  "ti_via": "directo",
+  "productos": 15936,
+  "cambios": 1,
+  "entraron": 1,
+  "salieron": 2,
+  "con_marco": 15935,
+  "muestra": [
+   "ERS53F2P5CB"
+  ]
+ },
+ {
   "cuando": "2026-12-26T14:50:30.978Z",
   "ti_modificado": "2026-12-26T13:58:03.000Z",
   "ti_via": "directo",
