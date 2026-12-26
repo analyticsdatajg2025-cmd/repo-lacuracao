@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-26T21:50:30.052Z",
+  "ti_modificado": "2026-12-26T21:24:23.000Z",
+  "ti_via": "directo",
+  "productos": 15924,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-26T21:35:28.905Z",
   "ti_modificado": "2026-12-26T21:24:23.000Z",
   "ti_via": "directo",
@@ -1645,12 +1652,5 @@
    "EDGE50FUSIONCEL",
    "G05ROJO"
   ]
- },
- {
-  "cuando": "2026-12-24T20:50:28.062Z",
-  "ti_modificado": "2026-12-24T19:57:14.000Z",
-  "ti_via": "directo",
-  "productos": 15950,
-  "cambios": 0
  }
 ]
