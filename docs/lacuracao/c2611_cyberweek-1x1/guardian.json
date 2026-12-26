@@ -1,5 +1,16 @@
 [
  {
+  "cuando": "2026-12-26T01:50:34.025Z",
+  "ti_modificado": "2026-12-26T01:44:22.000Z",
+  "ti_via": "nube",
+  "productos": 15940,
+  "cambios": 0,
+  "entraron": 0,
+  "salieron": 1,
+  "con_marco": 15940,
+  "muestra": []
+ },
+ {
   "cuando": "2026-12-26T01:35:25.566Z",
   "ti_modificado": "2026-12-26T00:46:15.000Z",
   "ti_via": "directo",
