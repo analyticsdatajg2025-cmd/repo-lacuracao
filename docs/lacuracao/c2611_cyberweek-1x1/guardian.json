@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-26T23:35:28.834Z",
+  "ti_modificado": "2026-12-26T22:42:28.000Z",
+  "ti_via": "directo",
+  "productos": 15926,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-26T23:20:29.210Z",
   "ti_modificado": "2026-12-26T22:42:28.000Z",
   "ti_via": "directo",
@@ -1623,19 +1630,5 @@
   "ti_via": "nube",
   "productos": 15954,
   "cambios": 0
- },
- {
-  "cuando": "2026-12-24T23:05:27.375Z",
-  "ti_modificado": "2026-12-24T22:57:08.000Z",
-  "ti_via": "directo",
-  "productos": 15954,
-  "cambios": 2,
-  "entraron": 2,
-  "salieron": 0,
-  "con_marco": 15952,
-  "muestra": [
-   "CTV-400I",
-   "JBLPARTYBOXOTG2"
-  ]
  }
 ]
