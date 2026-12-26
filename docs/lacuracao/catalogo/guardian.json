@@ -1,5 +1,37 @@
 [
  {
+  "cuando": "2026-12-26T07:35:31.858Z",
+  "ti_modificado": "2026-12-26T07:30:37.000Z",
+  "ti_via": "directo",
+  "productos": 15938,
+  "cambios": 31,
+  "entraron": 0,
+  "salieron": 4,
+  "con_marco": 15910,
+  "muestra": [
+   "cordova plus",
+   "ri-359i",
+   "cx 505 plus",
+   "cx 765 plus",
+   "cx 768 plus",
+   "rx 280 plus",
+   "rx 360 plus",
+   "rx 430 plus",
+   "cmp3020fn1",
+   "fe4pmr",
+   "cmp6010fg1",
+   "ri-795di",
+   "28299/008",
+   "cx-bat inm",
+   "cx-oa1.8v",
+   "lma1220wdgbb0",
+   "tues9vzt3pro-eu",
+   "ers45f2p5eb",
+   "bg6932554477349",
+   "bg6932554477752"
+  ]
+ },
+ {
   "cuando": "2026-12-26T07:20:32.939Z",
   "ti_modificado": "2026-12-25T23:29:39.000Z",
   "ti_via": "directo",
