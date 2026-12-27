@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-27T22:05:29.109Z",
+  "ti_modificado": "2026-12-27T22:00:57.000Z",
+  "ti_via": "directo",
+  "productos": 15954,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-27T21:50:34.017Z",
   "ti_modificado": "2026-12-27T20:49:24.000Z",
   "ti_via": "directo",
@@ -1620,12 +1627,5 @@
   "muestra": [
    "58NU850BPSD"
   ]
- },
- {
-  "cuando": "2026-12-25T21:35:31.533Z",
-  "ti_modificado": "2026-12-25T21:01:03.000Z",
-  "ti_via": "directo",
-  "productos": 15944,
-  "cambios": 0
  }
 ]
