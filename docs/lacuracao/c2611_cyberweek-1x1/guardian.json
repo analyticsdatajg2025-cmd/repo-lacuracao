@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-27T16:50:28.811Z",
+  "ti_modificado": "2026-12-27T15:45:14.000Z",
+  "ti_via": "directo",
+  "productos": 15960,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-27T16:36:03.558Z",
   "ti_modificado": "2026-12-27T15:45:14.000Z",
   "ti_via": "directo",
@@ -1610,18 +1617,5 @@
   "ti_via": "directo",
   "productos": 15951,
   "cambios": 0
- },
- {
-  "cuando": "2026-12-25T16:05:50.821Z",
-  "ti_modificado": "2026-12-25T15:56:00.000Z",
-  "ti_via": "directo",
-  "productos": 15951,
-  "cambios": 1,
-  "entraron": 1,
-  "salieron": 0,
-  "con_marco": 15950,
-  "muestra": [
-   "ERS53F2P5CB"
-  ]
  }
 ]
