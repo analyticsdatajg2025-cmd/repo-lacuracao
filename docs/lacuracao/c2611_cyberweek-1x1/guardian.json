@@ -1,5 +1,18 @@
 [
  {
+  "cuando": "2026-12-27T15:50:29.951Z",
+  "ti_modificado": "2026-12-27T15:45:14.000Z",
+  "ti_via": "directo",
+  "productos": 15960,
+  "cambios": 1,
+  "entraron": 1,
+  "salieron": 0,
+  "con_marco": 15959,
+  "muestra": [
+   "4896 PG NE BORD"
+  ]
+ },
+ {
   "cuando": "2026-12-27T15:35:57.809Z",
   "ti_modificado": "2026-12-27T14:47:59.000Z",
   "ti_via": "nube",
@@ -1616,12 +1629,5 @@
   "muestra": [
    "UN65M80HAGXPE"
   ]
- },
- {
-  "cuando": "2026-12-25T14:50:32.474Z",
-  "ti_modificado": "2026-12-25T14:18:38.000Z",
-  "ti_via": "directo",
-  "productos": 15950,
-  "cambios": 0
  }
 ]
