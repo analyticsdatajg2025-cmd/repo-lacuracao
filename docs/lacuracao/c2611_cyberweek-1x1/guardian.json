@@ -1,5 +1,18 @@
 [
  {
+  "cuando": "2026-12-27T23:20:27.187Z",
+  "ti_modificado": "2026-12-27T23:16:53.000Z",
+  "ti_via": "directo",
+  "productos": 15952,
+  "cambios": 1,
+  "entraron": 0,
+  "salieron": 2,
+  "con_marco": 15952,
+  "muestra": [
+   "SM-A576BDBNLTP"
+  ]
+ },
+ {
   "cuando": "2026-12-27T23:05:30.963Z",
   "ti_modificado": "2026-12-27T22:00:57.000Z",
   "ti_via": "directo",
@@ -1614,12 +1627,5 @@
    "RT35DG5720S9PE",
    "RS3P558NM11"
   ]
- },
- {
-  "cuando": "2026-12-25T22:50:25.519Z",
-  "ti_modificado": "2026-12-25T21:47:09.000Z",
-  "ti_via": "directo",
-  "productos": 15943,
-  "cambios": 0
  }
 ]
