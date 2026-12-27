@@ -1,5 +1,18 @@
 [
  {
+  "cuando": "2026-12-27T03:05:28.472Z",
+  "ti_modificado": "2026-12-27T02:56:03.000Z",
+  "ti_via": "directo",
+  "productos": 15956,
+  "cambios": 1,
+  "entraron": 0,
+  "salieron": 3,
+  "con_marco": 15956,
+  "muestra": [
+   "MG6K4BE/A"
+  ]
+ },
+ {
   "cuando": "2026-12-27T02:50:26.439Z",
   "ti_modificado": "2026-12-27T02:01:50.000Z",
   "ti_via": "directo",
@@ -1619,13 +1632,6 @@
  },
  {
   "cuando": "2026-12-25T02:50:28.723Z",
-  "ti_modificado": "2026-12-25T01:44:22.000Z",
-  "ti_via": "directo",
-  "productos": 15947,
-  "cambios": 0
- },
- {
-  "cuando": "2026-12-25T02:39:24.674Z",
   "ti_modificado": "2026-12-25T01:44:22.000Z",
   "ti_via": "directo",
   "productos": 15947,
