@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-27T16:05:31.501Z",
+  "ti_modificado": "2026-12-27T15:45:14.000Z",
+  "ti_via": "directo",
+  "productos": 15960,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-27T15:50:29.951Z",
   "ti_modificado": "2026-12-27T15:45:14.000Z",
   "ti_via": "directo",
@@ -1616,18 +1623,5 @@
   "ti_via": "directo",
   "productos": 15950,
   "cambios": 0
- },
- {
-  "cuando": "2026-12-25T15:05:29.057Z",
-  "ti_modificado": "2026-12-25T15:03:26.000Z",
-  "ti_via": "directo",
-  "productos": 15950,
-  "cambios": 1,
-  "entraron": 0,
-  "salieron": 0,
-  "con_marco": 15950,
-  "muestra": [
-   "UN65M80HAGXPE"
-  ]
  }
 ]
