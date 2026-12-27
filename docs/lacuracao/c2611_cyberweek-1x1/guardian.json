@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-27T00:35:35.053Z",
+  "ti_modificado": "2026-12-27T00:08:21.000Z",
+  "ti_via": "directo",
+  "productos": 15959,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-27T00:20:28.565Z",
   "ti_modificado": "2026-12-27T00:08:21.000Z",
   "ti_via": "directo",
@@ -1634,12 +1641,5 @@
    "SLS990102",
    "27899/601"
   ]
- },
- {
-  "cuando": "2026-12-25T00:05:47.097Z",
-  "ti_modificado": "2026-12-24T22:57:08.000Z",
-  "ti_via": "directo",
-  "productos": 15954,
-  "cambios": 0
  }
 ]
