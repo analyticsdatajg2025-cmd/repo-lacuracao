@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-27T16:36:03.558Z",
+  "ti_modificado": "2026-12-27T15:45:14.000Z",
+  "ti_via": "directo",
+  "productos": 15960,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-27T16:35:32.227Z",
   "ti_modificado": "2026-12-27T15:45:14.000Z",
   "ti_via": "directo",
@@ -1616,12 +1623,5 @@
   "muestra": [
    "ERS53F2P5CB"
   ]
- },
- {
-  "cuando": "2026-12-25T15:50:30.642Z",
-  "ti_modificado": "2026-12-25T15:03:26.000Z",
-  "ti_via": "directo",
-  "productos": 15950,
-  "cambios": 0
  }
 ]
