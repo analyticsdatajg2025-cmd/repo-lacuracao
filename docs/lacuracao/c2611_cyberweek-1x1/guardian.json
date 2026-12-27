@@ -1,5 +1,18 @@
 [
  {
+  "cuando": "2026-12-27T03:50:26.926Z",
+  "ti_modificado": "2026-12-27T03:44:32.000Z",
+  "ti_via": "directo",
+  "productos": 15956,
+  "cambios": 1,
+  "entraron": 0,
+  "salieron": 0,
+  "con_marco": 15956,
+  "muestra": [
+   "MOTOG17BLUE2"
+  ]
+ },
+ {
   "cuando": "2026-12-27T03:35:33.468Z",
   "ti_modificado": "2026-12-27T02:56:03.000Z",
   "ti_via": "directo",
@@ -1622,19 +1635,5 @@
   "ti_via": "directo",
   "productos": 15943,
   "cambios": 0
- },
- {
-  "cuando": "2026-12-25T03:20:28.335Z",
-  "ti_modificado": "2026-12-25T03:09:36.000Z",
-  "ti_via": "directo",
-  "productos": 15943,
-  "cambios": 2,
-  "entraron": 0,
-  "salieron": 4,
-  "con_marco": 15943,
-  "muestra": [
-   "RI-439DI",
-   "ERS53F2P5CB"
-  ]
  }
 ]
