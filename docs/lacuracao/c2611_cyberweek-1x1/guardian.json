@@ -1,5 +1,25 @@
 [
  {
+  "cuando": "2026-12-27T12:05:30.943Z",
+  "ti_modificado": "2026-12-27T11:56:36.000Z",
+  "ti_via": "directo",
+  "productos": 15959,
+  "cambios": 8,
+  "entraron": 5,
+  "salieron": 2,
+  "con_marco": 15954,
+  "muestra": [
+   "4896 PG NE BORD",
+   "PPR1605",
+   "HYLED5025QG",
+   "CH50PLUS",
+   "JBLGRIPBLKAM",
+   "5109CCTT",
+   "UN55U8000HGXPE",
+   "UN50M60HAGXPE"
+  ]
+ },
+ {
   "cuando": "2026-12-27T11:50:30.029Z",
   "ti_modificado": "2026-12-27T03:44:32.000Z",
   "ti_via": "directo",
@@ -1617,13 +1637,6 @@
  },
  {
   "cuando": "2026-12-25T11:50:30.056Z",
-  "ti_modificado": "2026-12-25T03:43:46.000Z",
-  "ti_via": "directo",
-  "productos": 15943,
-  "cambios": 0
- },
- {
-  "cuando": "2026-12-25T11:35:44.748Z",
   "ti_modificado": "2026-12-25T03:43:46.000Z",
   "ti_via": "directo",
   "productos": 15943,
