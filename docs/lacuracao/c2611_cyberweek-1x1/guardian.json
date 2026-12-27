@@ -1,5 +1,18 @@
 [
  {
+  "cuando": "2026-12-27T20:50:30.412Z",
+  "ti_modificado": "2026-12-27T20:49:24.000Z",
+  "ti_via": "directo",
+  "productos": 15958,
+  "cambios": 1,
+  "entraron": 0,
+  "salieron": 0,
+  "con_marco": 15958,
+  "muestra": [
+   "SM-A576BDBNLTP"
+  ]
+ },
+ {
   "cuando": "2026-12-27T20:35:34.093Z",
   "ti_modificado": "2026-12-27T19:57:44.000Z",
   "ti_via": "directo",
@@ -1621,18 +1634,5 @@
   "ti_via": "directo",
   "productos": 15945,
   "cambios": 0
- },
- {
-  "cuando": "2026-12-25T20:05:28.898Z",
-  "ti_modificado": "2026-12-25T19:56:52.000Z",
-  "ti_via": "directo",
-  "productos": 15945,
-  "cambios": 1,
-  "entraron": 0,
-  "salieron": 2,
-  "con_marco": 15945,
-  "muestra": [
-   "BGCAM4MARILL"
-  ]
  }
 ]
