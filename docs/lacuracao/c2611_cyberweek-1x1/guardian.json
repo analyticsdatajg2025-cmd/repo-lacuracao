@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-27T19:35:32.746Z",
+  "ti_modificado": "2026-12-27T18:52:25.000Z",
+  "ti_via": "directo",
+  "productos": 15959,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-27T19:20:29.912Z",
   "ti_modificado": "2026-12-27T18:52:25.000Z",
   "ti_via": "directo",
@@ -1618,18 +1625,5 @@
   "ti_via": "directo",
   "productos": 15947,
   "cambios": 0
- },
- {
-  "cuando": "2026-12-25T18:50:27.135Z",
-  "ti_modificado": "2026-12-25T18:50:20.000Z",
-  "ti_via": "directo",
-  "productos": 15947,
-  "cambios": 1,
-  "entraron": 0,
-  "salieron": 0,
-  "con_marco": 15947,
-  "muestra": [
-   "15-FD2350LA"
-  ]
  }
 ]
