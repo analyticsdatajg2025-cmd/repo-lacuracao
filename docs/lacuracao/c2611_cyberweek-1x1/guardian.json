@@ -1,5 +1,23 @@
 [
  {
+  "cuando": "2026-12-27T17:20:26.451Z",
+  "ti_modificado": "2026-12-27T17:05:24.000Z",
+  "ti_via": "directo",
+  "productos": 15961,
+  "cambios": 6,
+  "entraron": 1,
+  "salieron": 0,
+  "con_marco": 15960,
+  "muestra": [
+   "VMCAI-12",
+   "15718R NE BORD",
+   "CH10PLUS",
+   "CH50PLUS",
+   "58NU850BPSD",
+   "SIGNAT1TBOLIVIN"
+  ]
+ },
+ {
   "cuando": "2026-12-27T17:05:26.256Z",
   "ti_modificado": "2026-12-27T15:45:14.000Z",
   "ti_via": "directo",
@@ -1610,12 +1628,5 @@
   "salieron": 2,
   "con_marco": 15949,
   "muestra": []
- },
- {
-  "cuando": "2026-12-25T16:35:32.466Z",
-  "ti_modificado": "2026-12-25T15:56:00.000Z",
-  "ti_via": "directo",
-  "productos": 15951,
-  "cambios": 0
  }
 ]
