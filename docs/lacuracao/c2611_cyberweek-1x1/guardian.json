@@ -1,5 +1,21 @@
 [
  {
+  "cuando": "2026-12-27T20:05:27.409Z",
+  "ti_modificado": "2026-12-27T19:57:44.000Z",
+  "ti_via": "directo",
+  "productos": 15958,
+  "cambios": 4,
+  "entraron": 1,
+  "salieron": 2,
+  "con_marco": 15957,
+  "muestra": [
+   "EWIW13F2USVG",
+   "SM-A576BDBNLTP",
+   "UN50M60HAGXPE",
+   "58NU850BPSD"
+  ]
+ },
+ {
   "cuando": "2026-12-27T19:50:31.550Z",
   "ti_modificado": "2026-12-27T18:52:25.000Z",
   "ti_via": "directo",
@@ -1614,13 +1630,6 @@
  },
  {
   "cuando": "2026-12-25T19:35:32.393Z",
-  "ti_modificado": "2026-12-25T18:50:20.000Z",
-  "ti_via": "directo",
-  "productos": 15947,
-  "cambios": 0
- },
- {
-  "cuando": "2026-12-25T19:20:30.145Z",
   "ti_modificado": "2026-12-25T18:50:20.000Z",
   "ti_via": "directo",
   "productos": 15947,
