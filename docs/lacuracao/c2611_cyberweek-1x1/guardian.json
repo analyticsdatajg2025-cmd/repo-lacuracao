@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-27T15:05:28.435Z",
+  "ti_modificado": "2026-12-27T14:47:59.000Z",
+  "ti_via": "directo",
+  "productos": 15959,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-27T14:50:29.083Z",
   "ti_modificado": "2026-12-27T14:47:59.000Z",
   "ti_via": "directo",
@@ -1641,12 +1648,5 @@
    "CDCULINARIA9",
    "EFH20S2P5AW"
   ]
- },
- {
-  "cuando": "2026-12-25T14:05:49.208Z",
-  "ti_modificado": "2026-12-25T03:43:46.000Z",
-  "ti_via": "directo",
-  "productos": 15943,
-  "cambios": 0
  }
 ]
