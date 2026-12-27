@@ -1,5 +1,19 @@
 [
  {
+  "cuando": "2026-12-27T14:50:29.083Z",
+  "ti_modificado": "2026-12-27T14:47:59.000Z",
+  "ti_via": "directo",
+  "productos": 15959,
+  "cambios": 2,
+  "entraron": 0,
+  "salieron": 0,
+  "con_marco": 15959,
+  "muestra": [
+   "HWM070MK",
+   "SBS511NFI-M"
+  ]
+ },
+ {
   "cuando": "2026-12-27T14:35:28.854Z",
   "ti_modificado": "2026-12-27T13:50:23.000Z",
   "ti_via": "directo",
@@ -1630,13 +1644,6 @@
  },
  {
   "cuando": "2026-12-25T14:05:49.208Z",
-  "ti_modificado": "2026-12-25T03:43:46.000Z",
-  "ti_via": "directo",
-  "productos": 15943,
-  "cambios": 0
- },
- {
-  "cuando": "2026-12-25T13:50:31.282Z",
   "ti_modificado": "2026-12-25T03:43:46.000Z",
   "ti_via": "directo",
   "productos": 15943,
