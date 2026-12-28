@@ -1,5 +1,34 @@
 [
  {
+  "cuando": "2026-12-28T19:35:29.509Z",
+  "ti_modificado": "2026-12-28T19:30:53.000Z",
+  "ti_via": "directo",
+  "productos": 15775,
+  "cambios": 17,
+  "entraron": 4,
+  "salieron": 5,
+  "con_marco": 15766,
+  "muestra": [
+   "HWM070MK",
+   "GT31WPP",
+   "FT-89710",
+   "ERD090G2HWB",
+   "RI-439I",
+   "ZAF00190PE",
+   "ZAEJ0105PE",
+   "ZAFR0196PE",
+   "ERS65F2P5BB",
+   "RX511PLUS",
+   "CO142BINV-M",
+   "ZAG70837PE",
+   "UN55U8000HGXPE",
+   "83RR00R7LM",
+   "CH45PLUS",
+   "CHMHM316PHVLB0",
+   "N17PMX5GBLK+BUN"
+  ]
+ },
+ {
   "cuando": "2026-12-28T19:29:29.308Z",
   "ti_modificado": "2026-12-28T18:02:41.000Z",
   "ti_via": "directo",
@@ -1687,13 +1716,6 @@
  },
  {
   "cuando": "2026-12-26T16:50:28.933Z",
-  "ti_modificado": "2026-12-26T15:57:41.000Z",
-  "ti_via": "directo",
-  "productos": 15936,
-  "cambios": 0
- },
- {
-  "cuando": "2026-12-26T16:35:29.454Z",
   "ti_modificado": "2026-12-26T15:57:41.000Z",
   "ti_via": "directo",
   "productos": 15936,
