@@ -36,8 +36,11 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          # Si «Feeds a Pages» está en curso o en cola, ella lee la tienda y publica en minutos: no se pisa.
-          n=$(gh api "repos/${GITHUB_REPOSITORY}/actions/workflows/publica.yml/runs?per_page=20" --jq '[.workflow_runs[] | select(.status == "queued" or .status == "in_progress" or .status == "pending" or .status == "waiting")] | length' 2>/dev/null || echo 0)
+          # Si «Feeds a Pages» empezó hace menos de 30 min, ella lee la tienda y publica en minutos: no se pisa.
+          # Si lleva más (un cambio de marco con repasos, 2026-12-28: lacuracao quedó una hora sin guardián
+          # y con 8 precios viejos), el guardián revisa igual; las corridas en cola no cuentan.
+          desde=$(date -u -d '-30 min' +%Y-%m-%dT%H:%M:%SZ)
+          n=$(gh api "repos/${GITHUB_REPOSITORY}/actions/workflows/publica.yml/runs?per_page=20" --jq "[.workflow_runs[] | select(.status == \"in_progress\" and .run_started_at > \"$desde\")] | length" 2>/dev/null || echo 0)
           echo "corridas=${n:-0}" >> "$GITHUB_OUTPUT"
           [ "${n:-0}" -gt 0 ] && echo "Hay $n corrida(s) de feeds en camino: el guardián espera a la próxima vuelta" || true
       - uses: actions/checkout@v4
@@ -69,16 +72,23 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           CAMBIADOS: ${{ steps.g.outputs.cambiados }}
+          PROXY_NUBE: https://mkt-sistemas.analytics-data-jg-2025.workers.dev/proxy
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email 'github-actions[bot]@users.noreply.github.com'
           git add docs
           git diff --cached --quiet && { echo "Nada que publicar"; exit 0; }
           git commit -q -m "Guardián de precios: $(TZ=America/Lima date '+%Y-%m-%d %H:%M') (Lima)"
-          for intento in 1 2 3 4 5; do
+          # Si mientras tanto una corrida publicó, no se mezcla nada: se toma lo suyo (piezas y estado nuevos)
+          # y se vuelve a comparar con la tienda sobre eso.
+          for intento in 1 2 3; do
             git push origin "HEAD:${GITHUB_REF_NAME}" && break
-            [ "$intento" = 5 ] && { echo "::error::No se pudo publicar la corrección"; exit 1; }
-            sleep $((intento * 10)); git pull -q --rebase -X theirs origin "${GITHUB_REF_NAME}" || exit 1
+            [ "$intento" = 3 ] && { echo "::warning::No se pudo publicar la corrección; la próxima vuelta lo reintenta"; exit 0; }
+            sleep $((intento * 10)); git fetch -q origin "${GITHUB_REF_NAME}" && git reset -q --hard "origin/${GITHUB_REF_NAME}"
+            echo "cambiados=" > "$RUNNER_TEMP/g.out"; GITHUB_OUTPUT="$RUNNER_TEMP/g.out" node motor/guardian.js
+            CAMBIADOS=$(sed -n 's/^cambiados=//p' "$RUNNER_TEMP/g.out" | tail -1)
+            git add docs; git diff --cached --quiet && { echo "Ya estaba al día"; exit 0; }
+            git commit -q -m "Guardián de precios: $(TZ=America/Lima date '+%Y-%m-%d %H:%M') (Lima)"
           done
           # Un solo pedido con todos los feeds cambiados: dos pedidos seguidos hacen que GitHub cancele el
           # que espera en cola.

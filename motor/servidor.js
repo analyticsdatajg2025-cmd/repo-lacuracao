@@ -110,6 +110,10 @@ function leerCache(u) {
   try {
     const f = enCache(u), st = fs.statSync(f + '.img');
     if (Date.now() - st.mtimeMs > VIDA_CACHE) return null;
+    // Cada uso renueva la foto (2026-12-28): antes vencía a los 30 días de bajada aunque se usara a diario,
+    // y el cambio de marco After Navidad encontró vencida casi toda la caché armada a mediados de noviembre
+    // (15 de 1.111 fotos útiles en una parte). Lo que se sigue usando no vence; solo se poda lo que dejó de usarse.
+    try { const ahora = new Date(); fs.utimesSync(f + '.img', ahora, ahora); fs.utimesSync(f + '.tipo', ahora, ahora); } catch { /* igual sirve */ }
     return { status: 200, ok: true, tipo: fs.readFileSync(f + '.tipo', 'utf8') || 'image/jpeg', buf: fs.readFileSync(f + '.img') };
   } catch { return null; }
 }
