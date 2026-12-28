@@ -255,6 +255,10 @@ jobs:
           fi
           echo "Tope de nube de esta corrida: $TOPE_NUBE_CORRIDA"
           export FOTOS_NUBE_MAX=$(( TOPE_NUBE_CORRIDA / (DE > 0 ? DE : 1) ))
+          # En un repaso los pendientes no caen parejos entre las partes (2026-12-28: casi todos en 1 de 4), y con
+          # el cupo partido en 4 esa parte se quedaba corta y hacía falta otro repaso. Cada parte puede usar el cupo
+          # entero: el gasto total sigue acotado por los pendientes, porque cada foto pendiente se pide una vez.
+          [ -n "$REPASO_N" ] && export FOTOS_NUBE_MAX=$TOPE_NUBE_CORRIDA
           # Solo dígitos: lo que se escribe en el formulario nunca entra crudo en la línea de comandos.
           # --plazo 20: la parte deja de dibujar a los 20 min y entrega lo hecho. Lo que faltó sale con su
           # pieza anterior (mismo precio) o con la foto original, el feed se publica, y el repaso automático
