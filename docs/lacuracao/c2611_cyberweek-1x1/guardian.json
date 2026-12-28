@@ -1,5 +1,34 @@
 [
  {
+  "cuando": "2026-12-28T17:20:28.286Z",
+  "ti_modificado": "2026-12-28T17:14:55.000Z",
+  "ti_via": "directo",
+  "productos": 15781,
+  "cambios": 17,
+  "entraron": 35,
+  "salieron": 20,
+  "con_marco": 15745,
+  "muestra": [
+   "GRANADA ZAF",
+   "15830 NE BORD",
+   "4896 PG NE BORD",
+   "RI-389DI",
+   "ERS432HBWD",
+   "CH10PLUS",
+   "S1598-1",
+   "MSD565QMLSS0",
+   "SM-A576BDBNLTP",
+   "83RR00BRLM",
+   "UN50M60HAGXPE",
+   "ERT18G2HNB",
+   "70NU850BPSD",
+   "SMX100022526",
+   "CI-320IGR",
+   "GS44SPY",
+   "BEE-S-KB54D"
+  ]
+ },
+ {
   "cuando": "2026-12-28T17:05:29.587Z",
   "ti_modificado": "2026-12-28T15:58:00.000Z",
   "ti_via": "directo",
@@ -1660,13 +1689,6 @@
   "cuando": "2026-12-26T14:35:29.871Z",
   "ti_modificado": "2026-12-26T13:58:03.000Z",
   "ti_via": "directo",
-  "productos": 15937,
-  "cambios": 0
- },
- {
-  "cuando": "2026-12-26T14:22:58.792Z",
-  "ti_modificado": "2026-12-26T13:58:03.000Z",
-  "ti_via": "nube",
   "productos": 15937,
   "cambios": 0
  }
