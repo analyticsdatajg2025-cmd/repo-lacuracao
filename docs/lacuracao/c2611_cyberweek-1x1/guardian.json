@@ -1,5 +1,30 @@
 [
  {
+  "cuando": "2026-12-28T21:05:29.574Z",
+  "ti_modificado": "2026-12-28T20:53:38.000Z",
+  "ti_via": "directo",
+  "productos": 15795,
+  "cambios": 13,
+  "entraron": 31,
+  "salieron": 11,
+  "con_marco": 15764,
+  "muestra": [
+   "EWIW13F2USVG",
+   "4896 PG NE BORD",
+   "CO250B-M",
+   "RS60T5200B1",
+   "RI-795DNI",
+   "85P8L",
+   "EFH20S2P5AW",
+   "UN75U8000HGXPE",
+   "WT22PBTXST",
+   "WT18PBTX",
+   "UN50M60HAGXPE",
+   "CHMHM316PHVLB0",
+   "ERB25A2P5AB"
+  ]
+ },
+ {
   "cuando": "2026-12-28T20:50:26.580Z",
   "ti_modificado": "2026-12-28T19:30:53.000Z",
   "ti_via": "directo",
@@ -1694,13 +1719,6 @@
  },
  {
   "cuando": "2026-12-26T18:20:28.595Z",
-  "ti_modificado": "2026-12-26T17:14:24.000Z",
-  "ti_via": "directo",
-  "productos": 15933,
-  "cambios": 0
- },
- {
-  "cuando": "2026-12-26T18:05:28.323Z",
   "ti_modificado": "2026-12-26T17:14:24.000Z",
   "ti_via": "directo",
   "productos": 15933,
