@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-28T21:50:27.748Z",
+  "ti_modificado": "2026-12-28T20:53:38.000Z",
+  "ti_via": "directo",
+  "productos": 15795,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-28T21:35:38.977Z",
   "ti_modificado": "2026-12-28T20:53:38.000Z",
   "ti_via": "directo",
@@ -1709,19 +1716,5 @@
   "ti_via": "directo",
   "productos": 15933,
   "cambios": 0
- },
- {
-  "cuando": "2026-12-26T18:50:31.032Z",
-  "ti_modificado": "2026-12-26T18:45:12.000Z",
-  "ti_via": "directo",
-  "productos": 15933,
-  "cambios": 2,
-  "entraron": 3,
-  "salieron": 3,
-  "con_marco": 15930,
-  "muestra": [
-   "CO360B-M",
-   "WT25PBVS6"
-  ]
  }
 ]
