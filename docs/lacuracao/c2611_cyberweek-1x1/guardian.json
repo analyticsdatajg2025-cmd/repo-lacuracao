@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-28T17:05:29.587Z",
+  "ti_modificado": "2026-12-28T15:58:00.000Z",
+  "ti_via": "directo",
+  "productos": 15766,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-28T16:26:37.857Z",
   "ti_modificado": "2026-12-28T15:58:00.000Z",
   "ti_via": "directo",
@@ -1662,18 +1669,5 @@
   "ti_via": "nube",
   "productos": 15937,
   "cambios": 0
- },
- {
-  "cuando": "2026-12-26T14:05:27.793Z",
-  "ti_modificado": "2026-12-26T13:58:03.000Z",
-  "ti_via": "directo",
-  "productos": 15937,
-  "cambios": 1,
-  "entraron": 0,
-  "salieron": 0,
-  "con_marco": 15937,
-  "muestra": [
-   "UN75U8000HGXPE"
-  ]
  }
 ]
