@@ -1,6 +1,8 @@
 {
- "pedido": "2026-12-28T15:19:45.447Z",
+ "pedido": "2026-12-28T17:00:47.773Z",
  "slugs": [
-  "lacuracao/c2611_cyberweek-1x1"
- ]
+  "lacuracao/c2611_cyberweek-1x1",
+  "lacuracao/catalogo"
+ ],
+ "auto": true
 }
