@@ -1,5 +1,18 @@
 [
  {
+  "cuando": "2026-12-28T02:05:38.972Z",
+  "ti_modificado": "2026-12-28T01:58:57.000Z",
+  "ti_via": "directo",
+  "productos": 15951,
+  "cambios": 1,
+  "entraron": 0,
+  "salieron": 2,
+  "con_marco": 15951,
+  "muestra": [
+   "EX309-M"
+  ]
+ },
+ {
   "cuando": "2026-12-28T01:50:40.064Z",
   "ti_modificado": "2026-12-28T00:47:06.000Z",
   "ti_via": "directo",
@@ -1609,16 +1622,5 @@
   "ti_via": "directo",
   "productos": 15940,
   "cambios": 0
- },
- {
-  "cuando": "2026-12-26T01:50:34.025Z",
-  "ti_modificado": "2026-12-26T01:44:22.000Z",
-  "ti_via": "nube",
-  "productos": 15940,
-  "cambios": 0,
-  "entraron": 0,
-  "salieron": 1,
-  "con_marco": 15940,
-  "muestra": []
  }
 ]
