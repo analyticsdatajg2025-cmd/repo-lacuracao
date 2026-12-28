@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-28T13:35:32.255Z",
+  "ti_modificado": "2026-12-28T12:34:00.000Z",
+  "ti_via": "directo",
+  "productos": 16169,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-28T13:20:29.055Z",
   "ti_modificado": "2026-12-28T12:34:00.000Z",
   "ti_via": "directo",
@@ -1615,37 +1622,5 @@
   "ti_via": "directo",
   "productos": 15937,
   "cambios": 0
- },
- {
-  "cuando": "2026-12-26T12:05:31.419Z",
-  "ti_modificado": "2026-12-26T11:55:25.000Z",
-  "ti_via": "directo",
-  "productos": 15937,
-  "cambios": 28,
-  "entraron": 0,
-  "salieron": 1,
-  "con_marco": 15909,
-  "muestra": [
-   "CORDOVA PLUS",
-   "RI-359I",
-   "CX 505 PLUS",
-   "CX 765 PLUS",
-   "CX 768 PLUS",
-   "RX 280 PLUS",
-   "RX 360 PLUS",
-   "RX 430 PLUS",
-   "CMP3020FN1",
-   "FE4PMR",
-   "CMP6010FG1",
-   "RI-795DI",
-   "CX-BAT INM",
-   "CX-OA1.8V",
-   "LMA1220WDGBB0",
-   "TUES9VZT3PRO-EU",
-   "BG6932554477349",
-   "BG6932554477752",
-   "13VULCANO",
-   "GRANADA"
-  ]
  }
 ]
