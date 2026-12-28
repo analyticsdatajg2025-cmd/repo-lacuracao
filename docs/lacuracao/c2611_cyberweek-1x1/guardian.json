@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-28T20:05:26.719Z",
+  "ti_modificado": "2026-12-28T19:30:53.000Z",
+  "ti_via": "directo",
+  "productos": 15775,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-28T19:50:27.869Z",
   "ti_modificado": "2026-12-28T19:30:53.000Z",
   "ti_via": "directo",
@@ -1713,12 +1720,5 @@
    "EFH42S2P5AW",
    "SMX100022526"
   ]
- },
- {
-  "cuando": "2026-12-26T17:05:41.826Z",
-  "ti_modificado": "2026-12-26T15:57:41.000Z",
-  "ti_via": "nube",
-  "productos": 15936,
-  "cambios": 0
  }
 ]
