@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-28T01:05:52.190Z",
+  "ti_modificado": "2026-12-28T00:47:06.000Z",
+  "ti_via": "directo",
+  "productos": 15953,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-28T00:50:30.000Z",
   "ti_modificado": "2026-12-28T00:47:06.000Z",
   "ti_via": "directo",
@@ -1613,19 +1620,5 @@
   "ti_via": "nube",
   "productos": 15941,
   "cambios": 0
- },
- {
-  "cuando": "2026-12-26T00:35:38.528Z",
-  "ti_modificado": "2026-12-26T00:20:35.000Z",
-  "ti_via": "directo",
-  "productos": 15941,
-  "cambios": 2,
-  "entraron": 0,
-  "salieron": 1,
-  "con_marco": 15941,
-  "muestra": [
-   "ERS45F2P5EB",
-   "GB30MPM"
-  ]
  }
 ]
