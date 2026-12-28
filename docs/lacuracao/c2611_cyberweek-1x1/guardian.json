@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-28T23:06:09.065Z",
+  "ti_modificado": "2026-12-28T21:59:08.000Z",
+  "ti_via": "directo",
+  "productos": 15795,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-28T22:50:31.340Z",
   "ti_modificado": "2026-12-28T21:59:08.000Z",
   "ti_via": "directo",
@@ -1709,12 +1716,5 @@
    "UN55M70HAGXPE",
    "N17PRO5GBLK+BUN"
   ]
- },
- {
-  "cuando": "2026-12-26T19:39:54.086Z",
-  "ti_modificado": "2026-12-26T18:45:12.000Z",
-  "ti_via": "directo",
-  "productos": 15933,
-  "cambios": 0
  }
 ]
