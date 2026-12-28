@@ -1,5 +1,36 @@
 [
  {
+  "cuando": "2026-12-28T15:05:30.232Z",
+  "ti_modificado": "2026-12-28T14:54:35.000Z",
+  "ti_via": "directo",
+  "productos": 16167,
+  "cambios": 19,
+  "entraron": 1,
+  "salieron": 1,
+  "con_marco": 16148,
+  "muestra": [
+   "CO360B-M",
+   "RE340NFI-H",
+   "MH7032JAS",
+   "RT31DG5220S9PE",
+   "RI-359I",
+   "ERS432HBWD",
+   "CX 605 PLUS",
+   "CX 608 PLUS",
+   "CX 765 PLUS",
+   "CX 768 PLUS",
+   "RX 280 PLUS",
+   "RX 360 PLUS",
+   "VT22BPY",
+   "RI-795DI",
+   "RX511PLUS",
+   "CX-OA1.8V",
+   "VT38SPYC",
+   "CX527N_PLUS",
+   "WT13OBVTB"
+  ]
+ },
+ {
   "cuando": "2026-12-28T14:50:28.760Z",
   "ti_modificado": "2026-12-28T13:59:52.000Z",
   "ti_via": "directo",
@@ -1615,13 +1646,6 @@
  },
  {
   "cuando": "2026-12-26T13:50:28.671Z",
-  "ti_modificado": "2026-12-26T12:43:44.000Z",
-  "ti_via": "directo",
-  "productos": 15937,
-  "cambios": 0
- },
- {
-  "cuando": "2026-12-26T13:35:31.756Z",
   "ti_modificado": "2026-12-26T12:43:44.000Z",
   "ti_via": "directo",
   "productos": 15937,
