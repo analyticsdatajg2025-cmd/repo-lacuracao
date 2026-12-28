@@ -15,8 +15,14 @@ const LOCAL = 'http://127.0.0.1:' + PORT;
 const PERMITIDOS = ['lacuracao.pe', 'efe.com.pe', 'tiendasefe.com.pe', 'juntoz.com', 'motocorp.com.pe', 'efectiva.com.pe', 'juntozstgsrvproduction.blob.core.windows.net'];
 const TIPOS = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8', '.svg': 'image/svg+xml', '.png': 'image/png', '.json': 'application/json' };
 const SEGURO = { 'X-Content-Type-Options': 'nosniff', 'Content-Security-Policy': "sandbox; default-src 'none'" };
+// Solo para el simulacro local (pruebas/simulacro-cambio-marco.js): MOTOR_PRUEBA_LOCAL=1 deja pasar una tienda
+// falsa en 127.0.0.1. Nunca vale dentro de GitHub Actions, aunque alguien la ponga en un workflow.
+const PRUEBA_LOCAL = process.env.MOTOR_PRUEBA_LOCAL === '1' && !process.env.GITHUB_ACTIONS;
 const permitido = u => {
-  try { const x = new URL(u); return /^https?:$/.test(x.protocol) && PERMITIDOS.some(d => x.hostname === d || x.hostname.endsWith('.' + d)); }
+  try {
+    const x = new URL(u);
+    if (PRUEBA_LOCAL && x.protocol === 'http:' && (x.hostname === '127.0.0.1' || x.hostname === 'localhost')) return true;
+    return /^https?:$/.test(x.protocol) && PERMITIDOS.some(d => x.hostname === d || x.hostname.endsWith('.' + d)); }
   catch { return false; }
 };
 const MAX_BYTES = 80e6;
@@ -103,7 +109,9 @@ async function traerFeed(destino) {
 // Magento cambia el nombre del archivo cuando cambia la foto.
 const crypto = require('crypto');
 const CACHE = process.env.FOTOS_CACHE || '';
-const VIDA_CACHE = 30 * 86400e3;
+// Con el almacén de fotos por tienda (motor/almacen.js) la vida la decide si el producto sigue en el feed;
+// el workflow sube este tope con FOTOS_VIDA_DIAS. Sin variable, 30 días desde el último uso, como antes.
+const VIDA_CACHE = (Number(process.env.FOTOS_VIDA_DIAS) || 30) * 86400e3;
 const enCache = u => path.join(CACHE, crypto.createHash('sha1').update(u).digest('hex'));
 function leerCache(u) {
   if (!CACHE) return null;
@@ -119,7 +127,11 @@ function leerCache(u) {
 }
 function guardarCache(u, r) {
   if (!CACHE || !r.ok || !r.tipo.startsWith('image/') || !r.buf.length) return;
-  try { fs.mkdirSync(CACHE, { recursive: true }); const f = enCache(u); fs.writeFileSync(f + '.img', r.buf); fs.writeFileSync(f + '.tipo', r.tipo); } catch { /* sin caché igual funciona */ }
+  try {
+    fs.mkdirSync(CACHE, { recursive: true }); const f = enCache(u); fs.writeFileSync(f + '.img', r.buf); fs.writeFileSync(f + '.tipo', r.tipo);
+    // Lista de las fotos bajadas en esta corrida: cada parte sube solo estas y «unir» las junta en el almacén.
+    fs.appendFileSync(path.join(CACHE, '.nuevas.txt'), path.basename(f) + '\n');
+  } catch { /* sin caché igual funciona */ }
 }
 const stats = { cache: 0, directo: 0, nube: 0 };
 

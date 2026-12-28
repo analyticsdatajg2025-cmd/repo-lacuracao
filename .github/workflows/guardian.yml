@@ -92,5 +92,5 @@ jobs:
           done
           # Un solo pedido con todos los feeds cambiados: dos pedidos seguidos hacen que GitHub cancele el
           # que espera en cola.
-          [ -n "$CAMBIADOS" ] && gh workflow run publica.yml --ref "${GITHUB_REF_NAME}" -f slug="$CAMBIADOS" -f partes=4 \
+          [ -n "$CAMBIADOS" ] && gh workflow run publica.yml --ref "${GITHUB_REF_NAME}" -f slug="$CAMBIADOS" \
             && echo "Corrida pedida para: $CAMBIADOS (pone el marco a lo que cambió)" >> "$GITHUB_STEP_SUMMARY" || true

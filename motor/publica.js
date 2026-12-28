@@ -100,7 +100,8 @@ async function dibujar(slug, chrome) {
   const flags = ['--headless=new', '--disable-gpu', '--no-first-run', '--no-default-browser-check', '--disable-extensions',
     '--disable-background-timer-throttling', '--disable-renderer-backgrounding', '--disable-backgrounding-occluded-windows',
     '--user-data-dir=' + perfil];
-  if (CI) flags.push('--no-sandbox', '--disable-dev-shm-usage');
+  // CHROME_SIN_SANDBOX=1: para correr el simulacro local como root (pruebas/simulacro-cambio-marco.js).
+  if (CI || process.env.CHROME_SIN_SANDBOX === '1') flags.push('--no-sandbox', '--disable-dev-shm-usage');
   const nav = spawn(chrome, [...flags, url], { stdio: 'ignore', windowsHide: true });
   let salio = false; nav.on('exit', () => { salio = true; });
   try {

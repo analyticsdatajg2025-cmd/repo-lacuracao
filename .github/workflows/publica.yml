@@ -141,11 +141,18 @@ jobs:
                   if (!vencida(slug, horas)) continue;
                 }
                 // Tope de 20 jobs en paralelo en el plan gratuito; con 1 parte igual funciona (más lento).
-                // Un repaso dibuja solo lo pendiente: en 4 partes cada una tiene 375 de cupo de nube en vez
-                // de 93, y el cupo de la corrida (1.500) se aprovecha entero (I-17).
-                const de = process.env.REPASO ? 4 : Math.min(20, Math.max(1, pManual || Number(r.partes) || 8));
+                // Modo cambio de marco (I-19, motor/cambio-marco.js): si la receta trae un marco nuevo que aún
+                // no se publicó, todo el catálogo va en 16 partes con tope de nube alto, sin pedir nada a mano.
+                // Los repasos usan las mismas partes que la receta (antes 4): así restauran la misma caché de
+                // fotos que la corrida grande, en vez de una caché aparte casi vacía. Cada parte de un repaso
+                // ya puede usar el cupo entero, así que repartir en 4 no ganaba nada.
+                let hist = []; try { hist = JSON.parse(fs.readFileSync(path.join("docs", slug, "historial.json"), "utf8")); } catch { /* nunca corrió */ }
+                const marco = process.env.REPASO ? null : require("./motor/cambio-marco.js").modoMarco(r, hist);
+                if (marco) console.log(slug + ": cambio de marco en " + marco.partes + " partes, tope de nube " + marco.tope);
+                const de = marco ? marco.partes : Math.min(20, Math.max(1, pManual || Number(r.partes) || 8));
+                const tope = marco ? marco.tope : 0;
                 feeds.push({ slug, de });
-                for (let k = 0; k < de; k++) matriz.push({ slug, parte: k, de });
+                for (let k = 0; k < de; k++) matriz.push({ slug, parte: k, de, tope });
               }
             }
             const salida = process.env.GITHUB_OUTPUT;
@@ -209,17 +216,27 @@ jobs:
         env:
           SLUG: ${{ matrix.tarea.slug }}
         run: echo "tienda=${SLUG%%/*}" >> "$GITHUB_OUTPUT"
-      - name: Fotos ya bajadas antes
+      # Almacén de fotos (solución D, motor/almacen.js): UNO por repo, el mismo para todas las partes y todos los
+      # repasos sin importar en cuántas partes se repartan. Una foto vive mientras su producto siga en el feed, así
+      # un cambio de marco ya no le pide fotos a la tienda (2026-12-28: con la caché partida y vencida, más de 2 h).
+      # La segunda clave rescata, una sola vez, la caché vieja partida por parte.
+      - name: Almacén de fotos
         id: fotos
         uses: actions/cache/restore@v4
         with:
           path: ${{ runner.temp }}/fotos
-          key: fotos-${{ steps.clave.outputs.tienda }}-${{ matrix.tarea.de }}-${{ matrix.tarea.parte }}-${{ github.run_id }}-${{ github.run_attempt }}
+          key: almacen-fotos-${{ github.run_id }}-${{ github.run_attempt }}
           restore-keys: |
+            almacen-fotos-
             fotos-${{ steps.clave.outputs.tienda }}-${{ matrix.tarea.de }}-${{ matrix.tarea.parte }}-
-            fotos-${{ matrix.tarea.slug }}-${{ matrix.tarea.de }}-${{ matrix.tarea.parte }}-
-      - name: Contar la caché
-        run: echo "ANTES=$(ls '${{ runner.temp }}/fotos' 2>/dev/null | wc -l)" >> "$GITHUB_ENV"
+      - name: Contar el almacén
+        env:
+          DE_DONDE: ${{ steps.fotos.outputs.cache-matched-key }}
+        run: |
+          d='${{ runner.temp }}/fotos'; mkdir -p "$d"; rm -f "$d/.nuevas.txt"
+          n=$(find "$d" -name '*.img' | wc -l); echo "Fotos en el almacén: $n (de ${DE_DONDE:-ninguna caché})"
+          # Si vino de la caché vieja por parte, todo lo que trae cuenta como nuevo: así entra al almacén.
+          case "$DE_DONDE" in fotos-*) find "$d" -name '*.img' -printf '%f\n' | sed 's/\.img$//' > "$d/.nuevas.txt";; esac
       - name: Copia única del feed (I-18)
         continue-on-error: true
         uses: actions/download-artifact@v4
@@ -233,23 +250,26 @@ jobs:
           # Si la tienda corta las fotos a esta máquina, se piden por la nube del sistema (motor/servidor.js).
           PROXY_NUBE: https://mkt-sistemas.analytics-data-jg-2025.workers.dev/proxy
           FOTOS_CACHE: ${{ runner.temp }}/fotos
+          # El almacén decide la vida de cada foto (sigue en el feed o no); el motor no la da por vencida antes.
+          FOTOS_VIDA_DIAS: 365
           # Tope de la nube (I-15): 1.500 intentos por corrida entre todas las partes. La nube es el mismo
           # Worker que la app y el plan gratuito de Cloudflare da 100.000 consultas al día.
           # `tope_nube` lo sube solo para una corrida pedida a mano (cambio de marco con la caché de fotos vacía,
           # 2026-12-28): ~32.000 fotos entre las dos tiendas siguen dentro del límite diario. Nunca pasa de 20.000.
           TOPE_NUBE_CORRIDA: 1500
           TOPE_PEDIDO: ${{ github.event.inputs.tope_nube }}
+          TOPE_MARCO: ${{ matrix.tarea.tope }}
           REPASO_N: ${{ github.event.inputs.repaso }}
           SLUG: ${{ matrix.tarea.slug }}
           DE: ${{ matrix.tarea.de }}
         run: |
-          t=$(printf '%s' "$TOPE_PEDIDO" | tr -cd '0-9'); [ -n "$t" ] && [ "$t" -gt 0 ] && TOPE_NUBE_CORRIDA=$(( t > 20000 ? 20000 : t ))
+          t=$(printf '%s' "$TOPE_PEDIDO" | tr -cd '0-9'); [ -z "$t" ] && t=$(printf '%s' "$TOPE_MARCO" | tr -cd '0-9'); [ "$t" = 0 ] && t=''
+          [ -n "$t" ] && TOPE_NUBE_CORRIDA=$(( t > 20000 ? 20000 : t ))
           # Un repaso solo dibuja lo pendiente: su tope sale de cuántos productos faltan (1,3 por pendiente, de
           # 1.500 a 20.000). En un día normal faltan pocos y no cambia nada; tras un cambio de marco con la caché
           # vacía (2026-12-28) cada repaso con 1.500 sumaba 400-900 productos y el último 10 % tardó más de 1 h.
           if [ -z "$t" ] && [ -n "$REPASO_N" ]; then
-            pend=$(node -e 'try{const h=JSON.parse(require("fs").readFileSync("docs/"+process.argv[1]+"/historial.json","utf8"));const u=(Array.isArray(h)?h:h.corridas||[])[0]||{};console.log((Number(u.atrasadas)||0)+(Number(u.originales)||0))}catch{console.log(0)}' "$SLUG")
-            p=$(( pend * 13 / 10 )); [ "$p" -gt 20000 ] && p=20000
+            read -r pend p < <(node -e 'const m=require("./motor/cambio-marco.js");let u={};try{const h=JSON.parse(require("fs").readFileSync("docs/"+process.argv[1]+"/historial.json","utf8"));u=(Array.isArray(h)?h:h.corridas||[])[0]||{}}catch{};const n=m.pendientesDe(u);console.log(n+" "+m.topeRepaso(n))' "$SLUG")
             [ "$p" -gt "$TOPE_NUBE_CORRIDA" ] && TOPE_NUBE_CORRIDA=$p
             echo "Repaso con $pend pendientes"
           fi
@@ -266,22 +286,17 @@ jobs:
           # completar por tandas que esperar 45 min por una máquina lenta (I-11, I-15).
           LIM=$(printf '%s' "$LIMITE" | tr -cd '0-9')
           node motor/publica.js "${{ matrix.tarea.slug }}" --parte ${{ matrix.tarea.parte }} --de ${{ matrix.tarea.de }} --plazo 20 ${LIM:+--limite $LIM}
-      - name: Podar la caché (fotos de más de 30 días) y ver si creció
+      - name: Fotos nuevas de esta parte para el almacén
         if: always()
-        run: |
-          d='${{ runner.temp }}/fotos'; [ -d "$d" ] || exit 0
-          find "$d" -type f -mtime +30 -delete
-          despues=$(ls "$d" | wc -l); echo "Caché de fotos: $ANTES archivos antes, $despues después"
-          # También se guarda si se usaron fotos de la caché: el uso les renueva la fecha (motor/servidor.js) y,
-          # sin guardar, la próxima corrida las volvería a ver con la fecha vieja y vencerían igual.
-          usadas=$(find "$d" -type f -mmin -180 | wc -l); echo "Fotos usadas o bajadas en esta corrida: $((usadas / 2))"
-          { [ "$despues" -gt "${ANTES:-0}" ] || [ "$usadas" -gt 0 ]; } && echo "GUARDAR_FOTOS=si" >> "$GITHUB_ENV" || true
-      - name: Guardar las fotos para la próxima corrida
-        if: always() && env.GUARDAR_FOTOS == 'si'
-        uses: actions/cache/save@v4
+        run: node motor/almacen.js nuevas "$RUNNER_TEMP/fotos" "$RUNNER_TEMP/fotos-nuevas"
+      - name: Subir las fotos nuevas (las junta «unir»)
+        if: always()
+        uses: actions/upload-artifact@v4
         with:
-          path: ${{ runner.temp }}/fotos
-          key: fotos-${{ steps.clave.outputs.tienda }}-${{ matrix.tarea.de }}-${{ matrix.tarea.parte }}-${{ github.run_id }}-${{ github.run_attempt }}
+          name: fotos-nuevas-${{ strategy.job-index }}
+          path: ${{ runner.temp }}/fotos-nuevas
+          if-no-files-found: ignore
+          retention-days: 1
       - name: Guardar lo dibujado para el paso de unir
         # OJO con README.md: upload-artifact recorta la carpeta común de lo que sube. Sin un archivo
         # de la raíz, docs/<tienda>/<nombre>/ se pierde y al bajarlo las partes caen fuera de docs/.
@@ -317,6 +332,34 @@ jobs:
         with:
           name: feeds-ti
           path: ${{ runner.temp }}/feeds-ti
+      - name: Almacén de fotos (el de la corrida anterior)
+        id: almacen
+        continue-on-error: true
+        uses: actions/cache/restore@v4
+        with:
+          path: ${{ runner.temp }}/fotos
+          key: almacen-fotos-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: almacen-fotos-
+      - name: Fotos nuevas de las partes
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          pattern: fotos-nuevas-*
+          path: ${{ runner.temp }}/fotos-nuevas
+          merge-multiple: true
+      - name: Juntar lo nuevo en el almacén y podar lo que salió del feed
+        id: juntar
+        continue-on-error: true
+        run: |
+          feeds=$(find "$RUNNER_TEMP/feeds-ti" -type f ! -name 'ti.json' 2>/dev/null)
+          node motor/almacen.js unir "$RUNNER_TEMP/fotos" "$RUNNER_TEMP/fotos-nuevas" $feeds
+      - name: Guardar el almacén para la próxima corrida
+        if: steps.juntar.outcome == 'success'
+        continue-on-error: true
+        uses: actions/cache/save@v4
+        with:
+          path: ${{ runner.temp }}/fotos
+          key: almacen-fotos-${{ github.run_id }}-${{ github.run_attempt }}
       - name: Unir las partes y escribir el CSV
         env:
           FEEDS: ${{ needs.recetas.outputs.feeds }}
@@ -404,6 +447,7 @@ jobs:
         with:
           ref: ${{ github.event.repository.default_branch }}
           sparse-checkout: |
+            motor/*
             docs/*/*/historial.json
           sparse-checkout-cone-mode: false
       - name: Lanzar un repaso si quedaron productos pendientes
@@ -415,26 +459,27 @@ jobs:
           export DESDE=$(gh api "repos/${{ github.repository }}/actions/runs/${{ github.run_id }}" --jq .run_started_at)
           if [ "$n" -ge 6 ]; then echo "Ya van $n repasos seguidos: se deja para la próxima hora y queda en el reporte"; exit 0; fi
           # Feeds que esta corrida publicó (entrada «Unir» posterior a su inicio) y siguen con pendientes.
-          node -e '
+          N=$n node -e '
             const fs = require("fs"), path = require("path"), desde = Date.parse(process.env.DESDE) || 0;
             for (const t of fs.existsSync("docs") ? fs.readdirSync("docs") : []) for (const f of fs.readdirSync(path.join("docs", t))) {
               let h; try { h = JSON.parse(fs.readFileSync(path.join("docs", t, f, "historial.json"), "utf8")); } catch { continue; }
               h = (Array.isArray(h) ? h : h.corridas || []).slice().sort((a, b) => Date.parse(b.cuando) - Date.parse(a.cuando));
               const u = h[0]; if (!u || u.paso !== "Unir" || Date.parse(u.cuando) < desde) continue;
-              const pend = (Number(u.atrasadas) || 0) + (Number(u.originales) || 0);
-              if (pend > 0) console.log(t + "/" + f + " " + pend);
+              const m = require("./motor/cambio-marco.js"), pend = m.pendientesDe(u);
+              // Tercera columna: minutos de espera según si esta corrida avanzó (I-19).
+              if (pend > 0) console.log(t + "/" + f + " " + pend + " " + m.esperaRepaso(Number(process.env.N) || 0, u));
             }' > pendientes.txt
           if [ ! -s pendientes.txt ]; then echo "Todo con la pieza de hoy: no hace falta repaso"; exit 0; fi
-          espera=$(( (n + 1) * 4 )); [ "$espera" -gt 15 ] && espera=15
-          # Muchos pendientes = cambio de marco: las fotos van por la nube (la tienda corta a GitHub igual) y
-          # esperar no ayuda, solo atrasa. La espera queda para los repasos chicos de un día normal.
-          total=$(awk '{s+=$2} END {print s+0}' pendientes.txt); [ "$total" -gt 500 ] && espera=0
-          echo "Pendientes:"; cat pendientes.txt
+          # Espera solo si la corrida no avanzó (ninguna pieza nueva): entonces la tienda cortó a la máquina y
+          # conviene darle tiempo. Si avanzó, el repaso sale enseguida (motor/cambio-marco.js, esperaRepaso).
+          # Con varios feeds manda el que menos espera: un solo pedido los lleva a todos.
+          espera=$(awk 'NR==1||$3<m{m=$3} END {print m+0}' pendientes.txt)
+          echo "Pendientes (feed, pendientes, minutos de espera):"; cat pendientes.txt
           echo "Repaso $((n + 1)) en $espera min (espera para no castigar a la tienda)"; sleep $((espera * 60))
           # Un solo pedido con todos los feeds: dos pedidos seguidos hacen que GitHub cancele el que espera
           # (la concurrencia guarda una sola corrida en cola), y uno de los feeds se quedaba sin repaso.
           slugs=$(cut -d' ' -f1 pendientes.txt | tr '\n' ' ')
-          gh workflow run publica.yml --ref "${{ github.event.repository.default_branch }}" -f slug="$slugs" -f partes=4 -f repaso=$((n + 1)) \
+          gh workflow run publica.yml --ref "${{ github.event.repository.default_branch }}" -f slug="$slugs" -f repaso=$((n + 1)) \
             && echo "Repaso $((n + 1)) lanzado para: $slugs" >> "$GITHUB_STEP_SUMMARY"
 
   # Respaldo sin marco: si «dibujar» o «unir» fallan, la URL del feed no se queda vieja. Para cada feed
