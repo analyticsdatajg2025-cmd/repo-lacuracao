@@ -43,6 +43,9 @@ on:
       repaso:
         description: 'número de repaso automático (lo pone el job «repasar»; vacío = corrida normal)'
         required: false
+      tope_nube:
+        description: 'tope de fotos por la nube en esta corrida (vacío = 1.500). Solo a mano, para un cambio de marco con la caché vacía; máximo 20.000.'
+        required: false
 
 # Para el commit de las piezas alcanza el token que GitHub da solo: no hace falta ningún secreto.
 permissions:
@@ -232,9 +235,14 @@ jobs:
           FOTOS_CACHE: ${{ runner.temp }}/fotos
           # Tope de la nube (I-15): 1.500 intentos por corrida entre todas las partes. La nube es el mismo
           # Worker que la app y el plan gratuito de Cloudflare da 100.000 consultas al día.
+          # `tope_nube` lo sube solo para una corrida pedida a mano (cambio de marco con la caché de fotos vacía,
+          # 2026-12-28): ~32.000 fotos entre las dos tiendas siguen dentro del límite diario. Nunca pasa de 20.000.
           TOPE_NUBE_CORRIDA: 1500
+          TOPE_PEDIDO: ${{ github.event.inputs.tope_nube }}
           DE: ${{ matrix.tarea.de }}
         run: |
+          t=$(printf '%s' "$TOPE_PEDIDO" | tr -cd '0-9'); [ -n "$t" ] && [ "$t" -gt 0 ] && TOPE_NUBE_CORRIDA=$(( t > 20000 ? 20000 : t ))
+          echo "Tope de nube de esta corrida: $TOPE_NUBE_CORRIDA"
           export FOTOS_NUBE_MAX=$(( TOPE_NUBE_CORRIDA / (DE > 0 ? DE : 1) ))
           # Solo dígitos: lo que se escribe en el formulario nunca entra crudo en la línea de comandos.
           # --plazo 20: la parte deja de dibujar a los 20 min y entrega lo hecho. Lo que faltó sale con su
