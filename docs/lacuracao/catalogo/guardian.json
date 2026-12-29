@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-29T11:20:34.576Z",
+  "ti_modificado": "2026-12-29T07:16:13.000Z",
+  "ti_via": "directo",
+  "productos": 15788,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-29T11:05:37.944Z",
   "ti_modificado": "2026-12-29T07:16:13.000Z",
   "ti_via": "nube",
@@ -1483,23 +1490,5 @@
   "ti_via": "directo",
   "productos": 15954,
   "cambios": 0
- },
- {
-  "cuando": "2026-12-27T07:20:28.853Z",
-  "ti_modificado": "2026-12-27T07:17:16.000Z",
-  "ti_via": "directo",
-  "productos": 15954,
-  "cambios": 6,
-  "entraron": 0,
-  "salieron": 5,
-  "con_marco": 15954,
-  "muestra": [
-   "4896 pg ne bord",
-   "ers432hbwd",
-   "co142binv-m",
-   "motog17blue2",
-   "5109cctt",
-   "58nu850bpsd"
-  ]
  }
 ]
