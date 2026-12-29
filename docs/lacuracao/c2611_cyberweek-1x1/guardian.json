@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-29T03:50:28.545Z",
+  "ti_modificado": "2026-12-29T03:44:45.000Z",
+  "ti_via": "directo",
+  "productos": 15778,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-29T03:35:28.933Z",
   "ti_modificado": "2026-12-29T02:57:48.000Z",
   "ti_via": "directo",
@@ -1715,23 +1722,5 @@
   "ti_via": "directo",
   "productos": 15959,
   "cambios": 0
- },
- {
-  "cuando": "2026-12-27T00:20:28.565Z",
-  "ti_modificado": "2026-12-27T00:08:21.000Z",
-  "ti_via": "directo",
-  "productos": 15959,
-  "cambios": 6,
-  "entraron": 37,
-  "salieron": 4,
-  "con_marco": 15922,
-  "muestra": [
-   "CWC 2880",
-   "4896 PG NE BORD",
-   "CH10PLUS",
-   "CLW8566",
-   "CLW 12120",
-   "UN98U9500HGXPE"
-  ]
  }
 ]
