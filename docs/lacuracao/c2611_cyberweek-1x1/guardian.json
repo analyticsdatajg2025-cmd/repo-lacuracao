@@ -1,5 +1,19 @@
 [
  {
+  "cuando": "2026-12-29T03:05:27.606Z",
+  "ti_modificado": "2026-12-29T02:57:48.000Z",
+  "ti_via": "directo",
+  "productos": 15778,
+  "cambios": 2,
+  "entraron": 0,
+  "salieron": 4,
+  "con_marco": 15778,
+  "muestra": [
+   "RT38DG6730B1PE",
+   "5109CAEG"
+  ]
+ },
+ {
   "cuando": "2026-12-29T02:50:31.408Z",
   "ti_modificado": "2026-12-29T01:36:54.000Z",
   "ti_via": "directo",
@@ -1715,13 +1729,6 @@
  },
  {
   "cuando": "2026-12-26T23:50:28.984Z",
-  "ti_modificado": "2026-12-26T22:42:28.000Z",
-  "ti_via": "directo",
-  "productos": 15926,
-  "cambios": 0
- },
- {
-  "cuando": "2026-12-26T23:35:28.834Z",
   "ti_modificado": "2026-12-26T22:42:28.000Z",
   "ti_via": "directo",
   "productos": 15926,
