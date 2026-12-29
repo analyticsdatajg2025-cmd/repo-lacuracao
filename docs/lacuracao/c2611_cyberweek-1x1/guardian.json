@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-29T03:35:28.933Z",
+  "ti_modificado": "2026-12-29T02:57:48.000Z",
+  "ti_via": "directo",
+  "productos": 15778,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-29T03:20:30.196Z",
   "ti_modificado": "2026-12-29T02:57:48.000Z",
   "ti_via": "directo",
@@ -1726,12 +1733,5 @@
    "CLW 12120",
    "UN98U9500HGXPE"
   ]
- },
- {
-  "cuando": "2026-12-27T00:05:26.717Z",
-  "ti_modificado": "2026-12-26T22:42:28.000Z",
-  "ti_via": "directo",
-  "productos": 15926,
-  "cambios": 0
  }
 ]
