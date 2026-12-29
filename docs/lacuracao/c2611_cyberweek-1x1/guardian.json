@@ -1,5 +1,18 @@
 [
  {
+  "cuando": "2026-12-29T01:50:29.996Z",
+  "ti_modificado": "2026-12-29T01:36:54.000Z",
+  "ti_via": "directo",
+  "productos": 15782,
+  "cambios": 1,
+  "entraron": 0,
+  "salieron": 6,
+  "con_marco": 15782,
+  "muestra": [
+   "HYLED5025QG"
+  ]
+ },
+ {
   "cuando": "2026-12-29T01:35:29.411Z",
   "ti_modificado": "2026-12-29T00:13:43.000Z",
   "ti_via": "directo",
@@ -1719,16 +1732,5 @@
   "ti_via": "directo",
   "productos": 15922,
   "cambios": 0
- },
- {
-  "cuando": "2026-12-26T22:20:37.782Z",
-  "ti_modificado": "2026-12-26T22:12:10.000Z",
-  "ti_via": "directo",
-  "productos": 15922,
-  "cambios": 0,
-  "entraron": 0,
-  "salieron": 2,
-  "con_marco": 15922,
-  "muestra": []
  }
 ]
