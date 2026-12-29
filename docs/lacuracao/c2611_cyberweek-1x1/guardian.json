@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-29T19:05:31.259Z",
+  "ti_modificado": "2026-12-29T17:47:12.000Z",
+  "ti_via": "directo",
+  "productos": 15791,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-29T18:50:31.092Z",
   "ti_modificado": "2026-12-29T17:47:12.000Z",
   "ti_via": "directo",
@@ -1789,12 +1796,5 @@
   "muestra": [
    "4896 PG NE BORD"
   ]
- },
- {
-  "cuando": "2026-12-27T15:35:57.809Z",
-  "ti_modificado": "2026-12-27T14:47:59.000Z",
-  "ti_via": "nube",
-  "productos": 15959,
-  "cambios": 0
  }
 ]
