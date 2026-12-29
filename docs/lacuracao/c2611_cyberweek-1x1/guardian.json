@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-29T15:50:29.915Z",
+  "ti_modificado": "2026-12-29T15:27:25.000Z",
+  "ti_via": "directo",
+  "productos": 15785,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-29T15:35:29.769Z",
   "ti_modificado": "2026-12-29T15:27:25.000Z",
   "ti_via": "directo",
@@ -1737,12 +1744,5 @@
    "UN55U8000HGXPE",
    "UN50M60HAGXPE"
   ]
- },
- {
-  "cuando": "2026-12-27T11:50:30.029Z",
-  "ti_modificado": "2026-12-27T03:44:32.000Z",
-  "ti_via": "directo",
-  "productos": 15956,
-  "cambios": 0
  }
 ]
