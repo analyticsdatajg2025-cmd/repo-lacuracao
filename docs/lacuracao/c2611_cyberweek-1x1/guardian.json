@@ -1,5 +1,31 @@
 [
  {
+  "cuando": "2026-12-29T21:50:29.768Z",
+  "ti_modificado": "2026-12-29T21:46:10.000Z",
+  "ti_via": "directo",
+  "productos": 15782,
+  "cambios": 14,
+  "entraron": 11,
+  "salieron": 15,
+  "con_marco": 15771,
+  "muestra": [
+   "EWIW13F2USVG",
+   "FPSTJE316W-051",
+   "4896 PG NE BORD",
+   "TECL20231916",
+   "TWVS4000920",
+   "RI-469DI",
+   "CKSTRC10DFBLK",
+   "27899/600",
+   "RX511PLUS",
+   "EFH20S2P5AB",
+   "EFH30S2P5AW",
+   "55QNED70BSA",
+   "JBLPB130BLKAM",
+   "S2140"
+  ]
+ },
+ {
   "cuando": "2026-12-29T21:35:30.659Z",
   "ti_modificado": "2026-12-29T21:02:15.000Z",
   "ti_via": "directo",
@@ -1816,20 +1842,5 @@
   "ti_via": "directo",
   "productos": 15961,
   "cambios": 0
- },
- {
-  "cuando": "2026-12-27T18:05:33.208Z",
-  "ti_modificado": "2026-12-27T17:59:35.000Z",
-  "ti_via": "directo",
-  "productos": 15961,
-  "cambios": 3,
-  "entraron": 2,
-  "salieron": 2,
-  "con_marco": 15959,
-  "muestra": [
-   "15718R NE BORD",
-   "CM007",
-   "SIGNAT1TBOLIVIN"
-  ]
  }
 ]
