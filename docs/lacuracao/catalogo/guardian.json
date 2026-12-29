@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-29T11:05:37.944Z",
+  "ti_modificado": "2026-12-29T07:16:13.000Z",
+  "ti_via": "nube",
+  "productos": 15788,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-29T10:50:32.414Z",
   "ti_modificado": "2026-12-29T07:16:13.000Z",
   "ti_via": "directo",
@@ -1494,12 +1501,5 @@
    "5109cctt",
    "58nu850bpsd"
   ]
- },
- {
-  "cuando": "2026-12-27T07:05:31.689Z",
-  "ti_modificado": "2026-12-26T23:51:09.000Z",
-  "ti_via": "nube",
-  "productos": 15959,
-  "cambios": 0
  }
 ]
