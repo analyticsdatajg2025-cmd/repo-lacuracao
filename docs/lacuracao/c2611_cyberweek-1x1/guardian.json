@@ -1,5 +1,30 @@
 [
  {
+  "cuando": "2026-12-29T15:35:29.769Z",
+  "ti_modificado": "2026-12-29T15:27:25.000Z",
+  "ti_via": "directo",
+  "productos": 15785,
+  "cambios": 13,
+  "entraron": 0,
+  "salieron": 8,
+  "con_marco": 15777,
+  "muestra": [
+   "LS51BPP",
+   "CH10PLUS",
+   "C11CL62301",
+   "NF-001-B BORD",
+   "CN0800137NA8",
+   "CN0800187NA8",
+   "RS40H53WAFPE",
+   "14-HY0050LA",
+   "GS44SPY",
+   "CN0800194NA8",
+   "CN0800195NA8",
+   "CN0800196NA8",
+   "CN0803018NA0"
+  ]
+ },
+ {
   "cuando": "2026-12-29T15:20:38.919Z",
   "ti_modificado": "2026-12-29T12:06:25.000Z",
   "ti_via": "directo",
@@ -1715,13 +1740,6 @@
  },
  {
   "cuando": "2026-12-27T11:50:30.029Z",
-  "ti_modificado": "2026-12-27T03:44:32.000Z",
-  "ti_via": "directo",
-  "productos": 15956,
-  "cambios": 0
- },
- {
-  "cuando": "2026-12-27T11:35:29.647Z",
   "ti_modificado": "2026-12-27T03:44:32.000Z",
   "ti_via": "directo",
   "productos": 15956,
