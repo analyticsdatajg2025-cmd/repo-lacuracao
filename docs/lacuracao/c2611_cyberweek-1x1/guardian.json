@@ -1,5 +1,33 @@
 [
  {
+  "cuando": "2026-12-29T22:50:29.651Z",
+  "ti_modificado": "2026-12-29T22:48:47.000Z",
+  "ti_via": "directo",
+  "productos": 15775,
+  "cambios": 16,
+  "entraron": 2,
+  "salieron": 9,
+  "con_marco": 15766,
+  "muestra": [
+   "EWIW13F2USVG",
+   "CKSTSM3892053",
+   "BOLIQ1.5/450-J",
+   "RI-359I",
+   "UN55U8000FGXPE",
+   "PE9220780A",
+   "CKSTRC10DFSKE",
+   "TETRACOMBO4",
+   "SM-A075MZKALTP",
+   "CX-PL CER",
+   "WX16TL",
+   "SM-A576BDBNLTP",
+   "PE9120980A",
+   "MJXN4LZ/A",
+   "MJXQ4LZ/A",
+   "MJXP4LZ/A"
+  ]
+ },
+ {
   "cuando": "2026-12-29T22:36:18.691Z",
   "ti_modificado": "2026-12-29T21:46:10.000Z",
   "ti_via": "nube",
@@ -1829,18 +1857,5 @@
   "ti_via": "directo",
   "productos": 15959,
   "cambios": 0
- },
- {
-  "cuando": "2026-12-27T19:05:29.599Z",
-  "ti_modificado": "2026-12-27T18:52:25.000Z",
-  "ti_via": "directo",
-  "productos": 15959,
-  "cambios": 1,
-  "entraron": 0,
-  "salieron": 2,
-  "con_marco": 15959,
-  "muestra": [
-   "RT38DG6730S9PE"
-  ]
  }
 ]
