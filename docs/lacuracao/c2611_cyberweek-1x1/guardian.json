@@ -1,5 +1,37 @@
 [
  {
+  "cuando": "2026-12-29T21:05:31.057Z",
+  "ti_modificado": "2026-12-29T21:02:15.000Z",
+  "ti_via": "directo",
+  "productos": 15786,
+  "cambios": 44,
+  "entraron": 5,
+  "salieron": 6,
+  "con_marco": 15781,
+  "muestra": [
+   "WF2630",
+   "15665 NE BORD",
+   "FS1645P",
+   "COMBO BLANCO 4",
+   "LS51BPP",
+   "GT33WPP",
+   "250+4119",
+   "OS-PSCFX7001W",
+   "3120TURE15COV2",
+   "GS51MPD",
+   "PE9240310A",
+   "BOLIQ1.5/450-J",
+   "BOLIQ1.5/800-J",
+   "CH10PLUS",
+   "SM-A566EZKFLTP",
+   "ZTEV70G",
+   "UN55U8000FGXPE",
+   "32S55",
+   "CKSTRC10DFSKE",
+   "CKSTRCB10DFSKE"
+  ]
+ },
+ {
   "cuando": "2026-12-29T20:50:27.544Z",
   "ti_modificado": "2026-12-29T19:56:32.000Z",
   "ti_via": "directo",
@@ -1799,23 +1831,5 @@
   "ti_via": "directo",
   "productos": 15961,
   "cambios": 0
- },
- {
-  "cuando": "2026-12-27T17:20:26.451Z",
-  "ti_modificado": "2026-12-27T17:05:24.000Z",
-  "ti_via": "directo",
-  "productos": 15961,
-  "cambios": 6,
-  "entraron": 1,
-  "salieron": 0,
-  "con_marco": 15960,
-  "muestra": [
-   "VMCAI-12",
-   "15718R NE BORD",
-   "CH10PLUS",
-   "CH50PLUS",
-   "58NU850BPSD",
-   "SIGNAT1TBOLIVIN"
-  ]
  }
 ]
