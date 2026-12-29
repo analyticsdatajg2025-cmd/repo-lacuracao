@@ -1,5 +1,32 @@
 [
  {
+  "cuando": "2026-12-29T19:20:33.576Z",
+  "ti_modificado": "2026-12-29T19:13:41.000Z",
+  "ti_via": "directo",
+  "productos": 15791,
+  "cambios": 15,
+  "entraron": 3,
+  "salieron": 3,
+  "con_marco": 15788,
+  "muestra": [
+   "EWIW13F2USVG",
+   "RI-389DI",
+   "RI-439DI",
+   "RI-359I",
+   "ERS432HBWD",
+   "UN65U8000FGXPE",
+   "CKSTRCB10DFBLK",
+   "CX-HV1.7IX",
+   "A7PROBLACK",
+   "17TBLACKBUNDLE",
+   "CX-AF6DIG",
+   "GT29WPY",
+   "CFI-2115A",
+   "NF-001-B BORD",
+   "GS44SPY"
+  ]
+ },
+ {
   "cuando": "2026-12-29T19:05:31.259Z",
   "ti_modificado": "2026-12-29T17:47:12.000Z",
   "ti_via": "directo",
@@ -1783,18 +1810,5 @@
   "ti_via": "directo",
   "productos": 15960,
   "cambios": 0
- },
- {
-  "cuando": "2026-12-27T15:50:29.951Z",
-  "ti_modificado": "2026-12-27T15:45:14.000Z",
-  "ti_via": "directo",
-  "productos": 15960,
-  "cambios": 1,
-  "entraron": 1,
-  "salieron": 0,
-  "con_marco": 15959,
-  "muestra": [
-   "4896 PG NE BORD"
-  ]
  }
 ]
