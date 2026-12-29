@@ -1,5 +1,37 @@
 [
  {
+  "cuando": "2026-12-29T16:20:54.948Z",
+  "ti_modificado": "2026-12-29T16:18:24.000Z",
+  "ti_via": "directo",
+  "productos": 15779,
+  "cambios": 33,
+  "entraron": 5,
+  "salieron": 11,
+  "con_marco": 15747,
+  "muestra": [
+   "WF2630",
+   "FSM370P",
+   "TF2905",
+   "FS1645P",
+   "ST 580",
+   "GT31WPP",
+   "MH7032JAS",
+   "LG-510TC",
+   "PE9900170A",
+   "WT19BVTB",
+   "CTD-850 PRIME",
+   "VT22BPY",
+   "83DV0187LM",
+   "ZAFR0196PE",
+   "15GRAY",
+   "RI-795DNI",
+   "VT26WPM",
+   "CH50PLUS",
+   "XIAO61138",
+   "XIAO66892"
+  ]
+ },
+ {
   "cuando": "2026-12-29T16:05:29.381Z",
   "ti_modificado": "2026-12-29T15:27:25.000Z",
   "ti_via": "directo",
@@ -1720,13 +1752,6 @@
  },
  {
   "cuando": "2026-12-27T12:35:28.118Z",
-  "ti_modificado": "2026-12-27T11:56:36.000Z",
-  "ti_via": "directo",
-  "productos": 15959,
-  "cambios": 0
- },
- {
-  "cuando": "2026-12-27T12:20:26.852Z",
   "ti_modificado": "2026-12-27T11:56:36.000Z",
   "ti_via": "directo",
   "productos": 15959,
