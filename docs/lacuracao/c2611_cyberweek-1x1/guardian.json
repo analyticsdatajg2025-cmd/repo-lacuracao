@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-29T02:20:29.216Z",
+  "ti_modificado": "2026-12-29T01:36:54.000Z",
+  "ti_via": "directo",
+  "productos": 15782,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-29T02:05:31.401Z",
   "ti_modificado": "2026-12-29T01:36:54.000Z",
   "ti_via": "directo",
@@ -1719,18 +1726,5 @@
   "ti_via": "directo",
   "productos": 15926,
   "cambios": 0
- },
- {
-  "cuando": "2026-12-26T22:50:28.426Z",
-  "ti_modificado": "2026-12-26T22:42:28.000Z",
-  "ti_via": "directo",
-  "productos": 15926,
-  "cambios": 1,
-  "entraron": 4,
-  "salieron": 0,
-  "con_marco": 15922,
-  "muestra": [
-   "GS66SPM"
-  ]
  }
 ]
