@@ -1,5 +1,37 @@
 [
  {
+  "cuando": "2026-12-30T14:35:51.101Z",
+  "ti_modificado": "2026-12-30T14:29:28.000Z",
+  "ti_via": "directo",
+  "productos": 15771,
+  "cambios": 27,
+  "entraron": 12,
+  "salieron": 3,
+  "con_marco": 15737,
+  "muestra": [
+   "RE166FS-H",
+   "CO250B-M",
+   "CO360B-M",
+   "MI50S-M",
+   "EX309-M",
+   "RE190NFI-HA",
+   "SBS511NFI-M",
+   "CAMP-AGH11",
+   "EX416-M",
+   "RE207FS-M",
+   "CH10PLUS",
+   "CH40PLUS",
+   "RX 430 PLUS",
+   "REINV263NFSD-M",
+   "32S55",
+   "CO99BINV-M",
+   "SBS436NFI-H",
+   "RX511PLUS",
+   "CH50PLUS",
+   "CO142BINV-M"
+  ]
+ },
+ {
   "cuando": "2026-12-30T14:20:26.458Z",
   "ti_modificado": "2026-12-30T03:44:13.000Z",
   "ti_via": "directo",
@@ -1854,13 +1886,6 @@
  },
  {
   "cuando": "2026-12-28T11:35:31.559Z",
-  "ti_modificado": "2026-12-28T04:02:27.000Z",
-  "ti_via": "directo",
-  "productos": 15949,
-  "cambios": 0
- },
- {
-  "cuando": "2026-12-28T11:20:29.419Z",
   "ti_modificado": "2026-12-28T04:02:27.000Z",
   "ti_via": "directo",
   "productos": 15949,
