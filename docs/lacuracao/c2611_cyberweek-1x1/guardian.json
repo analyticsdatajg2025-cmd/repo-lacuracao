@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-30T18:41:57.153Z",
+  "ti_modificado": "2026-12-30T17:52:54.000Z",
+  "ti_via": "directo",
+  "productos": 15149,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-30T18:35:26.741Z",
   "ti_modificado": "2026-12-30T17:52:54.000Z",
   "ti_via": "directo",
@@ -1830,37 +1837,5 @@
   "ti_via": "directo",
   "productos": 15766,
   "cambios": 0
- },
- {
-  "cuando": "2026-12-28T16:26:37.857Z",
-  "ti_modificado": "2026-12-28T15:58:00.000Z",
-  "ti_via": "directo",
-  "productos": 15766,
-  "cambios": 40,
-  "entraron": 17,
-  "salieron": 418,
-  "con_marco": 15741,
-  "muestra": [
-   "MLW 1949",
-   "ELW 5829",
-   "MMH 3462",
-   "MLC 5403",
-   "ZLC 4581",
-   "CATALUNA",
-   "MLZ 9819",
-   "RLB 8173",
-   "RI-389DI",
-   "20205109-1",
-   "ERS432HBWD",
-   "CH10PLUS",
-   "MDB7244",
-   "COC 500",
-   "CKSTRC10DFBLK",
-   "MLW 950",
-   "JBLCHAR6RJOFG",
-   "PBULTIMATEFG",
-   "ZAEJ0105PE",
-   "RX511PLUS"
-  ]
  }
 ]
