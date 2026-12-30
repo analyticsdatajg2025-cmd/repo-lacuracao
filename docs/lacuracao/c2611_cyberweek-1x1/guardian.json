@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-30T22:50:30.348Z",
+  "ti_modificado": "2026-12-30T22:14:12.000Z",
+  "ti_via": "directo",
+  "productos": 15057,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-30T22:35:29.160Z",
   "ti_modificado": "2026-12-30T22:14:12.000Z",
   "ti_via": "directo",
@@ -1827,12 +1834,5 @@
    "CHMHM316PHVLB0",
    "ERB25A2P5AB"
   ]
- },
- {
-  "cuando": "2026-12-28T20:50:26.580Z",
-  "ti_modificado": "2026-12-28T19:30:53.000Z",
-  "ti_via": "directo",
-  "productos": 15775,
-  "cambios": 0
  }
 ]
