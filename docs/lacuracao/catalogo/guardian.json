@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-30T10:20:31.064Z",
+  "ti_modificado": "2026-12-30T07:44:28.000Z",
+  "ti_via": "directo",
+  "productos": 15766,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-30T10:05:50.872Z",
   "ti_modificado": "2026-12-30T07:44:28.000Z",
   "ti_via": "directo",
@@ -1516,12 +1523,5 @@
    "mye73be/a",
    "sm-a165mzkaltp"
   ]
- },
- {
-  "cuando": "2026-12-28T07:05:52.792Z",
-  "ti_modificado": "2026-12-28T00:30:00.000Z",
-  "ti_via": "directo",
-  "productos": 15952,
-  "cambios": 0
  }
 ]
