@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-30T00:20:41.127Z",
+  "ti_modificado": "2026-12-29T22:48:47.000Z",
+  "ti_via": "directo",
+  "productos": 15775,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-30T00:05:35.071Z",
   "ti_modificado": "2026-12-29T22:48:47.000Z",
   "ti_via": "directo",
@@ -1835,18 +1842,5 @@
   "ti_via": "directo",
   "productos": 15958,
   "cambios": 0
- },
- {
-  "cuando": "2026-12-27T20:50:30.412Z",
-  "ti_modificado": "2026-12-27T20:49:24.000Z",
-  "ti_via": "directo",
-  "productos": 15958,
-  "cambios": 1,
-  "entraron": 0,
-  "salieron": 0,
-  "con_marco": 15958,
-  "muestra": [
-   "SM-A576BDBNLTP"
-  ]
  }
 ]

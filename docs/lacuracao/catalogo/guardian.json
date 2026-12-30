@@ -1,5 +1,37 @@
 [
  {
+  "cuando": "2026-12-30T00:20:42.872Z",
+  "ti_modificado": "2026-12-30T00:15:59.000Z",
+  "ti_via": "directo",
+  "productos": 15772,
+  "cambios": 125,
+  "entraron": 36,
+  "salieron": 52,
+  "con_marco": 15662,
+  "muestra": [
+   "ewiw13f2usvg",
+   "bl4125vn",
+   "wf2630",
+   "fsm370p",
+   "nx52t5311ps",
+   "nx52t7322ps",
+   "rt22farads8",
+   "rt25farads8",
+   "hwm070mk",
+   "tf2905",
+   "4896 pg ne bord",
+   "fs1645p",
+   "ert18g2hni",
+   "ckstsm3892053",
+   "st 580",
+   "gt33wpp",
+   "gt31wpp",
+   "v2000 bord",
+   "mh7032jas",
+   "250+4119"
+  ]
+ },
+ {
   "cuando": "2026-12-30T00:05:37.236Z",
   "ti_modificado": "2026-12-29T07:16:13.000Z",
   "ti_via": "directo",
@@ -1479,13 +1511,6 @@
  },
  {
   "cuando": "2026-12-27T20:50:32.540Z",
-  "ti_modificado": "2026-12-27T07:17:16.000Z",
-  "ti_via": "directo",
-  "productos": 15954,
-  "cambios": 0
- },
- {
-  "cuando": "2026-12-27T20:35:37.391Z",
   "ti_modificado": "2026-12-27T07:17:16.000Z",
   "ti_via": "directo",
   "productos": 15954,
