@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-30T04:35:38.625Z",
+  "ti_modificado": "2026-12-30T00:15:59.000Z",
+  "ti_via": "directo",
+  "productos": 15772,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-30T04:20:35.618Z",
   "ti_modificado": "2026-12-30T00:15:59.000Z",
   "ti_via": "directo",
@@ -1491,29 +1498,5 @@
   "ti_via": "directo",
   "productos": 15952,
   "cambios": 0
- },
- {
-  "cuando": "2026-12-28T00:35:35.870Z",
-  "ti_modificado": "2026-12-28T00:30:00.000Z",
-  "ti_via": "directo",
-  "productos": 15952,
-  "cambios": 12,
-  "entraron": 10,
-  "salieron": 12,
-  "con_marco": 15942,
-  "muestra": [
-   "hwm070mk",
-   "ex309-m",
-   "sbs511nfi-m",
-   "rt38dg6730s9pe",
-   "ch10plus",
-   "ppr1605",
-   "cm007",
-   "hyled5025qg",
-   "co99binv-m",
-   "jblgripblkam",
-   "sm-a576bdbnltp",
-   "un55u8000hgxpe"
-  ]
  }
 ]

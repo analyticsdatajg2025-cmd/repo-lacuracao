@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-30T04:35:35.284Z",
+  "ti_modificado": "2026-12-30T03:44:13.000Z",
+  "ti_via": "directo",
+  "productos": 15762,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-30T04:20:32.311Z",
   "ti_modificado": "2026-12-30T03:44:13.000Z",
   "ti_via": "directo",
@@ -1874,19 +1881,5 @@
   "ti_via": "directo",
   "productos": 15953,
   "cambios": 0
- },
- {
-  "cuando": "2026-12-28T00:50:30.000Z",
-  "ti_modificado": "2026-12-28T00:47:06.000Z",
-  "ti_via": "directo",
-  "productos": 15953,
-  "cambios": 2,
-  "entraron": 1,
-  "salieron": 0,
-  "con_marco": 15952,
-  "muestra": [
-   "EX309-M",
-   "GS66SDP"
-  ]
  }
 ]
