@@ -1,5 +1,31 @@
 [
  {
+  "cuando": "2026-12-30T19:20:32.050Z",
+  "ti_modificado": "2026-12-30T19:15:04.000Z",
+  "ti_via": "directo",
+  "productos": 15143,
+  "cambios": 14,
+  "entraron": 4,
+  "salieron": 10,
+  "con_marco": 15139,
+  "muestra": [
+   "MHC-V73D",
+   "GS51MPD",
+   "RF29DB995012PE",
+   "55QNED70BSA",
+   "SILLAPL50BL",
+   "FX607VJR-TU303W",
+   "UN50M60HAGXPE",
+   "JBLPB130WHT",
+   "CHMHM290PHLB0",
+   "RS40H53WAFPE",
+   "POWER7000",
+   "AR60H18C1DW/PE",
+   "QN65Q6FAAGJC",
+   "GB30MPM"
+  ]
+ },
+ {
   "cuando": "2026-12-30T19:05:27.166Z",
   "ti_modificado": "2026-12-30T17:52:54.000Z",
   "ti_via": "directo",
@@ -1804,13 +1830,6 @@
  },
  {
   "cuando": "2026-12-28T17:50:29.458Z",
-  "ti_modificado": "2026-12-28T17:14:55.000Z",
-  "ti_via": "directo",
-  "productos": 15781,
-  "cambios": 0
- },
- {
-  "cuando": "2026-12-28T17:35:26.510Z",
   "ti_modificado": "2026-12-28T17:14:55.000Z",
   "ti_via": "directo",
   "productos": 15781,
