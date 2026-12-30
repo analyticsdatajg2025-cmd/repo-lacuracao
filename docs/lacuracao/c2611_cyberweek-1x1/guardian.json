@@ -1,5 +1,16 @@
 [
  {
+  "cuando": "2026-12-30T19:50:34.951Z",
+  "ti_modificado": "2026-12-30T19:42:57.000Z",
+  "ti_via": "directo",
+  "productos": 15143,
+  "cambios": 0,
+  "entraron": 3,
+  "salieron": 3,
+  "con_marco": 15140,
+  "muestra": []
+ },
+ {
   "cuando": "2026-12-30T19:35:31.032Z",
   "ti_modificado": "2026-12-30T19:15:04.000Z",
   "ti_via": "directo",
@@ -1803,36 +1814,5 @@
   "ti_via": "directo",
   "productos": 15776,
   "cambios": 0
- },
- {
-  "cuando": "2026-12-28T18:05:29.887Z",
-  "ti_modificado": "2026-12-28T18:02:41.000Z",
-  "ti_via": "directo",
-  "productos": 15776,
-  "cambios": 19,
-  "entraron": 1,
-  "salieron": 6,
-  "con_marco": 15765,
-  "muestra": [
-   "CO360B-M",
-   "RT38DG6730B1PE",
-   "CKSTRC10DFBLK",
-   "MG6K4BE/A",
-   "83JG00B1LM",
-   "CN9500139NA8",
-   "GCSTAC7001-053",
-   "UN55M70HAGXPE",
-   "RE180LFS-H",
-   "14-HT0061LA",
-   "FX607VJR-TU297W",
-   "FX607VJR-TU303W",
-   "FX610JH-TU138W",
-   "X1504MA-BQ571W",
-   "X1504MA-E8561W",
-   "X1607CA-MB367W",
-   "COMBO IMACO4LA",
-   "70NU850BPSD",
-   "UX8406CA-QL444W"
-  ]
  }
 ]
