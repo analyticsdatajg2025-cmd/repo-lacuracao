@@ -1,5 +1,29 @@
 [
  {
+  "cuando": "2026-12-30T18:05:28.369Z",
+  "ti_modificado": "2026-12-30T17:52:54.000Z",
+  "ti_via": "directo",
+  "productos": 15149,
+  "cambios": 12,
+  "entraron": 1,
+  "salieron": 209,
+  "con_marco": 15147,
+  "muestra": [
+   "GT33WPP",
+   "RI-439I",
+   "WT3W1823UT",
+   "HMM07PBN",
+   "CO99BINV-M",
+   "MI120SINV-M",
+   "CX527N_PLUS",
+   "ERS53F2P5CB",
+   "V3607VJ-TK185W",
+   "V3607VJ-TK286W",
+   "WT18PBTX",
+   "UN50M60HAGXPE"
+  ]
+ },
+ {
   "cuando": "2026-12-30T17:50:33.022Z",
   "ti_modificado": "2026-12-30T16:52:47.000Z",
   "ti_via": "nube",
@@ -1858,13 +1882,6 @@
  },
  {
   "cuando": "2026-12-28T14:50:28.760Z",
-  "ti_modificado": "2026-12-28T13:59:52.000Z",
-  "ti_via": "directo",
-  "productos": 16167,
-  "cambios": 0
- },
- {
-  "cuando": "2026-12-28T14:35:28.395Z",
   "ti_modificado": "2026-12-28T13:59:52.000Z",
   "ti_via": "directo",
   "productos": 16167,
