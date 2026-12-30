@@ -1,5 +1,19 @@
 [
  {
+  "cuando": "2026-12-30T03:48:19.279Z",
+  "ti_modificado": "2026-12-30T03:44:13.000Z",
+  "ti_via": "directo",
+  "productos": 15762,
+  "cambios": 2,
+  "entraron": 1,
+  "salieron": 1,
+  "con_marco": 15760,
+  "muestra": [
+   "15830 NE BORD",
+   "RE250NFI-HA"
+  ]
+ },
+ {
   "cuando": "2026-12-30T03:35:27.286Z",
   "ti_modificado": "2026-12-30T03:11:00.000Z",
   "ti_via": "directo",
@@ -1870,13 +1884,6 @@
  },
  {
   "cuando": "2026-12-28T00:20:28.091Z",
-  "ti_modificado": "2026-12-27T23:16:53.000Z",
-  "ti_via": "directo",
-  "productos": 15952,
-  "cambios": 0
- },
- {
-  "cuando": "2026-12-28T00:05:31.449Z",
   "ti_modificado": "2026-12-27T23:16:53.000Z",
   "ti_via": "directo",
   "productos": 15952,
