@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-30T18:20:34.117Z",
+  "ti_modificado": "2026-12-30T17:52:54.000Z",
+  "ti_via": "directo",
+  "productos": 15149,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-30T18:05:28.369Z",
   "ti_modificado": "2026-12-30T17:52:54.000Z",
   "ti_via": "directo",
@@ -1879,12 +1886,5 @@
    "CX527N_PLUS",
    "WT13OBVTB"
   ]
- },
- {
-  "cuando": "2026-12-28T14:50:28.760Z",
-  "ti_modificado": "2026-12-28T13:59:52.000Z",
-  "ti_via": "directo",
-  "productos": 16167,
-  "cambios": 0
  }
 ]
