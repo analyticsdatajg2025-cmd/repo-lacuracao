@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-30T07:05:32.125Z",
+  "ti_modificado": "2026-12-30T03:44:13.000Z",
+  "ti_via": "directo",
+  "productos": 15762,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-30T06:50:52.461Z",
   "ti_modificado": "2026-12-30T03:44:13.000Z",
   "ti_via": "directo",
@@ -1862,18 +1869,5 @@
   "ti_via": "directo",
   "productos": 15950,
   "cambios": 0
- },
- {
-  "cuando": "2026-12-28T03:05:28.780Z",
-  "ti_modificado": "2026-12-28T02:57:29.000Z",
-  "ti_via": "directo",
-  "productos": 15950,
-  "cambios": 1,
-  "entraron": 0,
-  "salieron": 1,
-  "con_marco": 15950,
-  "muestra": [
-   "WD22BV2S6R"
-  ]
  }
 ]
