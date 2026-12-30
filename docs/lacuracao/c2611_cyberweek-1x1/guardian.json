@@ -1,5 +1,22 @@
 [
  {
+  "cuando": "2026-12-30T02:05:29.832Z",
+  "ti_modificado": "2026-12-30T01:56:04.000Z",
+  "ti_via": "directo",
+  "productos": 15764,
+  "cambios": 5,
+  "entraron": 7,
+  "salieron": 8,
+  "con_marco": 15757,
+  "muestra": [
+   "EX309-M",
+   "C11CL41301",
+   "VT38SPYC",
+   "CO360BG-M",
+   "ERS53F2P5CB"
+  ]
+ },
+ {
   "cuando": "2026-12-30T01:51:54.792Z",
   "ti_modificado": "2026-12-30T00:33:45.000Z",
   "ti_via": "nube",
@@ -1856,13 +1873,6 @@
  },
  {
   "cuando": "2026-12-27T22:35:26.964Z",
-  "ti_modificado": "2026-12-27T22:00:57.000Z",
-  "ti_via": "directo",
-  "productos": 15954,
-  "cambios": 0
- },
- {
-  "cuando": "2026-12-27T22:20:28.772Z",
   "ti_modificado": "2026-12-27T22:00:57.000Z",
   "ti_via": "directo",
   "productos": 15954,
