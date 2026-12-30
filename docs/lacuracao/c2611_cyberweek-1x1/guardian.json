@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-30T18:50:43.312Z",
+  "ti_modificado": "2026-12-30T17:52:54.000Z",
+  "ti_via": "directo",
+  "productos": 15149,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-30T18:41:57.153Z",
   "ti_modificado": "2026-12-30T17:52:54.000Z",
   "ti_via": "directo",
@@ -1830,12 +1837,5 @@
    "GS44SPY",
    "BEE-S-KB54D"
   ]
- },
- {
-  "cuando": "2026-12-28T17:05:29.587Z",
-  "ti_modificado": "2026-12-28T15:58:00.000Z",
-  "ti_via": "directo",
-  "productos": 15766,
-  "cambios": 0
  }
 ]
