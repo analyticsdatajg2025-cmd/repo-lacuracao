@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-30T02:51:04.553Z",
+  "ti_modificado": "2026-12-30T01:56:04.000Z",
+  "ti_via": "nube",
+  "productos": 15764,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-30T02:35:45.862Z",
   "ti_modificado": "2026-12-30T01:56:04.000Z",
   "ti_via": "directo",
@@ -1870,12 +1877,5 @@
   "muestra": [
    "SM-A576BDBNLTP"
   ]
- },
- {
-  "cuando": "2026-12-27T23:05:30.963Z",
-  "ti_modificado": "2026-12-27T22:00:57.000Z",
-  "ti_via": "directo",
-  "productos": 15954,
-  "cambios": 0
  }
 ]
