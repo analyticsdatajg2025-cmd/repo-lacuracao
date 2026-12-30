@@ -1,5 +1,22 @@
 [
  {
+  "cuando": "2026-12-30T03:20:28.550Z",
+  "ti_modificado": "2026-12-30T03:11:00.000Z",
+  "ti_via": "directo",
+  "productos": 15762,
+  "cambios": 5,
+  "entraron": 0,
+  "salieron": 2,
+  "con_marco": 15761,
+  "muestra": [
+   "EX309-M",
+   "V2000 BORD",
+   "RX 280 PLUS",
+   "UN55U8000FGXPE",
+   "RI-795DI"
+  ]
+ },
+ {
   "cuando": "2026-12-30T03:06:07.144Z",
   "ti_modificado": "2026-12-30T01:56:04.000Z",
   "ti_via": "nube",
@@ -1860,13 +1877,6 @@
  },
  {
   "cuando": "2026-12-27T23:50:31.706Z",
-  "ti_modificado": "2026-12-27T23:16:53.000Z",
-  "ti_via": "directo",
-  "productos": 15952,
-  "cambios": 0
- },
- {
-  "cuando": "2026-12-27T23:35:33.545Z",
   "ti_modificado": "2026-12-27T23:16:53.000Z",
   "ti_via": "directo",
   "productos": 15952,
