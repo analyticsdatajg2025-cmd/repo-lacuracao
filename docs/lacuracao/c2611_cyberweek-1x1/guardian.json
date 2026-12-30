@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-30T04:20:32.311Z",
+  "ti_modificado": "2026-12-30T03:44:13.000Z",
+  "ti_via": "directo",
+  "productos": 15762,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-30T04:05:36.501Z",
   "ti_modificado": "2026-12-30T03:44:13.000Z",
   "ti_via": "directo",
@@ -1881,12 +1888,5 @@
    "EX309-M",
    "GS66SDP"
   ]
- },
- {
-  "cuando": "2026-12-28T00:35:33.810Z",
-  "ti_modificado": "2026-12-27T23:16:53.000Z",
-  "ti_via": "directo",
-  "productos": 15952,
-  "cambios": 0
  }
 ]

@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-30T04:20:35.618Z",
+  "ti_modificado": "2026-12-30T00:15:59.000Z",
+  "ti_via": "directo",
+  "productos": 15772,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-30T04:05:38.462Z",
   "ti_modificado": "2026-12-30T00:15:59.000Z",
   "ti_via": "directo",
@@ -1508,12 +1515,5 @@
    "sm-a576bdbnltp",
    "un55u8000hgxpe"
   ]
- },
- {
-  "cuando": "2026-12-28T00:20:30.090Z",
-  "ti_modificado": "2026-12-27T07:17:16.000Z",
-  "ti_via": "directo",
-  "productos": 15954,
-  "cambios": 0
  }
 ]
