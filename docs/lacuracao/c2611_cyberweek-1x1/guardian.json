@@ -1,5 +1,37 @@
 [
  {
+  "cuando": "2026-12-30T00:35:31.780Z",
+  "ti_modificado": "2026-12-30T00:33:45.000Z",
+  "ti_via": "directo",
+  "productos": 15765,
+  "cambios": 40,
+  "entraron": 0,
+  "salieron": 10,
+  "con_marco": 15765,
+  "muestra": [
+   "BB-MAYA",
+   "CISNE1322",
+   "FR154685",
+   "SOLEGASN10TFV2",
+   "BL4125VN",
+   "FPSTJE316W-051",
+   "CWC 2880",
+   "VE1275",
+   "P.COMBO-PR",
+   "HWM070MK",
+   "ZEBRA20-135-6OS",
+   "POOL BLASTE MAX",
+   "15665 NE BORD",
+   "15830 NE BORD",
+   "BOXSM-105-CJ4",
+   "TH-36 P",
+   "DOR-ROCBLK-1351",
+   "DORERP-KSI-BLK1",
+   "PAZ600021",
+   "V2000 BORD"
+  ]
+ },
+ {
   "cuando": "2026-12-30T00:20:41.127Z",
   "ti_modificado": "2026-12-29T22:48:47.000Z",
   "ti_via": "directo",
@@ -1831,13 +1863,6 @@
  },
  {
   "cuando": "2026-12-27T21:07:38.377Z",
-  "ti_modificado": "2026-12-27T20:49:24.000Z",
-  "ti_via": "directo",
-  "productos": 15958,
-  "cambios": 0
- },
- {
-  "cuando": "2026-12-27T21:05:29.620Z",
   "ti_modificado": "2026-12-27T20:49:24.000Z",
   "ti_via": "directo",
   "productos": 15958,
