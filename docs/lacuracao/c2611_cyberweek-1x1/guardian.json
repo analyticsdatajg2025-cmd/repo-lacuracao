@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-30T15:50:27.730Z",
+  "ti_modificado": "2026-12-30T14:29:28.000Z",
+  "ti_via": "directo",
+  "productos": 15771,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-30T15:35:30.736Z",
   "ti_modificado": "2026-12-30T14:29:28.000Z",
   "ti_via": "directo",
@@ -1858,37 +1865,5 @@
   "ti_via": "directo",
   "productos": 16169,
   "cambios": 0
- },
- {
-  "cuando": "2026-12-28T12:35:34.418Z",
-  "ti_modificado": "2026-12-28T12:34:00.000Z",
-  "ti_via": "directo",
-  "productos": 16169,
-  "cambios": 127,
-  "entraron": 222,
-  "salieron": 2,
-  "con_marco": 15820,
-  "muestra": [
-   "BLSTKAGRRD053",
-   "BLST3AR2G053",
-   "BLST4126R053",
-   "GCSTBV4119-053",
-   "GCSTBS380253",
-   "BLSTBH4655053",
-   "BLSTKAGBPB053",
-   "BLSTKAGRPB053",
-   "BLSTKAGWRD053",
-   "BLSTPEG-CPB-053",
-   "BLSTPEG-GPB-053",
-   "MH7032JAS",
-   "G24 STEEL GREY",
-   "G34 BLACK BEAUT",
-   "CKSTAF60WMDF",
-   "CKSTAF75WDSSDF",
-   "MYE73BE/A",
-   "SM-A165MZKALTP",
-   "SM-R530NZWALTA",
-   "SM-R630NZWALTA"
-  ]
  }
 ]
