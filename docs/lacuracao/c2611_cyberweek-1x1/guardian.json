@@ -1,5 +1,37 @@
 [
  {
+  "cuando": "2026-12-30T21:35:31.537Z",
+  "ti_modificado": "2026-12-30T21:28:29.000Z",
+  "ti_via": "directo",
+  "productos": 15132,
+  "cambios": 22,
+  "entraron": 2,
+  "salieron": 13,
+  "con_marco": 15127,
+  "muestra": [
+   "BL4125VN",
+   "FPSTJE316W-051",
+   "CO250B-M",
+   "BLSTKAGWRD053",
+   "BVSTKT4177W-053",
+   "GT33WPP",
+   "WA17CG6441BVPE",
+   "CKSTAF60WMDF",
+   "COMBO IMACO10",
+   "HWM100",
+   "CKSTRC10DFBLK",
+   "CKSTRCB10DFBLK",
+   "BL-600",
+   "CX-HV1.7IX",
+   "PE9160240A",
+   "HYLED6005QG",
+   "PE9359790A",
+   "CFI-2115A",
+   "EFEGC05592",
+   "HYLED5534FQG"
+  ]
+ },
+ {
   "cuando": "2026-12-30T21:20:29.490Z",
   "ti_modificado": "2026-12-30T19:42:57.000Z",
   "ti_via": "directo",
@@ -1785,34 +1817,5 @@
   "ti_via": "directo",
   "productos": 15775,
   "cambios": 0
- },
- {
-  "cuando": "2026-12-28T19:35:29.509Z",
-  "ti_modificado": "2026-12-28T19:30:53.000Z",
-  "ti_via": "directo",
-  "productos": 15775,
-  "cambios": 17,
-  "entraron": 4,
-  "salieron": 5,
-  "con_marco": 15766,
-  "muestra": [
-   "HWM070MK",
-   "GT31WPP",
-   "FT-89710",
-   "ERD090G2HWB",
-   "RI-439I",
-   "ZAF00190PE",
-   "ZAEJ0105PE",
-   "ZAFR0196PE",
-   "ERS65F2P5BB",
-   "RX511PLUS",
-   "CO142BINV-M",
-   "ZAG70837PE",
-   "UN55U8000HGXPE",
-   "83RR00R7LM",
-   "CH45PLUS",
-   "CHMHM316PHVLB0",
-   "N17PMX5GBLK+BUN"
-  ]
  }
 ]
