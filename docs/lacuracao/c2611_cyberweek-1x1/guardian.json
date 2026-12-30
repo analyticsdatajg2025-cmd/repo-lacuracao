@@ -1,5 +1,29 @@
 [
  {
+  "cuando": "2026-12-30T22:20:27.997Z",
+  "ti_modificado": "2026-12-30T22:14:12.000Z",
+  "ti_via": "directo",
+  "productos": 15057,
+  "cambios": 12,
+  "entraron": 0,
+  "salieron": 75,
+  "con_marco": 15054,
+  "muestra": [
+   "INV-00371",
+   "GTX1000915",
+   "HWM070MK",
+   "GTX1001032",
+   "DM-CKSTSM2885M",
+   "INV-BVSTDC03B",
+   "ERS432HBWD",
+   "WT3I2023UT",
+   "KPB-750",
+   "55M70HAGXPEOTB",
+   "NF-001-B BORD",
+   "NF-001-W BORD"
+  ]
+ },
+ {
   "cuando": "2026-12-30T22:05:50.535Z",
   "ti_modificado": "2026-12-30T21:28:29.000Z",
   "ti_via": "directo",
@@ -1806,13 +1830,6 @@
  },
  {
   "cuando": "2026-12-28T20:35:30.125Z",
-  "ti_modificado": "2026-12-28T19:30:53.000Z",
-  "ti_via": "directo",
-  "productos": 15775,
-  "cambios": 0
- },
- {
-  "cuando": "2026-12-28T20:20:32.141Z",
   "ti_modificado": "2026-12-28T19:30:53.000Z",
   "ti_via": "directo",
   "productos": 15775,
