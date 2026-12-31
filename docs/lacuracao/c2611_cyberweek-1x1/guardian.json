@@ -1,5 +1,19 @@
 [
  {
+  "cuando": "2026-12-31T03:50:30.782Z",
+  "ti_modificado": "2026-12-31T03:46:07.000Z",
+  "ti_via": "directo",
+  "productos": 14995,
+  "cambios": 2,
+  "entraron": 0,
+  "salieron": 1,
+  "con_marco": 14995,
+  "muestra": [
+   "RT38DG6730S9PE",
+   "GS44SPY"
+  ]
+ },
+ {
   "cuando": "2026-12-31T03:35:45.492Z",
   "ti_modificado": "2026-12-31T03:04:07.000Z",
   "ti_via": "directo",
@@ -1808,13 +1822,6 @@
  },
  {
   "cuando": "2026-12-29T02:35:23.105Z",
-  "ti_modificado": "2026-12-29T01:36:54.000Z",
-  "ti_via": "directo",
-  "productos": 15782,
-  "cambios": 0
- },
- {
-  "cuando": "2026-12-29T02:20:29.216Z",
   "ti_modificado": "2026-12-29T01:36:54.000Z",
   "ti_via": "directo",
   "productos": 15782,
