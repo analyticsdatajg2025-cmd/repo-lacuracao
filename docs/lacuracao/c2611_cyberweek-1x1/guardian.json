@@ -1,5 +1,18 @@
 [
  {
+  "cuando": "2026-12-31T22:20:24.233Z",
+  "ti_modificado": "2026-12-31T22:08:24.000Z",
+  "ti_via": "directo",
+  "productos": 15006,
+  "cambios": 1,
+  "entraron": 0,
+  "salieron": 2,
+  "con_marco": 15006,
+  "muestra": [
+   "DUL93CA50V"
+  ]
+ },
+ {
   "cuando": "2026-12-31T21:50:28.994Z",
   "ti_modificado": "2026-12-31T20:54:39.000Z",
   "ti_via": "directo",
@@ -1783,12 +1796,5 @@
    "CKSTRC10DFSKE",
    "CKSTRCB10DFSKE"
   ]
- },
- {
-  "cuando": "2026-12-29T20:50:27.544Z",
-  "ti_modificado": "2026-12-29T19:56:32.000Z",
-  "ti_via": "directo",
-  "productos": 15787,
-  "cambios": 0
  }
 ]
