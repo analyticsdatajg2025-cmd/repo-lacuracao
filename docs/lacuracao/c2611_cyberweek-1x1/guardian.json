@@ -1,5 +1,19 @@
 [
  {
+  "cuando": "2026-12-31T03:06:09.344Z",
+  "ti_modificado": "2026-12-31T03:04:07.000Z",
+  "ti_via": "nube",
+  "productos": 14996,
+  "cambios": 2,
+  "entraron": 0,
+  "salieron": 5,
+  "con_marco": 14996,
+  "muestra": [
+   "ERD090G2HWB",
+   "MSD480LMRPS0"
+  ]
+ },
+ {
   "cuando": "2026-12-31T02:50:30.885Z",
   "ti_modificado": "2026-12-31T01:52:59.000Z",
   "ti_via": "directo",
@@ -1811,12 +1825,5 @@
   "muestra": [
    "HYLED5025QG"
   ]
- },
- {
-  "cuando": "2026-12-29T01:35:29.411Z",
-  "ti_modificado": "2026-12-29T00:13:43.000Z",
-  "ti_via": "directo",
-  "productos": 15788,
-  "cambios": 0
  }
 ]
