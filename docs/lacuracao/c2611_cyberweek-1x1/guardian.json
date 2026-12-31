@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-31T00:50:32.334Z",
+  "ti_modificado": "2026-12-30T22:52:54.000Z",
+  "ti_via": "directo",
+  "productos": 15007,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-31T00:35:47.145Z",
   "ti_modificado": "2026-12-30T22:52:54.000Z",
   "ti_via": "directo",
@@ -1797,37 +1804,5 @@
   "ti_via": "directo",
   "productos": 15792,
   "cambios": 0
- },
- {
-  "cuando": "2026-12-28T23:20:27.729Z",
-  "ti_modificado": "2026-12-28T23:15:15.000Z",
-  "ti_via": "directo",
-  "productos": 15792,
-  "cambios": 774,
-  "entraron": 4,
-  "salieron": 7,
-  "con_marco": 15021,
-  "muestra": [
-   "CBXT-198STRM-OS",
-   "DOR-ROP105-EUR1",
-   "DOR-ROP105-EUR2",
-   "DOR-ROP105-EUR3",
-   "CBXT-ROP105-CJ1",
-   "CBXT-ROP105-CJ2",
-   "DOR-ROP-KSI-CJ1",
-   "DOR-ROP-KSI-CJ2",
-   "DOR-ROP-QSI-CJ1",
-   "DOR-ROP-QSI-CJ2",
-   "CBXT-ROPKSI-CJ1",
-   "CBXT-ROPKSI-CJ2",
-   "CBXT-ROPQSI-CJ1",
-   "CBXT-ROPQSI-CJ2",
-   "DOR-ROP135-EUR1",
-   "DOR-ROP135-EUR2",
-   "DOR-ROP135-EUR3",
-   "CBXT-ROP135-CJ1",
-   "CBXT-ROP135-CJ2",
-   "DOR-ROPKSI-EUR1"
-  ]
  }
 ]

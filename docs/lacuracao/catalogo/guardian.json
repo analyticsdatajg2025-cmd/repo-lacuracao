@@ -1,5 +1,37 @@
 [
  {
+  "cuando": "2026-12-31T00:50:34.406Z",
+  "ti_modificado": "2026-12-31T00:45:06.000Z",
+  "ti_via": "directo",
+  "productos": 15005,
+  "cambios": 67,
+  "entraron": 19,
+  "salieron": 780,
+  "con_marco": 14980,
+  "muestra": [
+   "bl4125vn",
+   "cei-602ne",
+   "cei-902crp",
+   "inv-00371",
+   "fpstje316w-051",
+   "gtx1000915",
+   "hwm070mk",
+   "mhc-v73d",
+   "hog_111",
+   "re166fs-h",
+   "15752 pgne bord",
+   "co250b-m",
+   "blstkagwrd053",
+   "bvstkt4177w-053",
+   "dm-ckstsm2885m",
+   "inv-bvstdc03b",
+   "lp80blanco",
+   "cataluna",
+   "ax754pluspropl",
+   "camp-agh11"
+  ]
+ },
+ {
   "cuando": "2026-12-31T00:35:49.693Z",
   "ti_modificado": "2026-12-30T07:44:28.000Z",
   "ti_via": "directo",
@@ -1487,13 +1519,6 @@
  },
  {
   "cuando": "2026-12-28T23:50:45.628Z",
-  "ti_modificado": "2026-12-28T07:17:03.000Z",
-  "ti_via": "directo",
-  "productos": 16167,
-  "cambios": 0
- },
- {
-  "cuando": "2026-12-28T23:35:34.431Z",
   "ti_modificado": "2026-12-28T07:17:03.000Z",
   "ti_via": "directo",
   "productos": 16167,
