@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-31T20:35:24.012Z",
+  "ti_modificado": "2026-12-31T20:03:39.000Z",
+  "ti_via": "directo",
+  "productos": 14999,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-31T20:20:29.097Z",
   "ti_modificado": "2026-12-31T20:03:39.000Z",
   "ti_via": "directo",
@@ -1803,12 +1810,5 @@
    "NF-001-B BORD",
    "GS44SPY"
   ]
- },
- {
-  "cuando": "2026-12-29T19:05:31.259Z",
-  "ti_modificado": "2026-12-29T17:47:12.000Z",
-  "ti_via": "directo",
-  "productos": 15791,
-  "cambios": 0
  }
 ]
