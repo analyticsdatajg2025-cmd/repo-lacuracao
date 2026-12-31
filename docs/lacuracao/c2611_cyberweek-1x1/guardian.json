@@ -1,5 +1,19 @@
 [
  {
+  "cuando": "2026-12-31T19:05:25.194Z",
+  "ti_modificado": "2026-12-31T18:58:47.000Z",
+  "ti_via": "directo",
+  "productos": 15000,
+  "cambios": 2,
+  "entraron": 0,
+  "salieron": 2,
+  "con_marco": 15000,
+  "muestra": [
+   "S1663 NE BORD",
+   "50S55A"
+  ]
+ },
+ {
   "cuando": "2026-12-31T18:50:33.790Z",
   "ti_modificado": "2026-12-31T18:16:51.000Z",
   "ti_via": "directo",
@@ -1790,34 +1804,5 @@
   "ti_via": "directo",
   "productos": 15791,
   "cambios": 0
- },
- {
-  "cuando": "2026-12-29T17:50:53.044Z",
-  "ti_modificado": "2026-12-29T17:47:12.000Z",
-  "ti_via": "directo",
-  "productos": 15791,
-  "cambios": 17,
-  "entraron": 7,
-  "salieron": 3,
-  "con_marco": 15780,
-  "muestra": [
-   "15830 NE BORD",
-   "COMBO BLANCO 4",
-   "PE9240310A",
-   "BOLIQ1.5/800-J",
-   "ERS432HBWD",
-   "PE9480530A",
-   "MSD480LPRPS0",
-   "NA-F13JB1BRH",
-   "CX527N_PLUS",
-   "CN0900006GY8",
-   "15-FB3049LA",
-   "55QNED70BSA",
-   "CFI-2115A",
-   "JBLPB330BLKAM",
-   "HYLED5534FQG",
-   "SMX100022526",
-   "CI-320IGR"
-  ]
  }
 ]
