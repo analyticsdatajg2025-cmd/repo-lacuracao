@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-31T21:27:19.072Z",
+  "ti_modificado": "2026-12-31T20:54:39.000Z",
+  "ti_via": "directo",
+  "productos": 15008,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-31T21:20:25.672Z",
   "ti_modificado": "2026-12-31T20:54:39.000Z",
   "ti_via": "directo",
@@ -1783,19 +1790,5 @@
   "ti_via": "directo",
   "productos": 15787,
   "cambios": 0
- },
- {
-  "cuando": "2026-12-29T20:05:29.676Z",
-  "ti_modificado": "2026-12-29T19:56:32.000Z",
-  "ti_via": "directo",
-  "productos": 15787,
-  "cambios": 2,
-  "entraron": 0,
-  "salieron": 4,
-  "con_marco": 15787,
-  "muestra": [
-   "TH-36 P",
-   "RI-439I"
-  ]
  }
 ]
