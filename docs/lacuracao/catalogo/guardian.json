@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-31T08:35:31.189Z",
+  "ti_modificado": "2026-12-31T07:28:25.000Z",
+  "ti_via": "directo",
+  "productos": 14998,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-31T08:20:49.967Z",
   "ti_modificado": "2026-12-31T07:28:25.000Z",
   "ti_via": "directo",
@@ -1491,37 +1498,5 @@
   "ti_via": "directo",
   "productos": 15788,
   "cambios": 0
- },
- {
-  "cuando": "2026-12-29T07:20:31.525Z",
-  "ti_modificado": "2026-12-29T07:16:13.000Z",
-  "ti_via": "directo",
-  "productos": 15788,
-  "cambios": 46,
-  "entraron": 10,
-  "salieron": 11,
-  "con_marco": 15751,
-  "muestra": [
-   "th-805vi",
-   "th-37pf",
-   "pl-th7170n",
-   "15830 ne bord",
-   "4896 pg ne bord",
-   "co250b-m",
-   "et-th2540i",
-   "ext-th2670i",
-   "eol-th36pf",
-   "ls51bpp",
-   "gt31wpp",
-   "th-48n",
-   "th-300pb",
-   "th-75n01",
-   "rt38dg6730b1pe",
-   "wt19bvtb",
-   "ers432hbwd",
-   "ch10plus",
-   "th-35pf",
-   "th-790d"
-  ]
  }
 ]
