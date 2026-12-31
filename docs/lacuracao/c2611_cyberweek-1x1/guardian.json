@@ -1,5 +1,20 @@
 [
  {
+  "cuando": "2026-12-31T02:05:35.714Z",
+  "ti_modificado": "2026-12-31T01:52:59.000Z",
+  "ti_via": "directo",
+  "productos": 15001,
+  "cambios": 3,
+  "entraron": 3,
+  "salieron": 6,
+  "con_marco": 14998,
+  "muestra": [
+   "MH7032JAS",
+   "55U65",
+   "MT09CDBWCC32EC1"
+  ]
+ },
+ {
   "cuando": "2026-12-31T01:50:52.802Z",
   "ti_modificado": "2026-12-31T01:10:34.000Z",
   "ti_via": "directo",
@@ -1801,13 +1816,6 @@
   "cuando": "2026-12-29T00:51:08.211Z",
   "ti_modificado": "2026-12-29T00:13:43.000Z",
   "ti_via": "nube",
-  "productos": 15788,
-  "cambios": 0
- },
- {
-  "cuando": "2026-12-29T00:35:26.867Z",
-  "ti_modificado": "2026-12-29T00:13:43.000Z",
-  "ti_via": "directo",
   "productos": 15788,
   "cambios": 0
  }
