@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-31T01:35:36.532Z",
+  "ti_modificado": "2026-12-31T01:10:34.000Z",
+  "ti_via": "directo",
+  "productos": 15004,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-31T01:20:29.441Z",
   "ti_modificado": "2026-12-31T01:10:34.000Z",
   "ti_via": "directo",
@@ -1809,12 +1816,5 @@
   "muestra": [
    "ERB25A2P5AB"
   ]
- },
- {
-  "cuando": "2026-12-29T00:05:29.572Z",
-  "ti_modificado": "2026-12-28T23:15:15.000Z",
-  "ti_via": "directo",
-  "productos": 15792,
-  "cambios": 0
  }
 ]
