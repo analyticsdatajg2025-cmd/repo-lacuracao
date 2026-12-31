@@ -1,5 +1,20 @@
 [
  {
+  "cuando": "2026-12-31T15:05:24.227Z",
+  "ti_modificado": "2026-12-31T14:53:50.000Z",
+  "ti_via": "directo",
+  "productos": 15004,
+  "cambios": 3,
+  "entraron": 2,
+  "salieron": 2,
+  "con_marco": 15002,
+  "muestra": [
+   "CO360B-M",
+   "ERS432HBWD",
+   "CDCULINARIA9"
+  ]
+ },
+ {
   "cuando": "2026-12-31T14:50:23.323Z",
   "ti_modificado": "2026-12-31T13:47:34.000Z",
   "ti_via": "directo",
@@ -1820,13 +1835,6 @@
   "cuando": "2026-12-29T13:51:04.060Z",
   "ti_modificado": "2026-12-29T12:06:25.000Z",
   "ti_via": "nube",
-  "productos": 15793,
-  "cambios": 0
- },
- {
-  "cuando": "2026-12-29T13:35:31.858Z",
-  "ti_modificado": "2026-12-29T12:06:25.000Z",
-  "ti_via": "directo",
   "productos": 15793,
   "cambios": 0
  }
