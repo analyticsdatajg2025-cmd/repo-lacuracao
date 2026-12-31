@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-31T01:50:52.802Z",
+  "ti_modificado": "2026-12-31T01:10:34.000Z",
+  "ti_via": "directo",
+  "productos": 15004,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-31T01:35:36.532Z",
   "ti_modificado": "2026-12-31T01:10:34.000Z",
   "ti_via": "directo",
@@ -1803,18 +1810,5 @@
   "ti_via": "directo",
   "productos": 15788,
   "cambios": 0
- },
- {
-  "cuando": "2026-12-29T00:20:28.143Z",
-  "ti_modificado": "2026-12-29T00:13:43.000Z",
-  "ti_via": "directo",
-  "productos": 15788,
-  "cambios": 1,
-  "entraron": 2,
-  "salieron": 6,
-  "con_marco": 15786,
-  "muestra": [
-   "ERB25A2P5AB"
-  ]
  }
 ]
