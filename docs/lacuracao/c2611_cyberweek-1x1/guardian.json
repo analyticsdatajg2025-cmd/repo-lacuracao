@@ -1,5 +1,18 @@
 [
  {
+  "cuando": "2026-12-31T20:05:25.680Z",
+  "ti_modificado": "2026-12-31T20:03:39.000Z",
+  "ti_via": "directo",
+  "productos": 14999,
+  "cambios": 1,
+  "entraron": 0,
+  "salieron": 1,
+  "con_marco": 14999,
+  "muestra": [
+   "CH50PLUS"
+  ]
+ },
+ {
   "cuando": "2026-12-31T19:50:26.246Z",
   "ti_modificado": "2026-12-31T18:58:47.000Z",
   "ti_via": "directo",
@@ -1793,13 +1806,6 @@
  },
  {
   "cuando": "2026-12-29T18:50:31.092Z",
-  "ti_modificado": "2026-12-29T17:47:12.000Z",
-  "ti_via": "directo",
-  "productos": 15791,
-  "cambios": 0
- },
- {
-  "cuando": "2026-12-29T18:35:32.296Z",
   "ti_modificado": "2026-12-29T17:47:12.000Z",
   "ti_via": "directo",
   "productos": 15791,
