@@ -1,5 +1,26 @@
 [
  {
+  "cuando": "2026-12-31T17:20:31.441Z",
+  "ti_modificado": "2026-12-31T17:11:25.000Z",
+  "ti_via": "directo",
+  "productos": 15010,
+  "cambios": 9,
+  "entraron": 4,
+  "salieron": 4,
+  "con_marco": 15002,
+  "muestra": [
+   "DOR-ROP135-EUR3",
+   "BORC1.8NE-J",
+   "S1663 NE BORD",
+   "LMA1220WDGBB0",
+   "WT20PBTX",
+   "JBLPB330BLKAM",
+   "LMA5120WDGBB0",
+   "LMA7120WDGBB0",
+   "LMA9120WDGBB0"
+  ]
+ },
+ {
   "cuando": "2026-12-31T17:05:30.163Z",
   "ti_modificado": "2026-12-31T15:44:37.000Z",
   "ti_via": "directo",
@@ -1820,13 +1841,6 @@
  },
  {
   "cuando": "2026-12-29T16:05:29.381Z",
-  "ti_modificado": "2026-12-29T15:27:25.000Z",
-  "ti_via": "directo",
-  "productos": 15785,
-  "cambios": 0
- },
- {
-  "cuando": "2026-12-29T15:50:29.915Z",
   "ti_modificado": "2026-12-29T15:27:25.000Z",
   "ti_via": "directo",
   "productos": 15785,
