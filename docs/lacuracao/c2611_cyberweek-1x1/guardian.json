@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-31T17:35:27.868Z",
+  "ti_modificado": "2026-12-31T17:11:25.000Z",
+  "ti_via": "directo",
+  "productos": 15010,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-31T17:20:31.441Z",
   "ti_modificado": "2026-12-31T17:11:25.000Z",
   "ti_via": "directo",
@@ -1838,12 +1845,5 @@
    "XIAO61138",
    "XIAO66892"
   ]
- },
- {
-  "cuando": "2026-12-29T16:05:29.381Z",
-  "ti_modificado": "2026-12-29T15:27:25.000Z",
-  "ti_via": "directo",
-  "productos": 15785,
-  "cambios": 0
  }
 ]
