@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-31T22:35:27.892Z",
+  "ti_modificado": "2026-12-31T22:08:24.000Z",
+  "ti_via": "directo",
+  "productos": 15006,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-31T22:20:24.233Z",
   "ti_modificado": "2026-12-31T22:08:24.000Z",
   "ti_via": "directo",
@@ -1764,37 +1771,5 @@
   "ti_via": "nube",
   "productos": 15786,
   "cambios": 0
- },
- {
-  "cuando": "2026-12-29T21:05:31.057Z",
-  "ti_modificado": "2026-12-29T21:02:15.000Z",
-  "ti_via": "directo",
-  "productos": 15786,
-  "cambios": 44,
-  "entraron": 5,
-  "salieron": 6,
-  "con_marco": 15781,
-  "muestra": [
-   "WF2630",
-   "15665 NE BORD",
-   "FS1645P",
-   "COMBO BLANCO 4",
-   "LS51BPP",
-   "GT33WPP",
-   "250+4119",
-   "OS-PSCFX7001W",
-   "3120TURE15COV2",
-   "GS51MPD",
-   "PE9240310A",
-   "BOLIQ1.5/450-J",
-   "BOLIQ1.5/800-J",
-   "CH10PLUS",
-   "SM-A566EZKFLTP",
-   "ZTEV70G",
-   "UN55U8000FGXPE",
-   "32S55",
-   "CKSTRC10DFSKE",
-   "CKSTRCB10DFSKE"
-  ]
  }
 ]
