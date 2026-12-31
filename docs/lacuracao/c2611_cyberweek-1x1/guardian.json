@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-31T04:35:27.573Z",
+  "ti_modificado": "2026-12-31T03:46:07.000Z",
+  "ti_via": "directo",
+  "productos": 14995,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-31T04:20:32.623Z",
   "ti_modificado": "2026-12-31T03:46:07.000Z",
   "ti_via": "directo",
@@ -1819,12 +1826,5 @@
    "RT38DG6730B1PE",
    "5109CAEG"
   ]
- },
- {
-  "cuando": "2026-12-29T02:50:31.408Z",
-  "ti_modificado": "2026-12-29T01:36:54.000Z",
-  "ti_via": "directo",
-  "productos": 15782,
-  "cambios": 0
  }
 ]
