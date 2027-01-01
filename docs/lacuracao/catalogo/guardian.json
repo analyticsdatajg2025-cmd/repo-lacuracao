@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2027-01-01T09:05:26.612Z",
+  "ti_modificado": "2027-01-01T07:28:25.000Z",
+  "ti_via": "directo",
+  "productos": 15004,
+  "cambios": 0
+ },
+ {
   "cuando": "2027-01-01T08:50:33.407Z",
   "ti_modificado": "2027-01-01T07:28:25.000Z",
   "ti_via": "directo",
@@ -1516,12 +1523,5 @@
    "sbs511nfi-m",
    "ex416-m"
   ]
- },
- {
-  "cuando": "2026-12-30T07:35:33.243Z",
-  "ti_modificado": "2026-12-30T00:15:59.000Z",
-  "ti_via": "directo",
-  "productos": 15772,
-  "cambios": 0
  }
 ]
