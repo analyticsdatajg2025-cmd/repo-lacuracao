@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2027-01-01T05:05:24.970Z",
+  "ti_modificado": "2027-01-01T03:53:45.000Z",
+  "ti_via": "directo",
+  "productos": 15002,
+  "cambios": 0
+ },
+ {
   "cuando": "2027-01-01T04:50:23.686Z",
   "ti_modificado": "2027-01-01T03:53:45.000Z",
   "ti_via": "directo",
@@ -1711,12 +1718,5 @@
    "15830 NE BORD",
    "RE250NFI-HA"
   ]
- },
- {
-  "cuando": "2026-12-30T03:35:27.286Z",
-  "ti_modificado": "2026-12-30T03:11:00.000Z",
-  "ti_via": "directo",
-  "productos": 15762,
-  "cambios": 0
  }
 ]
