@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2027-01-01T03:20:24.756Z",
+  "ti_modificado": "2027-01-01T02:43:14.000Z",
+  "ti_via": "directo",
+  "productos": 15002,
+  "cambios": 0
+ },
+ {
   "cuando": "2027-01-01T03:05:50.121Z",
   "ti_modificado": "2027-01-01T02:43:14.000Z",
   "ti_via": "directo",
@@ -1731,12 +1738,5 @@
    "CO360BG-M",
    "ERS53F2P5CB"
   ]
- },
- {
-  "cuando": "2026-12-30T01:51:54.792Z",
-  "ti_modificado": "2026-12-30T00:33:45.000Z",
-  "ti_via": "nube",
-  "productos": 15765,
-  "cambios": 0
  }
 ]
