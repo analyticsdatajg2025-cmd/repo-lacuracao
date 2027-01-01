@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2027-01-01T20:20:25.160Z",
+  "ti_modificado": "2027-01-01T19:42:47.000Z",
+  "ti_via": "directo",
+  "productos": 15003,
+  "cambios": 0
+ },
+ {
   "cuando": "2027-01-01T20:05:23.217Z",
   "ti_modificado": "2027-01-01T19:42:47.000Z",
   "ti_via": "directo",
@@ -1703,12 +1710,5 @@
    "QN65Q6FAAGJC",
    "GB30MPM"
   ]
- },
- {
-  "cuando": "2026-12-30T19:05:27.166Z",
-  "ti_modificado": "2026-12-30T17:52:54.000Z",
-  "ti_via": "directo",
-  "productos": 15149,
-  "cambios": 0
  }
 ]
