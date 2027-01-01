@@ -1,5 +1,20 @@
 [
  {
+  "cuando": "2027-01-01T02:50:22.968Z",
+  "ti_modificado": "2027-01-01T02:43:14.000Z",
+  "ti_via": "directo",
+  "productos": 15002,
+  "cambios": 3,
+  "entraron": 1,
+  "salieron": 1,
+  "con_marco": 15001,
+  "muestra": [
+   "BO120DM",
+   "S1663 NE BORD",
+   "SETX16VAJIBLAN"
+  ]
+ },
+ {
   "cuando": "2027-01-01T02:35:28.408Z",
   "ti_modificado": "2027-01-01T01:54:53.000Z",
   "ti_via": "directo",
@@ -1719,13 +1734,6 @@
  },
  {
   "cuando": "2026-12-30T01:35:28.906Z",
-  "ti_modificado": "2026-12-30T00:33:45.000Z",
-  "ti_via": "directo",
-  "productos": 15765,
-  "cambios": 0
- },
- {
-  "cuando": "2026-12-30T01:20:33.653Z",
   "ti_modificado": "2026-12-30T00:33:45.000Z",
   "ti_via": "directo",
   "productos": 15765,
