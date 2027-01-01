@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2027-01-01T09:20:26.180Z",
+  "ti_modificado": "2027-01-01T07:28:25.000Z",
+  "ti_via": "directo",
+  "productos": 15004,
+  "cambios": 0
+ },
+ {
   "cuando": "2027-01-01T09:05:26.612Z",
   "ti_modificado": "2027-01-01T07:28:25.000Z",
   "ti_via": "directo",
@@ -1491,37 +1498,5 @@
   "ti_via": "directo",
   "productos": 15766,
   "cambios": 0
- },
- {
-  "cuando": "2026-12-30T07:50:28.465Z",
-  "ti_modificado": "2026-12-30T07:44:28.000Z",
-  "ti_via": "directo",
-  "productos": 15766,
-  "cambios": 45,
-  "entraron": 14,
-  "salieron": 20,
-  "con_marco": 15728,
-  "muestra": [
-   "bb-maya",
-   "solegasn10tfv2",
-   "cwc 2880",
-   "pool blaste max",
-   "re166fs-h",
-   "15830 ne bord",
-   "co250b-m",
-   "co360b-m",
-   "mi50s-m",
-   "boxsm-105-cj4",
-   "ex309-m",
-   "dor-rocblk-1351",
-   "dorerp-ksi-blk1",
-   "paz600021",
-   "v2000 bord",
-   "re190nfi-ha",
-   "re250nfi-ha",
-   "sls990201",
-   "sbs511nfi-m",
-   "ex416-m"
-  ]
  }
 ]
