@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2027-01-01T18:50:24.340Z",
+  "ti_modificado": "2027-01-01T17:45:42.000Z",
+  "ti_via": "directo",
+  "productos": 15006,
+  "cambios": 0
+ },
+ {
   "cuando": "2027-01-01T18:35:30.563Z",
   "ti_modificado": "2027-01-01T17:45:42.000Z",
   "ti_via": "directo",
@@ -1710,12 +1717,5 @@
    "WT18PBTX",
    "UN50M60HAGXPE"
   ]
- },
- {
-  "cuando": "2026-12-30T17:50:33.022Z",
-  "ti_modificado": "2026-12-30T16:52:47.000Z",
-  "ti_via": "nube",
-  "productos": 15357,
-  "cambios": 0
  }
 ]
