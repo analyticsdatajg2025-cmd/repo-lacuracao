@@ -1,5 +1,19 @@
 [
  {
+  "cuando": "2027-01-01T00:20:23.754Z",
+  "ti_modificado": "2027-01-01T00:17:10.000Z",
+  "ti_via": "directo",
+  "productos": 15004,
+  "cambios": 2,
+  "entraron": 0,
+  "salieron": 3,
+  "con_marco": 15004,
+  "muestra": [
+   "EFH30S2P5AW",
+   "75NU830BPSA"
+  ]
+ },
+ {
   "cuando": "2027-01-01T00:05:24.588Z",
   "ti_modificado": "2026-12-31T22:51:51.000Z",
   "ti_via": "directo",
@@ -1728,33 +1742,5 @@
   "ti_via": "directo",
   "productos": 15775,
   "cambios": 0
- },
- {
-  "cuando": "2026-12-29T22:50:29.651Z",
-  "ti_modificado": "2026-12-29T22:48:47.000Z",
-  "ti_via": "directo",
-  "productos": 15775,
-  "cambios": 16,
-  "entraron": 2,
-  "salieron": 9,
-  "con_marco": 15766,
-  "muestra": [
-   "EWIW13F2USVG",
-   "CKSTSM3892053",
-   "BOLIQ1.5/450-J",
-   "RI-359I",
-   "UN55U8000FGXPE",
-   "PE9220780A",
-   "CKSTRC10DFSKE",
-   "TETRACOMBO4",
-   "SM-A075MZKALTP",
-   "CX-PL CER",
-   "WX16TL",
-   "SM-A576BDBNLTP",
-   "PE9120980A",
-   "MJXN4LZ/A",
-   "MJXQ4LZ/A",
-   "MJXP4LZ/A"
-  ]
  }
 ]
