@@ -1,5 +1,21 @@
 [
  {
+  "cuando": "2027-01-01T02:04:51.017Z",
+  "ti_modificado": "2027-01-01T01:54:53.000Z",
+  "ti_via": "directo",
+  "productos": 15002,
+  "cambios": 4,
+  "entraron": 0,
+  "salieron": 1,
+  "con_marco": 15002,
+  "muestra": [
+   "GT31WPP",
+   "RE207FS-M",
+   "SETX16VAJIBLAN",
+   "BD-SETBOWLCE"
+  ]
+ },
+ {
   "cuando": "2027-01-01T01:50:34.372Z",
   "ti_modificado": "2027-01-01T00:58:27.000Z",
   "ti_via": "directo",
@@ -1739,12 +1755,5 @@
    "PAZ600021",
    "V2000 BORD"
   ]
- },
- {
-  "cuando": "2026-12-30T00:20:41.127Z",
-  "ti_modificado": "2026-12-29T22:48:47.000Z",
-  "ti_via": "directo",
-  "productos": 15775,
-  "cambios": 0
  }
 ]
