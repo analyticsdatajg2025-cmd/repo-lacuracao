@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2027-01-01T23:50:46.111Z",
+  "ti_modificado": "2027-01-01T22:53:47.000Z",
+  "ti_via": "directo",
+  "productos": 15000,
+  "cambios": 0
+ },
+ {
   "cuando": "2027-01-01T23:35:24.131Z",
   "ti_modificado": "2027-01-01T22:53:47.000Z",
   "ti_via": "directo",
@@ -1646,12 +1653,5 @@
    "RI-469DI",
    "GC30BGW"
   ]
- },
- {
-  "cuando": "2026-12-30T22:50:30.348Z",
-  "ti_modificado": "2026-12-30T22:14:12.000Z",
-  "ti_via": "directo",
-  "productos": 15057,
-  "cambios": 0
  }
 ]
