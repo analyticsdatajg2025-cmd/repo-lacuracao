@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2027-01-01T23:20:24.682Z",
+  "ti_modificado": "2027-01-01T22:53:47.000Z",
+  "ti_via": "directo",
+  "productos": 15000,
+  "cambios": 0
+ },
+ {
   "cuando": "2027-01-01T23:05:24.436Z",
   "ti_modificado": "2027-01-01T22:53:47.000Z",
   "ti_via": "directo",
@@ -1646,29 +1653,5 @@
   "ti_via": "directo",
   "productos": 15057,
   "cambios": 0
- },
- {
-  "cuando": "2026-12-30T22:20:27.997Z",
-  "ti_modificado": "2026-12-30T22:14:12.000Z",
-  "ti_via": "directo",
-  "productos": 15057,
-  "cambios": 12,
-  "entraron": 0,
-  "salieron": 75,
-  "con_marco": 15054,
-  "muestra": [
-   "INV-00371",
-   "GTX1000915",
-   "HWM070MK",
-   "GTX1001032",
-   "DM-CKSTSM2885M",
-   "INV-BVSTDC03B",
-   "ERS432HBWD",
-   "WT3I2023UT",
-   "KPB-750",
-   "55M70HAGXPEOTB",
-   "NF-001-B BORD",
-   "NF-001-W BORD"
-  ]
  }
 ]
