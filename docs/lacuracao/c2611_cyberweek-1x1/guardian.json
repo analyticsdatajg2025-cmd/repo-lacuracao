@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2027-01-01T03:35:23.984Z",
+  "ti_modificado": "2027-01-01T02:43:14.000Z",
+  "ti_via": "directo",
+  "productos": 15002,
+  "cambios": 0
+ },
+ {
   "cuando": "2027-01-01T03:20:24.756Z",
   "ti_modificado": "2027-01-01T02:43:14.000Z",
   "ti_via": "directo",
@@ -1721,22 +1728,5 @@
   "ti_via": "directo",
   "productos": 15764,
   "cambios": 0
- },
- {
-  "cuando": "2026-12-30T02:05:29.832Z",
-  "ti_modificado": "2026-12-30T01:56:04.000Z",
-  "ti_via": "directo",
-  "productos": 15764,
-  "cambios": 5,
-  "entraron": 7,
-  "salieron": 8,
-  "con_marco": 15757,
-  "muestra": [
-   "EX309-M",
-   "C11CL41301",
-   "VT38SPYC",
-   "CO360BG-M",
-   "ERS53F2P5CB"
-  ]
  }
 ]
