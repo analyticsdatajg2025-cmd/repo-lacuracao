@@ -1,5 +1,18 @@
 [
  {
+  "cuando": "2027-01-01T16:20:46.728Z",
+  "ti_modificado": "2027-01-01T16:06:59.000Z",
+  "ti_via": "directo",
+  "productos": 15007,
+  "cambios": 1,
+  "entraron": 1,
+  "salieron": 0,
+  "con_marco": 15006,
+  "muestra": [
+   "VT38SPYC"
+  ]
+ },
+ {
   "cuando": "2027-01-01T16:05:25.666Z",
   "ti_modificado": "2027-01-01T14:53:15.000Z",
   "ti_via": "nube",
@@ -1704,13 +1717,6 @@
  },
  {
   "cuando": "2026-12-30T15:05:35.607Z",
-  "ti_modificado": "2026-12-30T14:29:28.000Z",
-  "ti_via": "directo",
-  "productos": 15771,
-  "cambios": 0
- },
- {
-  "cuando": "2026-12-30T14:50:30.802Z",
   "ti_modificado": "2026-12-30T14:29:28.000Z",
   "ti_via": "directo",
   "productos": 15771,
