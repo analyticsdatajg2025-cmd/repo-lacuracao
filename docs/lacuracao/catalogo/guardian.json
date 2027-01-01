@@ -1,5 +1,37 @@
 [
  {
+  "cuando": "2027-01-01T23:35:26.685Z",
+  "ti_modificado": "2027-01-01T23:25:43.000Z",
+  "ti_via": "directo",
+  "productos": 15000,
+  "cambios": 933,
+  "entraron": 3,
+  "salieron": 7,
+  "con_marco": 14068,
+  "muestra": [
+   "cwm 3876",
+   "clb 7210",
+   "clr 6104",
+   "cwm 3873",
+   "twm 5791",
+   "ccb 4979",
+   "cdb 4986",
+   "clb 6084",
+   "vlw 3800",
+   "vcb 5650",
+   "vmb 5991",
+   "vwm 5992",
+   "zdb 5416",
+   "rh0080040004",
+   "rh0070010005",
+   "rh0070010002",
+   "rh0230050001",
+   "rh0170050002",
+   "rh0070010007",
+   "rh0070010008"
+  ]
+ },
+ {
   "cuando": "2027-01-01T23:20:26.721Z",
   "ti_modificado": "2027-01-01T07:28:25.000Z",
   "ti_via": "directo",
@@ -1487,13 +1519,6 @@
  },
  {
   "cuando": "2026-12-30T22:20:30.073Z",
-  "ti_modificado": "2026-12-30T07:44:28.000Z",
-  "ti_via": "directo",
-  "productos": 15766,
-  "cambios": 0
- },
- {
-  "cuando": "2026-12-30T22:05:54.146Z",
   "ti_modificado": "2026-12-30T07:44:28.000Z",
   "ti_via": "directo",
   "productos": 15766,
