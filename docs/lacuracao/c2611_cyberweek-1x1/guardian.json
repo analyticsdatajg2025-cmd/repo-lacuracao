@@ -1,5 +1,18 @@
 [
  {
+  "cuando": "2027-01-02T03:50:36.214Z",
+  "ti_modificado": "2027-01-02T03:42:38.000Z",
+  "ti_via": "directo",
+  "productos": 14997,
+  "cambios": 1,
+  "entraron": 3,
+  "salieron": 5,
+  "con_marco": 14994,
+  "muestra": [
+   "CH50PLUS"
+  ]
+ },
+ {
   "cuando": "2027-01-02T03:35:28.432Z",
   "ti_modificado": "2027-01-02T02:52:50.000Z",
   "ti_via": "directo",
@@ -1630,12 +1643,5 @@
    "ERD090G2HWB",
    "MSD480LMRPS0"
   ]
- },
- {
-  "cuando": "2026-12-31T02:50:30.885Z",
-  "ti_modificado": "2026-12-31T01:52:59.000Z",
-  "ti_via": "directo",
-  "productos": 15001,
-  "cambios": 0
  }
 ]
