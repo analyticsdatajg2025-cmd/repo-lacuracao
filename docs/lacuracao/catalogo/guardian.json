@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2027-01-02T09:05:30.483Z",
+  "ti_modificado": "2027-01-02T07:28:08.000Z",
+  "ti_via": "directo",
+  "productos": 14995,
+  "cambios": 0
+ },
+ {
   "cuando": "2027-01-02T08:50:27.139Z",
   "ti_modificado": "2027-01-02T07:28:08.000Z",
   "ti_via": "directo",
@@ -1497,12 +1504,5 @@
    "re2106100003",
    "rt38dg6730s9pe"
   ]
- },
- {
-  "cuando": "2026-12-31T07:20:34.451Z",
-  "ti_modificado": "2026-12-31T00:45:06.000Z",
-  "ti_via": "directo",
-  "productos": 15005,
-  "cambios": 0
  }
 ]
