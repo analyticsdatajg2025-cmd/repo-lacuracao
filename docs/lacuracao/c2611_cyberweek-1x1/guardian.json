@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2027-01-02T19:36:01.923Z",
+  "ti_modificado": "2027-01-02T18:47:47.000Z",
+  "ti_via": "nube",
+  "productos": 14996,
+  "cambios": 0
+ },
+ {
   "cuando": "2027-01-02T19:20:26.425Z",
   "ti_modificado": "2027-01-02T18:47:47.000Z",
   "ti_via": "directo",
@@ -1552,12 +1559,5 @@
    "S1663 NE BORD",
    "50S55A"
   ]
- },
- {
-  "cuando": "2026-12-31T18:50:33.790Z",
-  "ti_modificado": "2026-12-31T18:16:51.000Z",
-  "ti_via": "directo",
-  "productos": 15002,
-  "cambios": 0
  }
 ]
