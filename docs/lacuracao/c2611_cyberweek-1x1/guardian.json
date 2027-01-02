@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2027-01-02T19:05:24.501Z",
+  "ti_modificado": "2027-01-02T18:47:47.000Z",
+  "ti_via": "directo",
+  "productos": 14996,
+  "cambios": 0
+ },
+ {
   "cuando": "2027-01-02T18:50:25.216Z",
   "ti_modificado": "2027-01-02T18:47:47.000Z",
   "ti_via": "directo",
@@ -1552,36 +1559,5 @@
   "ti_via": "directo",
   "productos": 15002,
   "cambios": 0
- },
- {
-  "cuando": "2026-12-31T18:20:28.871Z",
-  "ti_modificado": "2026-12-31T18:16:51.000Z",
-  "ti_via": "directo",
-  "productos": 15002,
-  "cambios": 19,
-  "entraron": 4,
-  "salieron": 12,
-  "con_marco": 14998,
-  "muestra": [
-   "CEI-902CRP",
-   "BLST3AR2G053",
-   "CO36159",
-   "4896 PG NE BORD",
-   "BLSTKAGRPB053",
-   "GT33WPP",
-   "250+4119",
-   "WA80F17S8BPE",
-   "WF90F25ADSPE",
-   "55QNED70BSA",
-   "UN43M70HAGXPE",
-   "13VULCANO",
-   "GALICIA",
-   "JBLPB130WHT",
-   "58NU850BPSD",
-   "HYLED5534FQG",
-   "POWER7000",
-   "POWER9000",
-   "70NU850BPSD"
-  ]
  }
 ]
