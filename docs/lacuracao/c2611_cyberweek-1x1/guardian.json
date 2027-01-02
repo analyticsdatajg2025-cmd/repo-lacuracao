@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2027-01-02T16:35:25.512Z",
+  "ti_modificado": "2027-01-02T15:54:53.000Z",
+  "ti_via": "directo",
+  "productos": 14999,
+  "cambios": 0
+ },
+ {
   "cuando": "2027-01-02T16:20:26.631Z",
   "ti_modificado": "2027-01-02T15:54:53.000Z",
   "ti_via": "nube",
@@ -1589,12 +1596,5 @@
    "MT09CDBWCC32EC1",
    "70NU850BPSD"
   ]
- },
- {
-  "cuando": "2026-12-31T15:20:29.488Z",
-  "ti_modificado": "2026-12-31T14:53:50.000Z",
-  "ti_via": "directo",
-  "productos": 15004,
-  "cambios": 0
  }
 ]

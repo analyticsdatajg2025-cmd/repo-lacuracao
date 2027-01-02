@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2027-01-02T16:35:27.387Z",
+  "ti_modificado": "2027-01-02T07:28:08.000Z",
+  "ti_via": "directo",
+  "productos": 14995,
+  "cambios": 0
+ },
+ {
   "cuando": "2027-01-02T16:20:29.644Z",
   "ti_modificado": "2027-01-02T07:28:08.000Z",
   "ti_via": "nube",
@@ -1468,13 +1475,6 @@
  },
  {
   "cuando": "2026-12-31T15:13:45.504Z",
-  "ti_modificado": "2026-12-31T07:28:25.000Z",
-  "ti_via": "directo",
-  "productos": 14998,
-  "cambios": 0
- },
- {
-  "cuando": "2026-12-31T15:05:26.577Z",
   "ti_modificado": "2026-12-31T07:28:25.000Z",
   "ti_via": "directo",
   "productos": 14998,
