@@ -1,5 +1,19 @@
 [
  {
+  "cuando": "2027-01-02T03:05:27.331Z",
+  "ti_modificado": "2027-01-02T02:52:50.000Z",
+  "ti_via": "directo",
+  "productos": 14999,
+  "cambios": 2,
+  "entraron": 0,
+  "salieron": 0,
+  "con_marco": 14999,
+  "muestra": [
+   "CH50PLUS",
+   "VFP-18L2"
+  ]
+ },
+ {
   "cuando": "2027-01-02T02:50:26.074Z",
   "ti_modificado": "2027-01-02T01:43:20.000Z",
   "ti_via": "directo",
@@ -1631,12 +1645,5 @@
    "55U65",
    "MT09CDBWCC32EC1"
   ]
- },
- {
-  "cuando": "2026-12-31T01:50:52.802Z",
-  "ti_modificado": "2026-12-31T01:10:34.000Z",
-  "ti_via": "directo",
-  "productos": 15004,
-  "cambios": 0
  }
 ]
