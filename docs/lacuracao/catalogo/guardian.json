@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2027-01-02T09:20:46.308Z",
+  "ti_modificado": "2027-01-02T07:28:08.000Z",
+  "ti_via": "directo",
+  "productos": 14995,
+  "cambios": 0
+ },
+ {
   "cuando": "2027-01-02T09:05:30.483Z",
   "ti_modificado": "2027-01-02T07:28:08.000Z",
   "ti_via": "directo",
@@ -1472,37 +1479,5 @@
   "ti_via": "directo",
   "productos": 14998,
   "cambios": 0
- },
- {
-  "cuando": "2026-12-31T07:35:32.724Z",
-  "ti_modificado": "2026-12-31T07:28:25.000Z",
-  "ti_via": "directo",
-  "productos": 14998,
-  "cambios": 34,
-  "entraron": 7,
-  "salieron": 14,
-  "con_marco": 14967,
-  "muestra": [
-   "re2106100004",
-   "re2106100013",
-   "re2106100012",
-   "re2106300003",
-   "re2107000001",
-   "re2106200010",
-   "re2106210001",
-   "re2106200011",
-   "re2106000007",
-   "re2105120099",
-   "re2106100009",
-   "re2107300002",
-   "re2106700011",
-   "re2106600002",
-   "15665 ne bord",
-   "15752 pgne bord",
-   "cataluna",
-   "mh7032jas",
-   "re2106100003",
-   "rt38dg6730s9pe"
-  ]
  }
 ]
