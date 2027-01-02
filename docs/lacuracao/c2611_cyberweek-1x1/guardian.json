@@ -1,5 +1,18 @@
 [
  {
+  "cuando": "2027-01-02T16:05:26.267Z",
+  "ti_modificado": "2027-01-02T15:54:53.000Z",
+  "ti_via": "directo",
+  "productos": 14999,
+  "cambios": 1,
+  "entraron": 3,
+  "salieron": 0,
+  "con_marco": 14996,
+  "muestra": [
+   "CX-AF5LVM"
+  ]
+ },
+ {
   "cuando": "2027-01-02T15:50:26.263Z",
   "ti_modificado": "2027-01-02T14:54:11.000Z",
   "ti_via": "directo",
@@ -1583,20 +1596,5 @@
   "ti_via": "directo",
   "productos": 15004,
   "cambios": 0
- },
- {
-  "cuando": "2026-12-31T15:05:24.227Z",
-  "ti_modificado": "2026-12-31T14:53:50.000Z",
-  "ti_via": "directo",
-  "productos": 15004,
-  "cambios": 3,
-  "entraron": 2,
-  "salieron": 2,
-  "con_marco": 15002,
-  "muestra": [
-   "CO360B-M",
-   "ERS432HBWD",
-   "CDCULINARIA9"
-  ]
  }
 ]
