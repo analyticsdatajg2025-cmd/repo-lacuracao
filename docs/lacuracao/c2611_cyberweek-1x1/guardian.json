@@ -1,5 +1,19 @@
 [
  {
+  "cuando": "2027-01-02T18:05:25.191Z",
+  "ti_modificado": "2027-01-02T17:50:22.000Z",
+  "ti_via": "directo",
+  "productos": 14997,
+  "cambios": 2,
+  "entraron": 3,
+  "salieron": 4,
+  "con_marco": 14994,
+  "muestra": [
+   "GRANADA",
+   "ERT18G2HNB"
+  ]
+ },
+ {
   "cuando": "2027-01-02T17:50:23.935Z",
   "ti_modificado": "2027-01-02T16:54:33.000Z",
   "ti_via": "directo",
@@ -1563,26 +1577,5 @@
   "ti_via": "directo",
   "productos": 15010,
   "cambios": 0
- },
- {
-  "cuando": "2026-12-31T17:20:31.441Z",
-  "ti_modificado": "2026-12-31T17:11:25.000Z",
-  "ti_via": "directo",
-  "productos": 15010,
-  "cambios": 9,
-  "entraron": 4,
-  "salieron": 4,
-  "con_marco": 15002,
-  "muestra": [
-   "DOR-ROP135-EUR3",
-   "BORC1.8NE-J",
-   "S1663 NE BORD",
-   "LMA1220WDGBB0",
-   "WT20PBTX",
-   "JBLPB330BLKAM",
-   "LMA5120WDGBB0",
-   "LMA7120WDGBB0",
-   "LMA9120WDGBB0"
-  ]
  }
 ]
