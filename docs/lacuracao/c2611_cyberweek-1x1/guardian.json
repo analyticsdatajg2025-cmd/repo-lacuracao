@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2027-01-02T17:50:23.935Z",
+  "ti_modificado": "2027-01-02T16:54:33.000Z",
+  "ti_via": "directo",
+  "productos": 14998,
+  "cambios": 0
+ },
+ {
   "cuando": "2027-01-02T17:35:31.500Z",
   "ti_modificado": "2027-01-02T16:54:33.000Z",
   "ti_via": "directo",
@@ -1577,12 +1584,5 @@
    "LMA7120WDGBB0",
    "LMA9120WDGBB0"
   ]
- },
- {
-  "cuando": "2026-12-31T17:05:30.163Z",
-  "ti_modificado": "2026-12-31T15:44:37.000Z",
-  "ti_via": "directo",
-  "productos": 15010,
-  "cambios": 0
  }
 ]
