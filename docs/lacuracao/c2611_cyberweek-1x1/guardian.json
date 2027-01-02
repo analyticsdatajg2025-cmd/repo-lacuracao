@@ -1,5 +1,18 @@
 [
  {
+  "cuando": "2027-01-02T18:50:25.216Z",
+  "ti_modificado": "2027-01-02T18:47:47.000Z",
+  "ti_via": "directo",
+  "productos": 14996,
+  "cambios": 1,
+  "entraron": 2,
+  "salieron": 3,
+  "con_marco": 14994,
+  "muestra": [
+   "LS51BPP"
+  ]
+ },
+ {
   "cuando": "2027-01-02T18:35:25.668Z",
   "ti_modificado": "2027-01-02T17:50:22.000Z",
   "ti_via": "directo",
@@ -1570,12 +1583,5 @@
    "POWER9000",
    "70NU850BPSD"
   ]
- },
- {
-  "cuando": "2026-12-31T18:05:25.271Z",
-  "ti_modificado": "2026-12-31T17:11:25.000Z",
-  "ti_via": "directo",
-  "productos": 15010,
-  "cambios": 0
  }
 ]
