@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2027-01-02T13:50:29.439Z",
+  "ti_modificado": "2027-01-02T12:54:15.000Z",
+  "ti_via": "directo",
+  "productos": 14996,
+  "cambios": 0
+ },
+ {
   "cuando": "2027-01-02T13:35:26.178Z",
   "ti_modificado": "2027-01-02T12:54:15.000Z",
   "ti_via": "directo",
@@ -1601,12 +1608,5 @@
   "muestra": [
    "TYPECBBROWN"
   ]
- },
- {
-  "cuando": "2026-12-31T12:50:44.470Z",
-  "ti_modificado": "2026-12-31T12:19:32.000Z",
-  "ti_via": "directo",
-  "productos": 15005,
-  "cambios": 0
  }
 ]
