@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2027-01-02T16:50:27.138Z",
+  "ti_modificado": "2027-01-02T15:54:53.000Z",
+  "ti_via": "directo",
+  "productos": 14999,
+  "cambios": 0
+ },
+ {
   "cuando": "2027-01-02T16:35:25.512Z",
   "ti_modificado": "2027-01-02T15:54:53.000Z",
   "ti_via": "directo",
@@ -1577,24 +1584,5 @@
   "ti_via": "directo",
   "productos": 15010,
   "cambios": 0
- },
- {
-  "cuando": "2026-12-31T15:50:49.910Z",
-  "ti_modificado": "2026-12-31T15:44:37.000Z",
-  "ti_via": "directo",
-  "productos": 15010,
-  "cambios": 7,
-  "entraron": 11,
-  "salieron": 5,
-  "con_marco": 14999,
-  "muestra": [
-   "BO120DM",
-   "4896 PG NE BORD",
-   "CO250B-M",
-   "S1663 NE BORD",
-   "UN43M70HAGXPE",
-   "MT09CDBWCC32EC1",
-   "70NU850BPSD"
-  ]
  }
 ]
