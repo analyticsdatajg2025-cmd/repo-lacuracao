@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2027-01-02T02:35:23.820Z",
+  "ti_modificado": "2027-01-02T01:43:20.000Z",
+  "ti_via": "directo",
+  "productos": 14999,
+  "cambios": 0
+ },
+ {
   "cuando": "2027-01-02T02:20:59.169Z",
   "ti_modificado": "2027-01-02T01:43:20.000Z",
   "ti_via": "nube",
@@ -1631,24 +1638,5 @@
   "ti_via": "directo",
   "productos": 15004,
   "cambios": 0
- },
- {
-  "cuando": "2026-12-31T01:20:29.441Z",
-  "ti_modificado": "2026-12-31T01:10:34.000Z",
-  "ti_via": "directo",
-  "productos": 15004,
-  "cambios": 7,
-  "entraron": 0,
-  "salieron": 3,
-  "con_marco": 15004,
-  "muestra": [
-   "FSM370P",
-   "IVA13",
-   "15752 PGNE BORD",
-   "CX-HV1.7V",
-   "UN75U8000HGXPE",
-   "OLED65C6PSA",
-   "P19898998"
-  ]
  }
 ]
